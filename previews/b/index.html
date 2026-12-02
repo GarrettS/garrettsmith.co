@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<script>
+  // Theme pre-paint. Reads the saved choice (written by scripts/theme-toggle.js)
+  // and applies it before first paint, so the page does not flash the wrong
+  // theme. This inline, synchronous classic script is a deliberate exception to
+  // "external scripts only": a deferred module runs after paint and cannot
+  // prevent the flash. With no saved choice, CSS prefers-color-scheme decides.
+  try {
+    const savedTheme = localStorage.getItem("theme");
+    if (savedTheme === "light" || savedTheme === "dark") {
+      document.documentElement.dataset.theme = savedTheme;
+    }
+  } catch (storageReadError) {
+    // Storage blocked (private mode or disabled). Fall back to the CSS default.
+  }
+</script>
+
+<title>Garrett Smith — Personal Trainer in Mountain View &amp; Silicon Valley</title>
+<meta name="description" content="Personal training in Mountain View, Sunnyvale, Santa Clara, and Los Altos. One-on-one mobility, body recomposition, and boxing coaching at your home, a park, or your gym.">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://garrettsmith.co/">
+<meta property="og:site_name" content="Garrett Smith Personal Training">
+<meta property="og:title" content="Garrett Smith — Personal Trainer in the South Bay">
+<meta property="og:description" content="One-on-one mobility, body recomposition, and boxing coaching at your home, a park, or your gym. Mountain View, Sunnyvale, Santa Clara, and Los Altos.">
+<meta name="twitter:card" content="summary">
+<!-- og:image / twitter:image pending launch photography. -->
+
+<link rel="stylesheet" href="home.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Garrett Smith Personal Training",
+  "description": "One-on-one mobility, body recomposition, and boxing coaching in Mountain View, Sunnyvale, Santa Clara, and Los Altos, California.",
+  "url": "https://garrettsmith.co/",
+  "email": "garrett@garrettsmith.co",
+  "priceRange": "$58-$75",
+  "areaServed": [
+    { "@type": "City", "name": "Mountain View" },
+    { "@type": "City", "name": "Sunnyvale" },
+    { "@type": "City", "name": "Santa Clara" },
+    { "@type": "City", "name": "Los Altos" }
+  ],
+  "founder": {
+    "@type": "Person",
+    "name": "Garrett Smith",
+    "jobTitle": "NASM Certified Personal Trainer"
+  }
+}
+</script>
+</head>
+<body>
+
+  <a href="#main">Skip to content</a>
+
+  <header>
+    <a href="#top">Garrett Smith</a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="#goals">Goals</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="/articles/">Articles</a></li>
+      </ul>
+    </nav>
+    <button type="button" id="theme-toggle" aria-label="Switch color theme">
+      <svg data-theme-icon="dark" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          aria-hidden="true">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4
+            M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+      </svg>
+      <svg data-theme-icon="light" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+      </svg>
+    </button>
+    <a href="/book">Book a free consult</a>
+  </header>
+
+  <main id="main">
+
+    <section class="offer" id="top">
+      <div>
+        <p>Personal training · Mountain View, Sunnyvale, Santa Clara, and
+            Los Altos</p>
+        <h1>Move better. Feel better. Train where you are.</h1>
+        <p>One-on-one mobility, body recomposition, and boxing coaching built
+            around how your body moves. I come to your home, a park, or your gym.</p>
+        <a href="/book">Book a free consult</a>
+        <a href="#pricing">See pricing</a>
+        <ul class="credentials">
+          <li>NASM Certified Personal Trainer</li>
+          <!-- Advertising the UFC Gym role is gated on the employment agreement
+              (non-compete / non-solicitation). Remove hidden once confirmed it
+              can be advertised. -->
+          <li hidden>Trainer at UFC Gym</li>
+          <li>Mobile training</li>
+        </ul>
+      </div>
+      <div class="pending-photo">Photo — Garrett coaching a client, 4:5 portrait</div>
+    </section>
+
+    <section class="pain-points">
+      <h2>Sound familiar?</h2>
+      <ul>
+        <li>
+          <figure>
+            <div class="pending-photo">Photo — desk-worker mobility drill</div>
+            <figcaption>Stiff from sitting</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <div class="pending-photo">Photo — strength coaching session</div>
+            <figcaption>Working out but your body isn't changing</figcaption>
+          </figure>
+        </li>
+        <li>
+          <figure>
+            <div class="pending-photo">Photo — mitt work</div>
+            <figcaption>Workouts feel like a chore</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </section>
+
+    <section id="goals">
+      <p>Strength · Mobility · Boxing</p>
+      <h2>Achieve your goals</h2>
+      <p>Whatever you're training for, your plan is built around it.</p>
+      <ul>
+        <li>
+          <h3>Move without stiffness</h3>
+          <p>Loosen tight hips, back, and shoulders and keep them that way.</p>
+        </li>
+        <li>
+          <h3>Recomp your body</h3>
+          <p>Lose fat and build muscle at the same time.</p>
+        </li>
+        <li>
+          <h3>Lose weight</h3>
+          <p>For a wedding, a reunion, or your long-term health.</p>
+        </li>
+        <li>
+          <h3>Learn to box</h3>
+          <p>Technique, footwork, and conditioning on mitts.</p>
+        </li>
+        <li>
+          <h3>Perform in your sport</h3>
+          <p>Speed, power, and conditioning for athletes and weekend
+              competitors.</p>
+        </li>
+        <li>
+          <h3>Get back in shape</h3>
+          <p>Rebuild after time off, a new baby, or a busy stretch at work.</p>
+        </li>
+      </ul>
+      <div>
+        <p>Not sure where to start?</p>
+        <a href="/book">Book a free consult</a>
+      </div>
+    </section>
+
+    <section id="approach">
+      <p>How I work</p>
+      <h2>You'll know why every exercise is in your plan.</h2>
+      <ol>
+        <li>
+          <h3>Assess</h3>
+          <p>A movement assessment finds where you're tight, weak, or
+              compensating.</p>
+        </li>
+        <li>
+          <h3>Explain</h3>
+          <p>I teach the mechanics behind each movement so you can train well
+              on your own.</p>
+        </li>
+        <li>
+          <h3>Build</h3>
+          <p>Your program targets your goals, schedule, and equipment.</p>
+        </li>
+        <li>
+          <h3>Progress</h3>
+          <p>Clean movement comes first. Load and intensity follow.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="services">
+      <p>Services</p>
+      <h2>What I offer</h2>
+      <ul>
+        <li>
+          <h3>Mobility &amp; corrective exercise</h3>
+          <p>For desk workers and anyone who feels stiff. Restore range of
+              motion and fix the imbalances that hold back your training.</p>
+        </li>
+        <li>
+          <h3>Body recomposition</h3>
+          <!-- Owner to refine this service copy before launch. -->
+          <p>Strength training and nutrition habits to lose fat and build
+              muscle.</p>
+        </li>
+        <li>
+          <h3>Boxing coaching</h3>
+          <p>Learn or sharpen stance, footwork, defense, and combinations on
+              mitts. Conditioning that doesn't feel like a chore.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Between sessions: ships hidden until the coaching-app decision (Everfit
+        vs. Trainerize) is made and food logging is confirmed in the chosen
+        plan. Use only screenshots from Garrett's own account. -->
+    <section class="between-sessions" hidden>
+      <p>Between sessions</p>
+      <h2>Your plan goes with you</h2>
+      <ul>
+        <li>
+          <h3>Your plan in your pocket</h3>
+          <p>Every workout, with instructions, on your phone.</p>
+        </li>
+        <li>
+          <h3>Food logging</h3>
+          <p>Track what you eat so recomposition stays on target.</p>
+        </li>
+        <li>
+          <h3>Progress tracking</h3>
+          <p>See strength, weight, and measurements move over time.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="pricing">
+      <p>Pricing</p>
+      <h2>Simple pricing</h2>
+      <p>60-minute one-on-one sessions at your location. Your first consult is
+          free.</p>
+      <ul>
+        <li>
+          <h3>Single session</h3>
+          <p class="price">$75 <span>$75 / session</span></p>
+          <p>No commitment.</p>
+          <a href="/book">Book a free consult</a>
+        </li>
+        <li class="recommended">
+          <span>Most popular</span>
+          <h3>12 sessions</h3>
+          <p class="price">$750 <span>$62.50 / session</span></p>
+          <p>Pay for ten, get two free.</p>
+          <a href="/book">Book a free consult</a>
+        </li>
+        <li>
+          <span>Best value</span>
+          <h3>24 sessions</h3>
+          <p class="price">$1,400 <span>$58 / session</span></p>
+          <p>The lowest per-session rate.</p>
+          <a href="/book">Book a free consult</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="getting-started">
+      <div>
+        <p>Getting started</p>
+        <h2>How to start</h2>
+        <ol>
+          <li>Book a free consult.</li>
+          <li>Get assessed.</li>
+          <li>Train where you are.</li>
+        </ol>
+      </div>
+      <div>
+        <p>Where I train</p>
+        <h2>Your home, park, or gym</h2>
+        <ul>
+          <li>Mountain View</li>
+          <li>Sunnyvale</li>
+          <li>Santa Clara</li>
+          <li>Los Altos</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Testimonials: ships hidden. Do not add placeholder or invented reviews.
+        Add real, permissioned Google reviews here, then remove hidden. See the
+        reviews-compliance notes in the handoff. -->
+    <section class="testimonials" hidden>
+      <p>What clients say</p>
+      <h2>Results in their words</h2>
+      <ul></ul>
+    </section>
+
+    <section id="faq">
+      <p>FAQ</p>
+      <h2>Common questions</h2>
+      <details>
+        <summary>Where do sessions happen?</summary>
+        <p>At your home, a local park, or your gym, anywhere in Mountain View,
+            Sunnyvale, Santa Clara, or Los Altos.</p>
+      </details>
+      <details>
+        <summary>I've never trained before. Is this for me?</summary>
+        <p>Yes. We start with an assessment and build from where you are.</p>
+      </details>
+      <details>
+        <summary>How long is a session?</summary>
+        <!-- Session length pending confirmation. -->
+        <p>60 minutes.</p>
+      </details>
+      <details>
+        <summary>What does the free consult cover?</summary>
+        <p>Your goals, injury history, and schedule, so we can decide if we're
+            a good fit.</p>
+      </details>
+    </section>
+
+    <section class="book-now">
+      <h2>Ready to move better?</h2>
+      <p>Book a free consult and we'll map out your first month.</p>
+      <a href="/book">Book a free consult</a>
+    </section>
+
+  </main>
+
+  <footer id="contact">
+    <p class="copyright">&copy; 2026 Garrett Smith · NASM Certified Personal
+        Trainer</p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="/articles/">Articles</a></li>
+        <li><a href="mailto:garrett@garrettsmith.co">garrett@garrettsmith.co</a></li>
+      </ul>
+    </nav>
+    <p class="disclaimer">Not medical advice. Consult your doctor before
+        starting a new exercise program.</p>
+  </footer>
+
+  <script type="module" src="theme-toggle.js"></script>
+
+</body>
+</html>

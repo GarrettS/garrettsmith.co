@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garrett Smith Training — Design Feedback</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #141312;
+    --surface: #1d1b19;
+    --elevated: #262321;
+    --text: #f4f1ee;
+    --muted: #b2aaa2;
+    --faint: #7c756d;
+    --accent: #da2700;
+    --accent-bright: #ff3a10;
+    --border: #322e2a;
+    --radius: 12px;
+    --pad: clamp(1.25rem, 4vw, 2rem);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  main {
+    max-width: 40rem;
+    margin-inline: auto;
+    padding: var(--pad);
+    padding-block: clamp(2rem, 6vw, 3.5rem);
+  }
+
+  h1, h2, legend {
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    text-transform: uppercase;
+    line-height: 1.05;
+    letter-spacing: .01em;
+  }
+
+  h1 {
+    margin: .25rem 0 0;
+    font-weight: 800;
+    font-size: clamp(2rem, 7vw, 3rem);
+  }
+
+  .eyebrow {
+    margin: 0;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: .8125rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+
+  .lede {
+    margin: 1rem 0 0;
+    color: var(--muted);
+    font-size: 1.0625rem;
+    max-width: 34ch;
+  }
+
+  section, form { margin-top: clamp(2rem, 6vw, 3rem); }
+
+  h2 {
+    margin: 0 0 1rem;
+    font-weight: 600;
+    font-size: 1.375rem;
+    color: var(--text);
+  }
+
+  .design-links {
+    display: grid;
+    gap: .75rem;
+  }
+
+  @media (min-width: 30em) {
+    .design-links { grid-template-columns: 1fr 1fr; }
+  }
+
+  .design-link {
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    padding: 1.1rem 1.25rem;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color .15s ease, transform .15s ease;
+  }
+
+  .design-link:hover,
+  .design-link:focus-visible {
+    border-color: var(--accent);
+    transform: translateY(-1px);
+  }
+
+  .design-link .tag {
+    font-family: 'Barlow Condensed', sans-serif;
+    text-transform: uppercase;
+    font-weight: 800;
+    font-size: 1.25rem;
+    letter-spacing: .02em;
+  }
+
+  .design-link .go { color: var(--accent); font-size: .9375rem; font-weight: 500; }
+
+  .hint { margin: .75rem 0 0; color: var(--faint); font-size: .875rem; }
+
+  fieldset {
+    margin: 0 0 1.5rem;
+    padding: 0;
+    border: 0;
+  }
+
+  legend {
+    padding: 0;
+    margin-bottom: .6rem;
+    font-weight: 600;
+    font-size: 1.05rem;
+  }
+
+  fieldset label {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    padding: .55rem .75rem;
+    margin-bottom: .4rem;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  fieldset label:has(:checked) {
+    border-color: var(--accent);
+    background-color: var(--elevated);
+  }
+
+  input[type="radio"] { accent-color: var(--accent); width: 1.1rem; height: 1.1rem; }
+
+  .field {
+    display: block;
+    margin-bottom: 1.5rem;
+  }
+
+  .field > span {
+    display: block;
+    margin-bottom: .45rem;
+    font-weight: 500;
+  }
+
+  textarea, input[type="text"] {
+    width: 100%;
+    padding: .7rem .8rem;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--text);
+    font: inherit;
+    resize: vertical;
+  }
+
+  textarea:focus, input[type="text"]:focus {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+    border-color: var(--accent);
+  }
+
+  button, .btn {
+    display: inline-block;
+    padding: .8rem 1.3rem;
+    background-color: var(--accent);
+    color: #fff;
+    border: 0;
+    border-radius: 8px;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+  }
+
+  button:hover, .btn:hover { background-color: var(--accent-bright); }
+
+  #result p { color: var(--muted); }
+
+  #summary {
+    margin-top: 1rem;
+    font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+    font-size: .9rem;
+    background-color: var(--elevated);
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: 1rem;
+  }
+
+  #mail {
+    background-color: transparent;
+    color: var(--accent);
+    border: 1px solid var(--border);
+  }
+
+  #mail:hover { border-color: var(--accent); background-color: transparent; }
+
+  .contact { margin-top: 1rem; font-size: .9375rem; }
+  .contact strong { color: var(--text); }
+</style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Garrett Smith Training</p>
+      <h1>Which design works better?</h1>
+      <p class="lede">I'm rebuilding my site and I want your honest gut
+        reaction. Open both, answer a few quick questions, and send them back.
+        About two minutes.</p>
+    </header>
+
+    <section>
+      <h2>First — look at both</h2>
+      <div class="design-links">
+        <a class="design-link" href="a/" target="_blank" rel="noopener">
+          <span class="tag">Version A</span>
+          <span class="go">Open in new tab &rarr;</span>
+        </a>
+        <a class="design-link" href="b/" target="_blank" rel="noopener">
+          <span class="tag">Version B</span>
+          <span class="go">Open in new tab &rarr;</span>
+        </a>
+      </div>
+      <p class="hint">Each opens in a new tab. Come back here to answer.</p>
+    </section>
+
+    <form id="feedback">
+      <h2>Then — what did you think?</h2>
+
+      <fieldset>
+        <legend>Which version do you prefer?</legend>
+        <label><input type="radio" name="prefer" value="Version A"> Version A</label>
+        <label><input type="radio" name="prefer" value="Version B"> Version B</label>
+        <label><input type="radio" name="prefer" value="About the same"> About the same</label>
+      </fieldset>
+
+      <label class="field">
+        <span>What made you pick that one?</span>
+        <textarea name="why" rows="3"></textarea>
+      </label>
+
+      <label class="field">
+        <span>Anything confusing, missing, or that put you off?</span>
+        <textarea name="issues" rows="3"></textarea>
+      </label>
+
+      <fieldset>
+        <legend>If this were live, would it make you book a free consult?</legend>
+        <label><input type="radio" name="book" value="Yes"> Yes</label>
+        <label><input type="radio" name="book" value="Maybe"> Maybe</label>
+        <label><input type="radio" name="book" value="No"> No</label>
+      </fieldset>
+
+      <label class="field">
+        <span>Your name (optional)</span>
+        <input type="text" name="name" autocomplete="name">
+      </label>
+
+      <button type="submit">Done &mdash; show my answers to send</button>
+    </form>
+
+    <section id="result" hidden>
+      <h2>Thanks &mdash; one last step</h2>
+      <p>Copy your answers and text or email them to me. That's it.</p>
+      <textarea id="summary" readonly rows="11" aria-label="Your answers to copy"></textarea>
+      <div class="actions">
+        <button type="button" id="copy">Copy my answers</button>
+        <a class="btn" id="mail" href="#">Email them to Garrett</a>
+      </div>
+      <p class="contact">Or send to <strong>garrett@garrettsmith.co</strong></p>
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("feedback");
+    const result = document.getElementById("result");
+    const summaryEl = document.getElementById("summary");
+    const copyBtn = document.getElementById("copy");
+    const mailLink = document.getElementById("mail");
+    const EMAIL = "garrett@garrettsmith.co";
+
+    function text(name) {
+      const el = form.elements[name];
+      return el ? (el.value || "").trim() : "";
+    }
+
+    function choice(name) {
+      const el = form.querySelector('input[name="' + name + '"]:checked');
+      return el ? el.value : "";
+    }
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      const name = text("name");
+      const lines = [
+        "Garrett — site design feedback",
+        "",
+        "Prefer: " + (choice("prefer") || "(no answer)"),
+        "Why: " + (text("why") || "(no answer)"),
+        "Confusing / missing: " + (text("issues") || "(no answer)"),
+        "Would book a consult: " + (choice("book") || "(no answer)"),
+        "From: " + (name || "(anonymous)")
+      ];
+      const body = lines.join("\n");
+      summaryEl.value = body;
+      const subject = "Site feedback" + (name ? " — " + name : "");
+      mailLink.href = "mailto:" + EMAIL
+        + "?subject=" + encodeURIComponent(subject)
+        + "&body=" + encodeURIComponent(body);
+      result.hidden = false;
+      result.scrollIntoView({ behavior: "smooth" });
+      summaryEl.focus();
+      summaryEl.select();
+    });
+
+    copyBtn.addEventListener("click", async function () {
+      summaryEl.focus();
+      summaryEl.select();
+      try {
+        await navigator.clipboard.writeText(summaryEl.value);
+        copyBtn.textContent = "Copied ✓";
+        setTimeout(function () { copyBtn.textContent = "Copy my answers"; }, 2000);
+      } catch (copyBlocked) {
+        // Clipboard access denied in this view. The text is already selected,
+        // so the viewer can copy it with the keyboard.
+        copyBtn.textContent = "Select all, then Ctrl/⌘+C";
+      }
+    });
+  </script>
+</body>
+</html>

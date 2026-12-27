@@ -46,7 +46,6 @@
   --weight-label: 600;
   --weight-title: 700;
 
-  --wide-figure: min(65rem, 100vw - 3rem);
   --experience-periods: 269fr 183fr 243fr 299fr;
   --experience-border: 5px;
   --experience-name-width: 14rem;
@@ -256,7 +255,7 @@
   --pathway-text-label: var(--fiber-text-label);
   --pathway-text-title: var(--fiber-text-title);
 
-  min-width: 54rem;
+  min-width: 52rem;
 }
 
 /* The close-up crops 40 of the art's 756 rows from the top and 8 from the
@@ -577,15 +576,6 @@
 }
 
 @media (min-width: 64rem) {
-  #bioenergetics :is(.energy-pathways, .exercise-experiences) {
-    width: var(--wide-figure);
-    margin-inline: calc(50% - var(--wide-figure) / 2);
-    padding: var(--space-md);
-    border: var(--border-figure);
-    border-radius: var(--radius-figure);
-    background-color: var(--color-bg);
-  }
-
   #bioenergetics .experiences > li {
     grid-template-columns:
       var(--experience-name-width)
@@ -603,12 +593,5 @@
     padding-left: calc(
       var(--experience-name-width) + var(--space-indent) + var(--experience-border)
     );
-  }
-}
-
-@media print {
-  #bioenergetics :is(.energy-pathways, .exercise-experiences) {
-    width: auto;
-    margin-inline: 0;
   }
 }

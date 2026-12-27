@@ -439,7 +439,7 @@ The terms below are defined where they first appear in the text. This table coll
 | Histone | A protein that DNA wraps around inside the cell nucleus; chemical groups attached to histones change how readily the cell reads nearby genes |
 | Hydride | A hydrogen nucleus with two electrons |
 | Krebs cycle | A cycle of reactions in the mitochondria that breaks down acetyl-CoA, releasing CO₂ and loading NADH and FADH₂; also called the citric acid cycle or tricarboxylic acid (TCA) cycle |
-| Lactate | The negatively charged molecule that LDH makes from pyruvate; the form found in the body |
+| Lactate | The negatively charged molecule that LDH makes from pyruvate; the form that predominates in the body |
 | Lactate shuttle | The movement of lactate within and between cells, tissues, and organs |
 | Lactic acid | Lactate with an H⁺ attached to its end group; scarce in the body |
 | Lactylation | Attaching a chemical group made from lactate to a protein; on histones, it can change which genes a cell uses; shown in immune cells, not found to increase in exercised human muscle |

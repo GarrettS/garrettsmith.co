@@ -61,7 +61,7 @@
   --color-lightbox-chrome-bg-hover: rgba(0, 0, 0, .75);
   --color-lightbox-chrome-border: rgba(243, 241, 236, .5);
 
-  --color-abbr-popover-shadow: rgba(0, 0, 0, .25);
+  --color-term-popover-shadow: rgba(0, 0, 0, .25);
   --color-card-shadow: rgba(0, 0, 0, .08);
 
   --dur-fast: 200ms;
@@ -866,13 +866,17 @@ figcaption {
 }
 
 
+dfn[data-title] {
+  font-style: normal;
+}
+
 abbr[title],
-abbr[data-title] {
+:is(abbr, dfn)[data-title] {
   text-decoration: underline dotted;
   text-underline-offset: .15em;
 }
 
-#abbr-popover {
+#term-popover {
   position: fixed;
   inset: auto;
   position-area: top;
@@ -887,7 +891,7 @@ abbr[data-title] {
   font-family: var(--font-body);
   font-size: var(--text-xs);
   line-height: 1.4;
-  box-shadow: 0 .25rem .75rem var(--color-abbr-popover-shadow);
+  box-shadow: 0 .25rem .75rem var(--color-term-popover-shadow);
   opacity: 0;
   transition:
     opacity var(--dur-fast) ease,
@@ -895,12 +899,12 @@ abbr[data-title] {
     display var(--dur-fast) allow-discrete;
 }
 
-#abbr-popover:popover-open {
+#term-popover:popover-open {
   opacity: 1;
 }
 
 @starting-style {
-  #abbr-popover:popover-open {
+  #term-popover:popover-open {
     opacity: 0;
   }
 }

@@ -93,9 +93,9 @@ In the first stage, fuel is converted to acetyl-CoA, which carries a two-carbon 
 In the second stage, oxidative phosphorylation makes ATP in four steps.
 
 1. NADH and FADH₂ transfer the electrons from their hydrogen to the electron transport chain (ETC), a series of protein complexes in the inner mitochondrial membrane.
-2. As the electrons pass down the chain, their energy pumps H⁺ from the matrix, the space inside the inner membrane, into the intermembrane space, between the inner and outer membranes.
+2. As the electrons pass down the chain, their energy pumps H⁺ from the matrix, the space inside the inner membrane, into the intermembrane space.
 3. The H⁺ flows back into the matrix through an enzyme called ATP synthase, which uses the flow to make ATP from ADP and Pi.
-4. At the end of the chain, oxygen accepts the spent electrons and picks up H⁺, forming water.
+4. At the end of the chain, oxygen accepts the spent electrons and picks up H⁺, forming H₂O.
 
 Steps 2 and 4 are the work of the ETC, which builds the proton gradient, the difference in H⁺ across the membrane. Step 3 is ATP synthase using that gradient. Together, these steps make up oxidative phosphorylation (OXPHOS). Each NADH delivers its electrons at the start of the chain, at complex I, and yields about 2.5 ATP. Each FADH₂ delivers its electrons one step later, at coenzyme Q, skipping the pumping at complex I, and yields about 1.5 ATP.
 

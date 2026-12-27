@@ -211,13 +211,14 @@
 
 }
 
-/* The crop is in the art's 1344 by 756 units. The label layout keeps room at the
-   left for the anatomy labels, and the marker layout starts at the fiber. */
+/* All values are in the overlay's 1344 by 756 units. The art starts at 176, 100 in
+   them. The label layout keeps room at the left for the anatomy labels, and the
+   marker layout starts at the fiber. */
 .muscle-fiber {
-  --crop-left: 148;
-  --crop-top: 96;
-  --crop-width: 1162;
-  --crop-height: 660;
+  --crop-left: 158;
+  --crop-top: 100;
+  --crop-width: 1150;
+  --crop-height: 656;
   --pathway-text-label: 16.3px;
 
   aspect-ratio: var(--crop-width) / var(--crop-height);
@@ -231,11 +232,23 @@
   :is(img, svg) {
     position: absolute;
     inset: auto;
-    top: calc(var(--crop-top) / var(--crop-height) * -100%);
-    left: calc(var(--crop-left) / var(--crop-width) * -100%);
-    width: calc(1344 / var(--crop-width) * 100%);
+    top: calc((var(--start-top) - var(--crop-top)) / var(--crop-height) * 100%);
+    left: calc((var(--start-left) - var(--crop-left)) / var(--crop-width) * 100%);
+    width: calc(var(--drawn-width) / var(--crop-width) * 100%);
     max-width: none;
     height: auto;
+  }
+
+  svg {
+    --start-left: 0;
+    --start-top: 0;
+    --drawn-width: 1344;
+  }
+
+  img {
+    --start-left: 176;
+    --start-top: 100;
+    --drawn-width: 1128;
   }
 }
 

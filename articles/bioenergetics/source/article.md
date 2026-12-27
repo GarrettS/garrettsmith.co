@@ -230,13 +230,11 @@ H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O
 
 This reaction also makes water (H₂O), which mixes into the blood in an amount too small to matter. The extra CO₂ is one reason breathing rises faster than oxygen use at higher intensities. Chemoreceptors that sense CO₂ and acidity, signals from the brain that drive movement, and feedback from working muscle also raise breathing. Together they make speech harder as intensity rises, which is why the talk test in the coaching section works as an approximation.
 
-> **Did You Know? Creatine, Acidity, and Lactate**
+> **Did You Know? Creatine and Acidity**
 >
 > Creatine monohydrate supplementation raises the amount of phosphocreatine stored in muscle ([Harris et al., 1992](https://pubmed.ncbi.nlm.nih.gov/1327657/)). Muscle takes up the creatine, and creatine kinase attaches a phosphate from ATP to some of it, making phosphocreatine. During a hard effort, a larger store can rebuild more ATP at the fastest rate before it runs low. That is probably the main reason creatine raises average power across repeated sprints of 10 seconds or less ([Glaister and Rhodes, 2022](https://pubmed.ncbi.nlm.nih.gov/36041731/)).
 >
 > The H⁺ effect is a small extra. Phosphocreatine transfers its phosphate to ADP, which consumes an H⁺ and rebuilds ATP. Splitting that ATP releases an H⁺ again, so the two steps nearly cancel. What remains is the free phosphate (Pi), which binds some H⁺. A larger phosphocreatine store therefore buffers slightly more acid.
->
-> Creatine does not appear to raise blood lactate. Glycolysis still runs alongside the phosphagen system, and lactate measured after repeated sprints was about the same with creatine as with placebo ([Glaister and Rhodes, 2022](https://pubmed.ncbi.nlm.nih.gov/36041731/)).
 
 ## What Clients Feel
 

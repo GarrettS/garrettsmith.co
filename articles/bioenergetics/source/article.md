@@ -16,9 +16,11 @@ Muscle stores only enough ATP for a few seconds of hard work, so it must rebuild
 
 The systems are linked. The pyruvate that glycolysis makes is also the main carbohydrate fuel for the oxidative system, so glycolysis supplies ATP directly and feeds the mitochondria at the same time. What happens to that pyruvate decides whether muscle makes lactate, which is why lactate runs through most of this article.
 
+## Figure 1. The Three Energy Systems in a Muscle Fiber
+
 *Image: Cutaway of a skeletal muscle fiber showing myofibrils, T-tubules, nuclei, mitochondria, and a capillary. The phosphagen and glycolytic systems sit in the cytosol and the oxidative system in an enlarged mitochondrion with a teal outer membrane, gold inner membrane and cristae, and a cream matrix; all three feed an ATP-ADP cycle, mitochondrial ATP also refills phosphocreatine, and pyruvate leads to the mitochondrion or to lactate*
 
-Figure 1. The three energy systems in a muscle fiber. The phosphagen and glycolytic systems work in the cytosol, the oxidative system works in the mitochondria, and all three rebuild the ATP that contraction splits. ATP from the mitochondria also refills phosphocreatine. Pyruvate links glycolysis to the mitochondria or to lactate. Schematic, not to scale.
+The phosphagen and glycolytic systems work in the cytosol, the oxidative system works in the mitochondria, and all three rebuild the ATP that contraction splits. ATP from the mitochondria also refills phosphocreatine. Pyruvate links glycolysis to the mitochondria or to lactate. Schematic, not to scale.
 
 The article first covers how the three systems share the work and how mitochondria make ATP. It then follows lactate from production to use, explains what clients feel during and after hard exercise, and ends with how to apply all of this in coaching.
 
@@ -52,6 +54,8 @@ All three systems supply ATP from the first second of exercise. Intensity and du
 
 - **Rate** is how fast a system supplies ATP at one moment.
 - **Total** is how much energy a system has supplied over a whole effort.
+
+**ATP Production by System**
 
 | System | Main fuel | Speed of ATP supply | How long it can sustain that speed |
 | --- | --- | --- | --- |
@@ -95,9 +99,13 @@ In the second stage, oxidative phosphorylation makes ATP in four steps.
 
 Steps 2 and 4 are the work of the ETC, which builds the proton gradient, the difference in H⁺ across the membrane. Step 3 is ATP synthase using that gradient. Together, these steps make up oxidative phosphorylation (OXPHOS). Each NADH delivers its electrons at the start of the chain, at complex I, and yields about 2.5 ATP. Each FADH₂ delivers its electrons one step later, at coenzyme Q, skipping the pumping at complex I, and yields about 1.5 ATP.
 
+#### Figure 2. Oxidative Phosphorylation on the Inner Mitochondrial Membrane
+
+Electron transport builds the proton gradient that drives ATP synthesis.
+
 *Image: Close-up of one short stretch of a mitochondrion's edge, from a thin band of cytosol through the outer membrane, intermembrane space, and inner membrane to the matrix. A small whole mitochondrion sits in the upper-left corner; a tapered teal arrow runs from its outer membrane to the enlarged outer membrane, and a tapered gold arrow runs from its inner membrane to the enlarged inner membrane. Complexes I to IV, coenzyme Q, and cytochrome c pass electrons along the inner membrane; complexes I, III, and IV pump H+ into the intermembrane space; H+ flows back through ATP synthase, which makes ATP in the matrix; oxygen and H+ form water at complex IV. At the right, an exchanger moves ATP out and ADP in, creatine kinase makes phosphocreatine, and phosphocreatine leaves through a channel in the outer membrane. Numbered markers 1 to 4 match the four steps in the text*
 
-Figure 2. Oxidative phosphorylation on the inner mitochondrial membrane. The whole mitochondrion is at the upper left, and the rest of the figure magnifies one short stretch of its edge. The teal arrow leads from its outer membrane to the enlarged outer membrane, and the gold arrow leads from its inner membrane to the enlarged inner membrane. The numbers match the four steps above. Coenzyme Q (Q) and cytochrome c (c) carry electrons (e⁻) between complexes I to IV. At the right, an exchanger in the inner membrane moves ATP out and ADP in, creatine kinase uses that ATP to make phosphocreatine (PCr) from creatine, and PCr leaves the mitochondrion through a channel in the outer membrane. Schematic, not to scale.
+The whole mitochondrion is at the upper left, and the rest of the figure magnifies one short stretch of its edge. The teal arrow leads from its outer membrane to the enlarged outer membrane, and the gold arrow leads from its inner membrane to the enlarged inner membrane. The numbers match the four steps above. Coenzyme Q (Q) and cytochrome c (c) carry electrons (e⁻) between complexes I to IV. At the right, an exchanger in the inner membrane moves ATP out and ADP in, creatine kinase uses that ATP to make phosphocreatine (PCr) from creatine, and PCr leaves the mitochondrion through a channel in the outer membrane. Schematic, not to scale.
 
 This also shows where inhaled oxygen goes and where exhaled CO₂ comes from. Inhaled oxygen is used only at the end of the chain, where it becomes water. The CO₂ comes from the fuel’s carbon, cut off one carbon at a time with two oxygen atoms attached. The fuel supplies about half of that oxygen, and water molecules added during the Krebs cycle supply the rest. The fuel’s hydrogen ends up in water. For one lactate, the net result is C₃H₅O₃⁻ + H⁺ + 3 O₂ → 3 CO₂ + 3 H₂O.
 
@@ -149,9 +157,11 @@ The lactate shuttle is the movement of lactate from where it is made to where it
 
 Between cells, the shuttle carries lactate from driver cells to recipient cells. Driver cells release lactate into the fluid around them. Recipient cells take it up and burn it for energy. Liver and kidney cells also rebuild it into glucose, which returns to the blood and can fuel muscle again (the Cori cycle, described under Rebuilt into Glucose). Cells can switch roles. Slow fibers, for example, take up lactate during exercise and release it after a carbohydrate meal.
 
+#### Figure 3. Lactate Production, Transport, and Reuse
+
 *Image: Three regions. Left, a working muscle fiber labeled driver cell: glycogen breaks into glucose, glucose becomes pyruvate, LDH converts pyruvate and lactate in both directions, and pyruvate enters the fiber's own mitochondrion. Lactate leaves the fiber and the circulation carries it to recipient cells: another muscle fiber beside a capillary, whose mitochondria turn lactate back into pyruvate and burn it, and the liver and kidneys, which rebuild lactate into glucose. Lines from the liver and the kidneys join into one arrow along the bottom that returns glucose to the first fiber, labeled Cori cycle*
 
-Figure 3. Lactate production, transport, and reuse. A working muscle fiber (driver cell) breaks glycogen into glucose and glucose into pyruvate. LDH turns some pyruvate into lactate, which frees NAD⁺ for glycolysis, and turns lactate back into pyruvate, which the fiber’s own mitochondria burn. Lactate that leaves the fiber travels in the blood to recipient cells. Other muscle fibers burn it in their mitochondria, and the liver and kidneys rebuild it into glucose, which returns to muscle in the Cori cycle. Adapted from Brooks et al. (2023).
+A working muscle fiber (driver cell) breaks glycogen into glucose and glucose into pyruvate. LDH turns some pyruvate into lactate, which frees NAD⁺ for glycolysis, and turns lactate back into pyruvate, which the fiber’s own mitochondria burn. Lactate that leaves the fiber travels in the blood to recipient cells. Other muscle fibers burn it in their mitochondria, and the liver and kidneys rebuild it into glucose, which returns to muscle in the Cori cycle. Adapted from Brooks et al. (2023).
 
 Lactate needs a transporter to cross cell membranes. Lactic acid is neutral, so it can cross cell membranes. Lactate carries a negative charge, so it crosses membranes poorly on its own. It moves in and out of cells through transporter proteins called monocarboxylate transporters (MCTs), which carry each lactate together with one H⁺. Fast fibers export lactate mainly through MCT4, and slow fibers and the heart take it up mainly through MCT1. Both transporters can move lactate in either direction, with the direction set by the lactate and H⁺ gradients across the membrane ([Juel and Halestrap, 1999](https://pubmed.ncbi.nlm.nih.gov/10358105/)). Because each lactate travels with an H⁺, export also helps clear acid from working fibers.
 
@@ -162,6 +172,8 @@ Most lactate made during exercise is burned rather than rebuilt into glucose. It
 #### Burned for Energy
 
 Wherever it is burned, one lactate is taken apart until no carbon remains, yielding 3 CO₂ and about 14 to 15 ATP. The table follows its three carbons and the energy captured at each step.
+
+**Energy Captured from One Lactate**
 
 | Step | Enzyme or process | Carbons in | Carbons out | Energy captured |
 | --- | --- | --- | --- | --- |
@@ -182,9 +194,11 @@ The liver, and to a lesser extent the kidneys, convert lactate back to glucose, 
 
 Lactate also works as a signal between tissues. Brooks and colleagues describe it as a myokine and exerkine, a signal released by working muscle that acts on the muscle itself, nearby cells, and distant organs ([Brooks et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9970662)). Lactate circulates in millimolar amounts, far above the picomolar to nanomolar amounts of better-known muscle signals such as IL-6. Which tissues release the most depends on conditions. Fast fibers release it during exercise, slow fibers after a carbohydrate meal, and the skin and gut also contribute. The heart, working slow fibers, liver, kidneys, fat, and brain take it up. Its signaling effects that matter most for trainers are these.
 
+##### Figure 4. Driver and Recipient Tissues
+
 *Image: Driver tissues that release lactate, namely exercising and post-meal skeletal muscle, skin, and gut, and recipient tissues that take it up, namely heart, oxidative muscle, liver, kidneys, brain, and fat. Blood carries lactate between tissues, and MCT1 and MCT4 move it into and out of cells*
 
-Figure 4. Tissues that release lactate (driver tissues) and tissues that take it up (recipient tissues). Adapted from Brooks et al. (2023).
+Driver tissues release lactate, and recipient tissues take it up. Adapted from Brooks et al. (2023).
 
 - **Fat use.** Lactate binds a receptor on fat cells, HCAR1 (hydroxycarboxylic acid receptor 1), and slows the release of fat into the blood. In muscle, it also lowers fat burning.
 - **Mitochondria and capillaries.** Repeated lactate exposure from regular exercise promotes the growth of new mitochondria and new blood vessels.
@@ -192,9 +206,11 @@ Figure 4. Tissues that release lactate (driver tissues) and tissues that take it
 
 The review’s graphical abstract summarizes these effects organ by organ, and its Figure 1 and Table 1 map which tissues send and receive lactate and what each signal does.
 
+##### Figure 5. Signaling Roles of Lactate, Organ by Organ
+
 *Image: Lactate at the center with arrows to organs: muscle and mitochondria, liver and kidneys, fat tissue, lungs, brain, DNA, immune system, and heart, each with its signaling effects. The DNA entry lists histone lactylation as proposed and unproven in human muscle*
 
-Figure 5. Signaling roles of lactate, organ by organ. Adapted from Brooks et al. (2023).
+Adapted from Brooks et al. (2023).
 
 > **Did You Know? Lactate and Gene Regulation**
 >
@@ -229,9 +245,11 @@ Hard exercise produces several distinct experiences that clients and trainers te
 
 How far each effect rises, and when it peaks, depends on how the work is structured, including the length of the set, pauses within it, rest between sets, and breathing.
 
+### Figure 6. How the Experiences of Hard Exercise Rise and Fade
+
 *Image: Five rows on one timeline (during the set, minutes after, 1 hour after, 24 to 72 hours after). Muscle burn rises through the set and drops quickly after it. The pump rises through the set and fades over about an hour. Breathlessness rises through the set and eases over minutes. Local muscular fatigue rises to task failure at the end of the set and recovers over minutes. DOMS stays flat, begins at 12 to 24 hours, and peaks within 24 to 72 hours*
 
-Figure 6. How the experiences of hard exercise rise and fade. The burn builds with effort and fades soon after it stops. The pump fades over the following hour or so. Breathlessness eases with rest. Local muscular fatigue ends the set at task failure and recovers with rest. DOMS develops later and peaks 24 to 72 hours after the session. Each has its own cause. The burn is separate from the processes that weaken contraction, the pump signals metabolic stress rather than a successful workout, and DOMS is unrelated to lactate. Progression only, not to scale.
+The burn builds with effort and fades soon after it stops. The pump fades over the following hour or so. Breathlessness eases with rest. Local muscular fatigue ends the set at task failure and recovers with rest. DOMS develops later and peaks 24 to 72 hours after the session. Each has its own cause. The burn is separate from the processes that weaken contraction, the pump signals metabolic stress rather than a successful workout, and DOMS is unrelated to lactate. Progression only, not to scale.
 
 ### The Burn
 
@@ -298,15 +316,19 @@ The aerobic system refills phosphocreatine whenever it falls below its resting a
 
 After an all-out sprint, phosphocreatine takes minutes to refill. In one study, researchers measured phosphocreatine in thigh muscle before and after a 30-second all-out cycling sprint ([Bogdanis et al., 1995](https://pubmed.ncbi.nlm.nih.gov/7714837/)). The sprint used up about 80% of it. Curves fitted to each person’s data put the half-time of the refill at about a minute. Phosphocreatine was at about 65% of its resting amount after 90 seconds, and about 85% after 6 minutes. ATP fell only to about 70% of its resting amount, so it never ran out.
 
+#### Figure 7. Phosphocreatine Resynthesis After a 30-Second All-Out Sprint
+
 *Image: Phosphocreatine after a 30-second all-out sprint, measured: 19.7% of resting at the end of the sprint, 65.0% at 90 seconds, and 85.5% at 6 minutes*
 
-Figure 7. Phosphocreatine resynthesis after a 30-second all-out sprint. Points are measured means from muscle biopsies, with standard errors. Data from Bogdanis et al. (1995), The Journal of Physiology.
+Points are measured means from muscle biopsies, with standard errors. Data from Bogdanis et al. (1995), The Journal of Physiology.
 
 The refill rate depends on oxygen and on the effort that came before. Refill stops completely when blood flow to the muscle is blocked ([1979 study](https://pubmed.ncbi.nlm.nih.gov/43580/)). It is faster after less exhausting efforts.
 
 The refill rate can be conditioned. Training adds mitochondria and capillaries, so the muscle refills faster. In one study, six sessions of 30-second all-out cycling sprints over 2 weeks, with 4 minutes of rest between sprints, cut the time refill took after moderate leg-extension exercise by about 14% ([Forbes et al., 2008](https://doi.org/10.1139/h08-099)).
 
 Different goals need different recovery between hard efforts. Heavy and explosive work goes best with near-complete recovery, because a short recovery leaves less phosphocreatine for the next effort. Conditioning can use partial recovery, through continuous work with rising and falling intensity, or intervals with full rest.
+
+**Rest Between Sets by Goal**
 
 | Goal | Session structure | Recovery between hard efforts | What it develops |
 | --- | --- | --- | --- |

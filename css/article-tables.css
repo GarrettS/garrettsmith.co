@@ -11,6 +11,13 @@
     font-size: var(--text-sm);
   }
 
+  caption {
+    padding-bottom: var(--spacing-unit);
+    color: var(--color-text);
+    font-weight: 600;
+    text-align: left;
+  }
+
   :is(th, td) {
     overflow-wrap: break-word;
     text-align: left;

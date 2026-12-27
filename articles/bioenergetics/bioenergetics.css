@@ -23,6 +23,7 @@
   --pathway-text-title: 17.5px;
   --pathway-text-symbol: 52px;
   --pathway-text-marker: 54px;
+  --pathway-text-name: 44px;
   --chart-text: 16px;
 
   --space-xs: .4rem;
@@ -64,6 +65,7 @@
 @media (min-width: 40rem) {
   :root {
     --pathway-text-symbol: 30px;
+    --pathway-text-name: 30px;
     --chart-text: 11px;
   }
 }
@@ -144,7 +146,7 @@
   }
 }
 
-#bioenergetics :is(.energy-pathways, .exercise-experiences) figcaption {
+#bioenergetics figure[id] figcaption {
   margin: 0 0 var(--space-lg);
   font-size: var(--text-sm);
   font-style: normal;
@@ -152,16 +154,39 @@
   text-align: left;
 }
 
-#bioenergetics figcaption h2 {
+#bioenergetics figcaption :is(h2, h3, h4, h5) {
   margin: 0 0 var(--space-xs);
+  padding: 0;
+  border: 0;
   color: var(--color-text);
   font-family: var(--font-body);
   font-size: var(--text-lg);
+  font-weight: var(--weight-label);
 }
 
-#bioenergetics .energy-pathways figcaption p {
+#bioenergetics figure[id] figcaption p {
   margin-bottom: var(--space-sm);
   font-family: inherit;
+}
+
+/* The heading and any subtitle stay above the art, and the caption text goes below
+   it. The figcaption box is removed so that its lines can be ordered with the art. */
+#bioenergetics figure[id] {
+  display: flex;
+  flex-direction: column;
+
+  > * {
+    min-width: 0;
+  }
+
+  figcaption {
+    display: contents;
+  }
+
+  figcaption p:last-child {
+    order: 1;
+    margin: var(--space-md) 0 0;
+  }
 }
 
 .energy-pathways {
@@ -184,6 +209,10 @@
   .proton {
     --system-color: var(--color-proton);
   }
+}
+
+.energy-pathways .compartment {
+  --system-color: var(--color-anatomy);
 }
 
 .energy-pathways > :where(div) {
@@ -285,16 +314,19 @@
   fill: var(--color-inner-membrane-callout);
 }
 
+:is(.pathway-annotations, .pathway-names) text {
+  fill: var(--system-color, var(--color-diagram-ink));
+  stroke: var(--color-diagram-ground);
+  stroke-linejoin: round;
+  paint-order: stroke;
+}
+
 .pathway-annotations {
   display: none;
   font-size: var(--pathway-text-label);
 
   text {
-    fill: var(--system-color, var(--color-diagram-ink));
-    stroke: var(--color-diagram-ground);
     stroke-width: 5;
-    stroke-linejoin: round;
-    paint-order: stroke;
   }
 
   text.pathway-explanation {
@@ -366,21 +398,37 @@
   }
 }
 
-.energy-pathways .energy-system {
-  --marker-fill: var(--system-color);
+.pathway-names {
+  font-size: var(--pathway-text-name);
+  font-weight: var(--weight-label);
+
+  text {
+    stroke-width: 10;
+    dominant-baseline: central;
+  }
+
+  circle {
+    fill: var(--color-diagram-ground);
+    stroke: var(--system-color, var(--color-anatomy));
+    stroke-width: 6;
+  }
+}
+
+.energy-pathways :is(.energy-system, .oxphos-step) {
+  --marker-fill: var(--system-color, var(--color-diagram-ink));
   --marker-letter: var(--color-diagram-ground);
 }
 
-.energy-pathways :is(.cell-process, .cell-anatomy) {
+/* The key sits on the page, which is dark in the dark theme. */
+.energy-pathways li .oxphos-step {
+  --marker-fill: var(--color-text);
+  --marker-letter: var(--color-bg);
+}
+
+.energy-pathways .pathway-detail {
   --marker-fill: var(--color-diagram-ground);
   --marker-outline: var(--system-color, var(--color-diagram-ink));
   --marker-letter: var(--system-color, var(--color-diagram-ink));
-}
-
-.energy-pathways .cell-anatomy {
-  --system-color: var(--color-anatomy);
-  --key-size: 1.15rem;
-  --pathway-text-marker: 46px;
 }
 
 #bioenergetics .energy-pathways > ul {
@@ -666,6 +714,7 @@
     display: block;
   }
 
+  .pathway-names,
   .pathway-keys,
   #bioenergetics .energy-pathways > ul {
     display: none;

@@ -124,15 +124,12 @@
 
           <figure class="energy-pathways" id="figure-1">
             <figcaption>
-              <h2>The Three Bioenergetic Systems in a Muscle Cell</h2>
-              <p>How cytosolic and mitochondrial systems continuously rebuild ATP to
-                power contraction.</p>
-              <p>Figure 1. The three energy systems in a muscle fiber. The phosphagen
-                and glycolytic systems work in the cytosol, the oxidative system works
-                in the mitochondria, and all three rebuild the ATP that contraction
-                splits. ATP from the mitochondria also refills phosphocreatine. Pyruvate
-                links glycolysis to the mitochondria or to lactate. Schematic, not to
-                scale.</p>
+              <h2>Figure 1. The Three Energy Systems in a Muscle Fiber</h2>
+              <p>The phosphagen and glycolytic systems work in the cytosol, the
+                oxidative system works in the mitochondria, and all three rebuild the
+                ATP that contraction splits. ATP from the mitochondria also refills
+                phosphocreatine. Pyruvate links glycolysis to the mitochondria or to
+                lactate. Schematic, not to scale.</p>
             </figcaption>
             <div class="muscle-fiber">
               <a class="lightbox-link" href="media/fig1-labeled.png"
@@ -312,44 +309,49 @@
                   class="pathway-key energy-system oxidative"><circle
                   r="34"/><text>3</text></g></g>
                 <g transform="translate(625 445)"><g
-                  class="pathway-key cell-process"><circle
+                  class="pathway-key pathway-detail"><circle
                   r="34"/><text>A</text></g></g>
-                <g transform="translate(690 580)"><g
-                  class="pathway-key cell-process glycolytic"><circle
+                <g transform="translate(765 574)"><g
+                  class="pathway-key pathway-detail glycolytic"><circle
                   r="34"/><text>B</text></g></g>
                 <g transform="translate(520 644)"><g
-                  class="pathway-key cell-process glycolytic"><circle
+                  class="pathway-key pathway-detail glycolytic"><circle
                   r="34"/><text>C</text></g></g>
                 <g transform="translate(800 370)"><g
-                  class="pathway-key cell-process inner-membrane"><circle
+                  class="pathway-key pathway-detail inner-membrane"><circle
                   r="34"/><text>D</text></g></g>
                 <g transform="translate(1208 430)"><g
-                  class="pathway-key cell-process oxidative"><circle
+                  class="pathway-key pathway-detail oxidative"><circle
                   r="34"/><text>E</text></g></g>
                 <g transform="translate(1238 519)"><g
-                  class="pathway-key cell-process oxidative"><circle
+                  class="pathway-key pathway-detail oxidative"><circle
                   r="34"/><text>F</text></g></g>
                 <g transform="translate(262 576)"><g
-                  class="pathway-key cell-process glycolytic"><circle
+                  class="pathway-key pathway-detail glycolytic"><circle
                   r="34"/><text>G</text></g></g>
-                <g transform="translate(262 190)"><g
-                  class="pathway-key cell-anatomy"><circle
-                  r="26"/><text>H</text></g></g>
-                <g transform="translate(400 245)"><g
-                  class="pathway-key cell-anatomy"><circle
-                  r="26"/><text>I</text></g></g>
-                <g transform="translate(188 400)"><g
-                  class="pathway-key cell-anatomy"><circle
-                  r="26"/><text>J</text></g></g>
-                <g transform="translate(630 648)"><g
-                  class="pathway-key cell-anatomy"><circle
-                  r="26"/><text>K</text></g></g>
-                <g transform="translate(1168 148)"><g
-                  class="pathway-key cell-anatomy"><circle
-                  r="26"/><text>L</text></g></g>
-                <g transform="translate(600 716)"><g
-                  class="pathway-key cell-anatomy"><circle
-                  r="26"/><text>M</text></g></g>
+                </g>
+                <g class="pathway-names">
+                <text x="205" y="396" class="energy-system phosphagen">Phosphagen</text>
+                <text x="398" y="497" class="energy-system glycolytic"
+                    text-anchor="end">Glycolytic</text>
+                <text x="1030" y="546" class="energy-system oxidative"
+                    text-anchor="middle">Oxidative</text>
+                <text x="625" y="541" text-anchor="middle">ATP–ADP</text>
+                <text x="775" y="632" class="glycolytic">Pyruvate</text>
+                <text x="560" y="650" class="glycolytic">Lactate</text>
+                <text x="838" y="336" class="inner-membrane">ATP to PCr</text>
+                <text x="1304" y="371" class="oxidative" text-anchor="end">Fuel
+                    inputs</text>
+                <text x="1238" y="580" class="oxidative" text-anchor="middle">O₂</text>
+                <text x="300" y="592" class="glycolytic">Glucose</text>
+                <circle cx="660" cy="212" r="12"/><text x="682"
+                    y="212">Myofibrils</text>
+                <circle cx="338" cy="245" r="12"/><text x="360" y="245">T-tubules</text>
+                <circle cx="800" cy="126" r="12"/><text x="822" y="126">Membrane</text>
+                <circle cx="577" cy="125" r="12"/><text x="599" y="125">Nuclei</text>
+                <circle cx="832" cy="277" r="12"/><text x="854"
+                    y="277">Mitochondria</text>
+                <circle cx="600" cy="716" r="12"/><text x="622" y="716">Capillary</text>
                 </g>
               </svg>
             </div>
@@ -364,28 +366,22 @@
                 system.</strong> Inside mitochondria (one shown enlarged). Requires O₂.
                 Slow rate, high capacity. Krebs cycle in the matrix. ETC + ATP synthase
                 on the inner membrane (OXPHOS).</li>
-              <li><b class="cell-process">A</b> <strong>The ATP–ADP cycle.</strong> ATP
-                is split during contraction and rebuilt by all 3 systems.</li>
-              <li><b class="cell-process glycolytic">B</b> <strong>Pyruvate.</strong>
+              <li><b class="pathway-detail">A</b> <strong>The ATP–ADP cycle.</strong>
+                ATP is split during contraction and rebuilt by all 3 systems.</li>
+              <li><b class="pathway-detail glycolytic">B</b> <strong>Pyruvate.</strong>
                 Pyruvate → Acetyl-CoA (PDH) in the mitochondrion.</li>
-              <li><b class="cell-process glycolytic">C</b> <strong>Lactate
+              <li><b class="pathway-detail glycolytic">C</b> <strong>Lactate
                 (LDH).</strong> Always some, more as glycolysis outpaces mitochondrial
                 uptake.</li>
-              <li><b class="cell-process inner-membrane">D</b> <strong>ATP refills
+              <li><b class="pathway-detail inner-membrane">D</b> <strong>ATP refills
                 PCr</strong> (creatine kinase).</li>
-              <li><b class="cell-process oxidative">E</b> <strong>Fuel inputs.</strong>
-                Pyruvate, fat (fatty acids), and lactate (via pyruvate).</li>
-              <li><b class="cell-process oxidative">F</b> <strong>Oxygen
+              <li><b class="pathway-detail oxidative">E</b> <strong>Fuel
+                inputs.</strong> Pyruvate, fat (fatty acids), and lactate (via
+                pyruvate).</li>
+              <li><b class="pathway-detail oxidative">F</b> <strong>Oxygen
                 (O₂).</strong></li>
-              <li><b class="cell-process glycolytic">G</b> <strong>Glucose</strong>
+              <li><b class="pathway-detail glycolytic">G</b> <strong>Glucose</strong>
                 (GLUT4).</li>
-              <li><b class="cell-anatomy">H</b> Myofibrils (contractile proteins)</li>
-              <li><b class="cell-anatomy">I</b> T-tubules</li>
-              <li><b class="cell-anatomy">J</b> Cell membrane (sarcolemma)</li>
-              <li><b class="cell-anatomy">K</b> Nuclei (many per fiber)</li>
-              <li><b class="cell-anatomy">L</b> Mitochondria</li>
-              <li><b class="cell-anatomy">M</b> Blood capillary with red blood cells,
-                which supplies glucose and O₂</li>
             </ul>
           </figure>
 
@@ -460,6 +456,7 @@
           <figure>
             <div role="region" aria-label="System table" tabindex="0">
               <table>
+                <caption>ATP Production by System</caption>
                 <thead>
                   <tr><th scope="col">System</th><th scope="col">Main fuel</th><th
                     scope="col">Speed of ATP supply</th><th scope="col">How long it can
@@ -626,17 +623,22 @@
             the pumping at complex I, and yields about 1.5 ATP.</p>
 
           <figure class="energy-pathways" id="figure-2">
-            <figcaption>Figure 2. Oxidative phosphorylation on the inner mitochondrial
-              membrane. The whole mitochondrion is at the upper left, and the rest of
-              the figure magnifies one short stretch of its edge. The teal arrow leads
-              from its outer membrane to the enlarged outer membrane, and the gold arrow
-              leads from its inner membrane to the enlarged inner membrane. The numbers
-              match the four steps above. Coenzyme Q (Q) and cytochrome c (c) carry
-              electrons (e⁻) between complexes I to IV. At the right, an exchanger in
-              the inner membrane moves ATP out and ADP in, creatine kinase uses that ATP
-              to make phosphocreatine (PCr) from creatine, and PCr leaves the
-              mitochondrion through a channel in the outer membrane. Schematic, not to
-              scale.</figcaption>
+            <figcaption>
+              <h4>Figure 2. Oxidative Phosphorylation on the Inner Mitochondrial
+                Membrane</h4>
+              <p>Electron transport builds the proton gradient that drives ATP
+                synthesis.</p>
+              <p>The whole mitochondrion is at the upper left, and the rest of the
+                figure magnifies one short stretch of its edge. The teal arrow leads
+                from its outer membrane to the enlarged outer membrane, and the gold
+                arrow leads from its inner membrane to the enlarged inner membrane. The
+                numbers match the four steps above. Coenzyme Q (Q) and cytochrome c (c)
+                carry electrons (e⁻) between complexes I to IV. At the right, an
+                exchanger in the inner membrane moves ATP out and ADP in, creatine
+                kinase uses that ATP to make phosphocreatine (PCr) from creatine, and
+                PCr leaves the mitochondrion through a channel in the outer membrane.
+                Schematic, not to scale.</p>
+            </figcaption>
             <div class="mitochondrial-membranes">
               <a class="lightbox-link" href="media/fig2-oxphos-labeled.png"
                   title="Open the labeled figure">
@@ -724,46 +726,74 @@
                 <text x="1250" y="444">ADP in</text>
                 </g>
                 <g class="pathway-keys">
-                <g transform="translate(130 600)"><g class="pathway-key"><circle
-                  r="34"/><text>1</text></g></g>
-                <g transform="translate(650 235)"><g class="pathway-key"><circle
-                  r="34"/><text>2</text></g></g>
-                <g transform="translate(1090 590)"><g class="pathway-key"><circle
-                  r="34"/><text>3</text></g></g>
-                <g transform="translate(690 610)"><g class="pathway-key"><circle
-                  r="34"/><text>4</text></g></g>
-                <g transform="translate(560 45)"><g class="pathway-key"><circle
+                <g transform="translate(60 610)"><g
+                  class="pathway-key oxphos-step"><circle r="34"/><text>1</text></g></g>
+                <g transform="translate(890 214)"><g
+                  class="pathway-key oxphos-step"><circle r="34"/><text>2</text></g></g>
+                <g transform="translate(1110 596)"><g
+                  class="pathway-key oxphos-step"><circle r="34"/><text>3</text></g></g>
+                <g transform="translate(690 610)"><g
+                  class="pathway-key oxphos-step"><circle r="34"/><text>4</text></g></g>
+                <g transform="translate(560 42)"><g
+                  class="pathway-key pathway-detail compartment"><circle
                   r="34"/><text>A</text></g></g>
-                <g transform="translate(420 150)"><g class="pathway-key"><circle
+                <g transform="translate(420 150)"><g
+                  class="pathway-key pathway-detail oxidative"><circle
                   r="34"/><text>B</text></g></g>
-                <g transform="translate(330 235)"><g class="pathway-key"><circle
+                <g transform="translate(300 206)"><g
+                  class="pathway-key pathway-detail compartment"><circle
                   r="34"/><text>C</text></g></g>
-                <g transform="translate(45 440)"><g class="pathway-key"><circle
+                <g transform="translate(45 440)"><g
+                  class="pathway-key pathway-detail inner-membrane"><circle
                   r="34"/><text>D</text></g></g>
-                <g transform="translate(420 650)"><g class="pathway-key"><circle
+                <g transform="translate(420 667)"><g
+                  class="pathway-key pathway-detail compartment"><circle
                   r="34"/><text>E</text></g></g>
-                <g transform="translate(1290 440)"><g class="pathway-key"><circle
+                <g transform="translate(1300 440)"><g
+                  class="pathway-key pathway-detail inner-membrane"><circle
                   r="34"/><text>F</text></g></g>
-                <g transform="translate(1040 300)"><g class="pathway-key"><circle
+                <g transform="translate(1046 300)"><g
+                  class="pathway-key pathway-detail inner-membrane"><circle
                   r="34"/><text>G</text></g></g>
-                <g transform="translate(1290 150)"><g class="pathway-key"><circle
+                <g transform="translate(1300 150)"><g
+                  class="pathway-key pathway-detail oxidative"><circle
                   r="34"/><text>H</text></g></g>
+                </g>
+                <g class="pathway-names">
+                <text x="600" y="42">Cytosol</text>
+                <text x="460" y="150" class="oxidative">Outer membrane</text>
+                <text x="340" y="206">Intermembrane space</text>
+                <text x="14" y="545" class="inner-membrane">Inner membrane</text>
+                <text x="460" y="667">Matrix</text>
+                <text x="1336" y="362" class="inner-membrane" text-anchor="end">Creatine
+                    kinase</text>
+                <text x="102" y="610">NADH → NAD⁺</text>
+                <text x="930" y="214" class="proton">H⁺ builds up</text>
+                <text x="1336" y="656" class="oxidative" text-anchor="end">ATP
+                    synthase</text>
+                <text x="732" y="610">O₂ → H₂O</text>
+                <text x="1336" y="502" class="inner-membrane"
+                    text-anchor="end">Exchanger</text>
+                <text x="1336" y="90" class="oxidative" text-anchor="end">Channel</text>
                 </g>
               </svg>
             </div>
             <ul>
-              <li><b>1</b> NADH → NAD⁺ and FADH₂ → FAD</li>
-              <li><b>2</b> H⁺ builds up in the intermembrane space</li>
-              <li><b>3</b> ATP synthase, ADP + Pi → ATP</li>
-              <li><b>4</b> O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O</li>
-              <li><b>A</b> Cytosol</li>
-              <li><b>B</b> Outer membrane</li>
-              <li><b>C</b> Intermembrane space</li>
-              <li><b>D</b> Inner membrane</li>
-              <li><b>E</b> Matrix</li>
-              <li><b>F</b> Exchanger, ATP out, ADP in</li>
-              <li><b>G</b> Creatine kinase</li>
-              <li><b>H</b> Channel, PCr to the cytosol</li>
+              <li><b class="oxphos-step">1</b> NADH → NAD⁺ and FADH₂ → FAD</li>
+              <li><b class="oxphos-step">2</b> H⁺ builds up in the intermembrane
+                space</li>
+              <li><b class="oxphos-step">3</b> ATP synthase, ADP + Pi → ATP</li>
+              <li><b class="oxphos-step">4</b> O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O</li>
+              <li><b class="pathway-detail compartment">A</b> Cytosol</li>
+              <li><b class="pathway-detail oxidative">B</b> Outer membrane</li>
+              <li><b class="pathway-detail compartment">C</b> Intermembrane space</li>
+              <li><b class="pathway-detail inner-membrane">D</b> Inner membrane</li>
+              <li><b class="pathway-detail compartment">E</b> Matrix</li>
+              <li><b class="pathway-detail inner-membrane">F</b> Exchanger, ATP out, ADP
+                in</li>
+              <li><b class="pathway-detail inner-membrane">G</b> Creatine kinase</li>
+              <li><b class="pathway-detail oxidative">H</b> Channel, PCr to the
+                cytosol</li>
             </ul>
           </figure>
 
@@ -919,14 +949,17 @@ lactate       CH3 – CH(OH) – COO⁻</pre>
             carbohydrate meal.</p>
 
           <figure id="figure-3">
-            <figcaption>Figure 3. Lactate production, transport, and reuse. A working
-              muscle fiber (driver cell) breaks glycogen into glucose and glucose into
-              pyruvate. LDH turns some pyruvate into lactate, which frees NAD⁺ for
-              glycolysis, and turns lactate back into pyruvate, which the fiber’s own
-              mitochondria burn. Lactate that leaves the fiber travels in the blood to
-              recipient cells. Other muscle fibers burn it in their mitochondria, and
-              the liver and kidneys rebuild it into glucose, which returns to muscle in
-              the Cori cycle. Adapted from Brooks et al. (2023).</figcaption>
+            <figcaption>
+              <h4>Figure 3. Lactate Production, Transport, and Reuse</h4>
+              <p>A working muscle fiber (driver cell) breaks glycogen into glucose and
+                glucose into pyruvate. LDH turns some pyruvate into lactate, which frees
+                NAD⁺ for glycolysis, and turns lactate back into pyruvate, which the
+                fiber’s own mitochondria burn. Lactate that leaves the fiber travels in
+                the blood to recipient cells. Other muscle fibers burn it in their
+                mitochondria, and the liver and kidneys rebuild it into glucose, which
+                returns to muscle in the Cori cycle. Adapted from Brooks et al.
+                (2023).</p>
+            </figcaption>
             <a class="lightbox-link" href="media/fig3-redox-shuttle.png"
                 title="Open the full-size figure">
               <img src="media/fig3-redox-shuttle.png" width="1344" height="550"
@@ -981,6 +1014,7 @@ lactate       CH3 – CH(OH) – COO⁻</pre>
           <figure>
             <div role="region" aria-label="Step table" tabindex="0">
               <table>
+                <caption>Energy Captured from One Lactate</caption>
                 <thead>
                   <tr><th scope="col">Step</th><th scope="col">Enzyme or process</th><th
                     scope="col">Carbons in</th><th scope="col">Carbons out</th><th
@@ -1073,9 +1107,11 @@ lactate       CH3 – CH(OH) – COO⁻</pre>
             most for trainers are these.</p>
 
           <figure id="figure-4">
-            <figcaption>Figure 4. Tissues that release lactate (driver tissues) and
-              tissues that take it up (recipient tissues). Adapted from Brooks et al.
-              (2023).</figcaption>
+            <figcaption>
+              <h5>Figure 4. Driver and Recipient Tissues</h5>
+              <p>Driver tissues release lactate, and recipient tissues take it up.
+                Adapted from Brooks et al. (2023).</p>
+            </figcaption>
             <a class="lightbox-link" href="media/fig4-driver-recipient.png"
                 title="Open the full-size figure">
               <img src="media/fig4-driver-recipient.png" width="1344" height="756"
@@ -1106,8 +1142,10 @@ lactate       CH3 – CH(OH) – COO⁻</pre>
             what each signal does.</p>
 
           <figure id="figure-5">
-            <figcaption>Figure 5. Signaling roles of lactate, organ by organ. Adapted
-              from Brooks et al. (2023).</figcaption>
+            <figcaption>
+              <h5>Figure 5. Signaling Roles of Lactate, Organ by Organ</h5>
+              <p>Adapted from Brooks et al. (2023).</p>
+            </figcaption>
             <a class="lightbox-link" href="media/fig5-signaling.png"
                 title="Open the full-size figure">
               <img src="media/fig5-signaling.png" width="1344" height="756"
@@ -1206,15 +1244,17 @@ lactate       CH3 – CH(OH) – COO⁻</pre>
             different times.</p>
 
           <figure class="exercise-experiences" id="figure-6">
-            <figcaption>Figure 6. How the experiences of hard exercise rise and fade.
-              The burn builds with effort and fades soon after it stops. The pump fades
-              over the following hour or so. Breathlessness eases with rest. Local
-              muscular fatigue ends the set at task failure and recovers with rest. DOMS
-              develops later and peaks 24 to 72 hours after the session. Each has its
-              own cause. The burn is separate from the processes that weaken
-              contraction, the pump signals metabolic stress rather than a successful
-              workout, and DOMS is unrelated to lactate. Progression only, not to
-              scale.</figcaption>
+            <figcaption>
+              <h3>Figure 6. How the Experiences of Hard Exercise Rise and Fade</h3>
+              <p>The burn builds with effort and fades soon after it stops. The pump
+                fades over the following hour or so. Breathlessness eases with rest.
+                Local muscular fatigue ends the set at task failure and recovers with
+                rest. DOMS develops later and peaks 24 to 72 hours after the session.
+                Each has its own cause. The burn is separate from the processes that
+                weaken contraction, the pump signals metabolic stress rather than a
+                successful workout, and DOMS is unrelated to lactate. Progression only,
+                not to scale.</p>
+            </figcaption>
             <ol class="experience-periods">
               <li>During the set</li>
               <li>Minutes after</li>
@@ -1622,10 +1662,12 @@ lactate       CH3 – CH(OH) – COO⁻</pre>
             fell only to about 70% of its resting amount, so it never ran out.</p>
 
           <figure class="phosphocreatine-resynthesis" id="figure-7">
-            <figcaption>Figure 7. Phosphocreatine resynthesis after a 30-second all-out
-              sprint. Points are measured means from muscle biopsies, with standard
-              errors. Data from Bogdanis et al. (1995), The Journal of
-              Physiology.</figcaption>
+            <figcaption>
+              <h4>Figure 7. Phosphocreatine Resynthesis After a 30-Second All-Out
+                Sprint</h4>
+              <p>Points are measured means from muscle biopsies, with standard errors.
+                Data from Bogdanis et al. (1995), The Journal of Physiology.</p>
+            </figcaption>
             <svg viewBox="0 0 480 310" role="img" aria-label="Phosphocreatine after a
               30-second all-out sprint, measured: 19.7% of resting at the end of the
               sprint, 65.0% at 90 seconds, and 85.5% at 6 minutes">
@@ -1690,6 +1732,7 @@ lactate       CH3 – CH(OH) – COO⁻</pre>
           <figure>
             <div role="region" aria-label="Goal table" tabindex="0">
               <table>
+                <caption>Rest Between Sets by Goal</caption>
                 <thead>
                   <tr><th scope="col">Goal</th><th scope="col">Session structure</th><th
                     scope="col">Recovery between hard efforts</th><th scope="col">What

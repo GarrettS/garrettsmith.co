@@ -23,7 +23,7 @@ function initImageLightbox() {
   lightboxDialog.addEventListener('mousedown', lightboxDialogMousedownHandler);
   lightboxDialog.addEventListener('click', lightboxDialogClickHandler);
   lightboxDialog.addEventListener('close', lightboxDialogCloseHandler);
-  lightboxDialog.querySelector('.image-lightbox__close')
+  lightboxDialog.querySelector('button')
       .addEventListener('click', lightboxCloseButtonClickHandler);
 }
 

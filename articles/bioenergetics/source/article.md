@@ -28,6 +28,7 @@ The article first covers how the three systems share the work and how mitochondr
 - [Lactate](#m7n7xdbx59e.46216)
   - [Glycolysis Needs a Steady Supply of NAD⁺](#m7n7xdbx59e.46382)
   - [Lactate and Lactic Acid](#m7n7xdbx59e.48097)
+  - [The Lactate Shuttle](#m7n7xdbx59e.116234)
   - [What Happens to Lactate](#m7n7xdbx59e.51227)
   - [Why Muscle Becomes More Acidic During Intense Exercise](#m7n7xdbx59e.53508)
 - [What Clients Feel](#m7n7xdbx59e.54622)
@@ -175,7 +176,7 @@ Burning a whole glucose yields about 30 to 32 ATP. Glycolysis makes 2 ATP and 2 
 
 #### Rebuilt into Glucose
 
-The liver, and to a lesser extent the kidneys, convert lactate back to glucose and return it to the blood, a loop called the Cori cycle. Rebuilding costs the liver 4 ATP and 2 GTP per glucose, while glycolysis gave the muscle only 2 ATP per glucose, or 3 when the glucose came from glycogen. The carbon becomes CO₂ later, when the glucose is burned.
+The liver, and to a lesser extent the kidneys, convert lactate back to glucose, a process called gluconeogenesis, and return the glucose to the blood. The loop from muscle to liver and back is called the Cori cycle. Rebuilding costs the liver 4 ATP and 2 GTP per glucose, while glycolysis gave the muscle only 2 ATP per glucose, or 3 when the glucose came from glycogen. The carbon becomes CO₂ later, when the glucose is burned.
 
 #### A Signal
 
@@ -191,7 +192,7 @@ Figure 4. Tissues that release lactate (driver tissues) and tissues that take it
 
 The review’s graphical abstract summarizes these effects organ by organ, and its Figure 1 and Table 1 map which tissues send and receive lactate and what each signal does.
 
-*Image: Lactate at the center with arrows to organs: muscle and mitochondria, liver and kidneys, fat tissue, lungs, brain, DNA, immune system, and heart, each with its signaling effects*
+*Image: Lactate at the center with arrows to organs: muscle and mitochondria, liver and kidneys, fat tissue, lungs, brain, DNA, immune system, and heart, each with its signaling effects. The DNA entry lists histone lactylation as proposed and unproven in human muscle*
 
 Figure 5. Signaling roles of lactate, organ by organ. Adapted from Brooks et al. (2023).
 
@@ -380,10 +381,8 @@ The terms below are defined where they first appear in the text. This table coll
 | Term | Definition |
 | --- | --- |
 | Acetyl-CoA | Acetyl coenzyme A, which carries a two-carbon acetyl group into the Krebs cycle; pyruvate and fat are converted to it, and lactate after first becoming pyruvate |
-| Acetylation | Attaching an acetyl group, the two-carbon part of acetyl-CoA, to a protein; on histones, it generally loosens the DNA wrapped around them, so the cell can read nearby genes more easily |
 | ADP | Adenosine diphosphate, what remains when ATP loses its last phosphate |
 | Aerobic supply | ATP rebuilt by the oxidative system, which uses oxygen |
-| Afferent nerve | A nerve that carries sensory signals toward the spinal cord and brain |
 | Anaerobic supply | ATP rebuilt by the phosphagen and glycolytic systems, neither of which uses oxygen |
 | ASIC3 | Acid-sensing ion channel 3, a channel on sensory nerves in muscle that opens as acidity rises; lactate and ATP make it more sensitive |
 | ATP | Adenosine triphosphate, the molecule whose splitting powers contraction and ion pumps |
@@ -417,7 +416,6 @@ The terms below are defined where they first appear in the text. This table coll
 | HCAR1 | Hydroxycarboxylic acid receptor 1, a receptor that lactate activates; on fat cells it slows the release of fat |
 | Histone | A protein that DNA wraps around inside the cell nucleus; chemical groups attached to histones change how readily the cell reads nearby genes |
 | Hydride | A hydrogen nucleus with two electrons |
-| Hydrolysis | Splitting a molecule by reaction with water |
 | Krebs cycle | A cycle of reactions in the mitochondria that breaks down acetyl-CoA, releasing CO₂ and loading NADH and FADH₂; also called the citric acid cycle or tricarboxylic acid (TCA) cycle |
 | Lactate | The negatively charged molecule that LDH makes from pyruvate; the form found in the body |
 | Lactate shuttle | The movement of lactate within and between cells, tissues, and organs |
@@ -444,7 +442,6 @@ The terms below are defined where they first appear in the text. This table coll
 | Proton (H⁺) | A hydrogen ion, a hydrogen atom without its electron |
 | Proton gradient | The difference in H⁺ across the inner mitochondrial membrane, which drives ATP synthase |
 | Pyruvate | The three-carbon product of glycolysis, which LDH turns into lactate or PDH turns into acetyl-CoA |
-| Redox | Short for reduction-oxidation, reactions that transfer electrons; NAD⁺ gaining a hydride to become NADH is one |
 | Repeated bout effect | The reduced damage and soreness from a bout of exercise similar to one done recently |
 | Task failure | The point where the required force can no longer be produced |
 | TRPV1 | Transient receptor potential vanilloid 1, a receptor on sensory nerves that responds to protons, heat, and capsaicin |

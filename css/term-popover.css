@@ -1,0 +1,7 @@
+#bioenergetics {
+  dfn[data-title] {
+    font-style: normal;
+    text-decoration: underline dotted;
+    text-underline-offset: .15em;
+  }
+}

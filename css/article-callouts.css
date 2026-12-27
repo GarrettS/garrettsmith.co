@@ -1,0 +1,35 @@
+#bioenergetics {
+  .gene-regulation {
+    margin: calc(var(--spacing-unit) * 3) 0;
+    padding: calc(var(--spacing-unit) * 2.5);
+    border: 1px solid var(--callout-bar);
+    border-left-width: 3px;
+    border-radius: 0 var(--radius-icon) var(--radius-icon) 0;
+    background-color: var(--callout-bg);
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+  }
+
+  .gene-regulation::before {
+    content: "";
+    float: left;
+    width: var(--space-2xl);
+    height: var(--space-2xl);
+    margin-right: var(--space-sm);
+    background-color: var(--callout-bar);
+    -webkit-mask: var(--callout-icon) no-repeat center / contain;
+    mask: var(--callout-icon) no-repeat center / contain;
+  }
+
+  .gene-regulation h3 {
+    margin: 0 0 calc(var(--spacing-unit) * 1.5);
+    font-family: var(--font-body);
+    font-size: var(--text-sm);
+    font-weight: var(--weight-label);
+    letter-spacing: var(--tracking-label);
+  }
+
+  .gene-regulation p:last-child {
+    margin-bottom: 0;
+  }
+}

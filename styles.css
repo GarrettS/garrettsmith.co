@@ -866,12 +866,8 @@ figcaption {
 }
 
 
-dfn[data-title] {
-  font-style: normal;
-}
-
 abbr[title],
-:is(abbr, dfn)[data-title] {
+abbr[data-title] {
   text-decoration: underline dotted;
   text-underline-offset: .15em;
 }

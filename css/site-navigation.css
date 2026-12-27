@@ -1,0 +1,10 @@
+/* The navigation is wider than a 20rem screen unless its links wrap. */
+.site-nav :is(.container, .site-nav__links) {
+  flex-wrap: wrap;
+}
+
+@media (min-width: 23.4375rem) {
+  .site-nav :is(.container, .site-nav__links) {
+    flex-wrap: nowrap;
+  }
+}

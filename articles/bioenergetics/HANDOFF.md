@@ -4,7 +4,7 @@ This folder holds everything needed to build the article "Bioenergetics for Trai
 
 ## What to Build
 
-Build `articles/bioenergetics-for-trainers/index.html` in the same structure as the existing article pages (`articles/androgen-overclocking/index.html`). Use the site's `styles.css`, `figure` and `figcaption`, `abbr-popover.js`, and `image-lightbox.js`. Add the article to `articles/index.html`.
+Build `articles/bioenergetics/index.html` in the same structure as the existing article pages (`articles/androgen-overclocking/index.html`). Use the site's `styles.css`, `figure` and `figcaption`, `term-popover.js`, and `image-lightbox.js`. Add the article to `articles/index.html`.
 
 Follow the repo's CLAUDE.md and the Web XP standards for code. Do not reword article prose. Convert it to markup as written. If a sentence looks wrong, list it for Garrett instead of changing it.
 

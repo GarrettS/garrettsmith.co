@@ -2,15 +2,17 @@
 
 Dec 21, 2026
 
+Bioenergetics is the study of how cells release energy from fuel and use it to do work, such as contracting a muscle.
+
 Muscle contraction runs on ATP, adenosine triphosphate, a molecule with a chain of three phosphate groups. Inside the muscle fiber, enzymes break off the last phosphate to release energy, leaving ADP, adenosine diphosphate, and a free phosphate, called inorganic phosphate (Pi). Each of these reactions uses one water molecule and releases a hydrogen ion (H⁺), also called a proton. ADP and Pi together hold less free energy than ATP and water did. Free energy is the energy available to do work, so that difference is what powers the muscle.
 
 Two kinds of enzyme do most of this splitting, myosin and ion pumps. Myosin heads use the energy to pull on actin, which produces force. Each attachment of a myosin head to actin is called a cross-bridge. Ion pumps use the energy to move charged particles across membranes. Calcium pumps pull calcium back into storage so the muscle can relax, and sodium-potassium pumps reset the balance of those ions across the fiber’s membrane, which each electrical impulse needs in order to fire.
 
 Muscle stores only enough ATP for a few seconds of hard work, so it must rebuild ATP from ADP and Pi as fast as it splits it. Splitting and rebuilding run together as a continuous cycle, and three energy systems do the rebuilding.
 
-- **Phosphagen system (ATP-PC).** Phosphocreatine stored in muscle transfers its phosphate to ADP, rebuilding ATP almost instantly. The store runs low within seconds of hard work.
+- **Phosphagen system (ATP-PC).** Phosphocreatine stored in muscle transfers its phosphate to ADP, rebuilding ATP almost instantly. The store runs low within seconds of hard work, and the oxidative system refills it.
 - **Glycolytic system.** In the cytosol, glucose from the blood or from glycogenolysis (breakdown of stored glycogen) is split into two pyruvate molecules. This rebuilds ATP faster than the oxidative system can, without using oxygen.
-- **Oxidative system.** Inside the mitochondria, carbohydrate, fat, and lactate are broken down using oxygen. This rebuilds the most ATP, but at the slowest rate.
+- **Oxidative system.** Inside the mitochondria, the Krebs cycle and oxidative phosphorylation (OXPHOS) break down carbohydrate, fat, and lactate using oxygen. This rebuilds the most ATP, but at the slowest rate.
 
 The systems are linked. The pyruvate that glycolysis makes is also the main carbohydrate fuel for the oxidative system, so glycolysis supplies ATP directly and feeds the mitochondria at the same time. What happens to that pyruvate decides whether muscle makes lactate, which is why lactate runs through most of this article.
 
@@ -18,7 +20,7 @@ The systems are linked. The pyruvate that glycolysis makes is also the main carb
 
 Figure 1. The three energy systems in a muscle fiber. The phosphagen and glycolytic systems work in the cytosol, the oxidative system works in the mitochondria, and all three rebuild the ATP that contraction splits. ATP from the mitochondria also refills phosphocreatine. Pyruvate links glycolysis to the mitochondria or to lactate. Schematic, not to scale.
 
-Together these processes are the subject of bioenergetics, the study of how cells obtain energy from fuel, rebuild ATP, and use it to do work. The article first covers how the three systems share the work and how mitochondria make ATP. It then follows lactate from production to use, explains what clients feel during and after hard exercise, and ends with how to apply all of this in coaching.
+The article first covers how the three systems share the work and how mitochondria make ATP. It then follows lactate from production to use, explains what clients feel during and after hard exercise, and ends with how to apply all of this in coaching.
 
 - [Producing ATP](#m7n7xdbx59e.40329)
   - [The Three Systems Run at Once](#m7n7xdbx59e.40343)
@@ -86,15 +88,15 @@ In the first stage, fuel is converted to acetyl-CoA, which carries a two-carbon 
 In the second stage, oxidative phosphorylation makes ATP in four steps.
 
 1. NADH and FADH₂ transfer the electrons from their hydrogen to the electron transport chain (ETC), a series of protein complexes in the inner mitochondrial membrane.
-2. As the electrons pass down the chain, their energy pumps H⁺ across the inner mitochondrial membrane, building up H⁺ on one side.
-3. The H⁺ flows back across the membrane through an enzyme called ATP synthase, which uses the flow to make ATP from ADP and Pi.
+2. As the electrons pass down the chain, their energy pumps H⁺ from the matrix, the space inside the inner membrane, into the intermembrane space, between the inner and outer membranes.
+3. The H⁺ flows back into the matrix through an enzyme called ATP synthase, which uses the flow to make ATP from ADP and Pi.
 4. At the end of the chain, oxygen accepts the spent electrons and picks up H⁺, forming water.
 
 Steps 2 and 4 are the work of the ETC, which builds the proton gradient, the difference in H⁺ across the membrane. Step 3 is ATP synthase using that gradient. Together, these steps make up oxidative phosphorylation (OXPHOS). Each NADH delivers its electrons at the start of the chain, at complex I, and yields about 2.5 ATP. Each FADH₂ delivers its electrons one step later, at coenzyme Q, skipping the pumping at complex I, and yields about 1.5 ATP.
 
 *Image: Close-up of one short stretch of a mitochondrion's edge, from a thin band of cytosol through the outer membrane, intermembrane space, and inner membrane to the matrix. A small whole mitochondrion sits in the upper-left corner; a tapered teal arrow runs from its outer membrane to the enlarged outer membrane, and a tapered gold arrow runs from its inner membrane to the enlarged inner membrane. Complexes I to IV, coenzyme Q, and cytochrome c pass electrons along the inner membrane; complexes I, III, and IV pump H+ into the intermembrane space; H+ flows back through ATP synthase, which makes ATP in the matrix; oxygen and H+ form water at complex IV. At the right, an exchanger moves ATP out and ADP in, creatine kinase makes phosphocreatine, and phosphocreatine leaves through a channel in the outer membrane. Numbered markers 1 to 4 match the four steps in the text*
 
-Figure 2. Oxidative phosphorylation on the inner mitochondrial membrane. The whole mitochondrion is at the upper left, and the rest of the figure magnifies one short stretch of its edge. The teal arrow leads from its outer membrane to the enlarged outer membrane, and the gold arrow leads from its inner membrane to the enlarged inner membrane. The numbers match the four steps above. NADH and FADH₂ pass electrons (e⁻) to the chain (1). Coenzyme Q (Q) and cytochrome c (c) carry them between complexes I to IV. Complexes I, III, and IV use the electrons’ energy to pump H⁺ into the intermembrane space (2). The H⁺ flows back into the matrix through ATP synthase, which makes ATP (3). At complex IV, oxygen accepts the spent electrons and picks up H⁺, forming water (4). At the right, an exchanger in the inner membrane moves ATP out and ADP in, creatine kinase uses that ATP to make phosphocreatine (PCr) from creatine, and PCr leaves the mitochondrion through a channel in the outer membrane. Schematic, not to scale.
+Figure 2. Oxidative phosphorylation on the inner mitochondrial membrane. The whole mitochondrion is at the upper left, and the rest of the figure magnifies one short stretch of its edge. The teal arrow leads from its outer membrane to the enlarged outer membrane, and the gold arrow leads from its inner membrane to the enlarged inner membrane. The numbers match the four steps above. Coenzyme Q (Q) and cytochrome c (c) carry electrons (e⁻) between complexes I to IV. At the right, an exchanger in the inner membrane moves ATP out and ADP in, creatine kinase uses that ATP to make phosphocreatine (PCr) from creatine, and PCr leaves the mitochondrion through a channel in the outer membrane. Schematic, not to scale.
 
 This also shows where inhaled oxygen goes and where exhaled CO₂ comes from. Inhaled oxygen is used only at the end of the chain, where it becomes water. The CO₂ comes from the fuel’s carbon, cut off one carbon at a time with two oxygen atoms attached. The fuel supplies about half of that oxygen, and water molecules added during the Krebs cycle supply the rest. The fuel’s hydrogen ends up in water. For one lactate, the net result is C₃H₅O₃⁻ + H⁺ + 3 O₂ → 3 CO₂ + 3 H₂O.
 
@@ -117,10 +119,6 @@ pyruvate + NADH + H⁺  ⇌  lactate + NAD⁺
 ```
 
 Both routes run all the time, even at rest. As intensity rises, faster glycolysis produces more pyruvate and NADH, which favors lactate production and frees the NAD⁺ that keeps glycolysis running. Making lactate is how muscle sustains fast ATP production. It is not a failure of the system.
-
-*Image: Driver cells make lactate from pyruvate to free NAD+; lactate travels through the blood to recipient cells, which turn it back into pyruvate and NADH for the electron transport chain, or to the liver and kidneys, which rebuild it into glucose*
-
-Figure 3. Working fibers make lactate to free NAD⁺ for glycolysis. Recipient cells turn lactate back into pyruvate, making NADH for the electron transport chain, and the liver and kidneys rebuild some of it into glucose. Adapted from Brooks et al. (2023).
 
 ### Lactate and Lactic Acid
 
@@ -146,11 +144,15 @@ lactate       CH3 – CH(OH) – COO⁻
 
 ### The Lactate Shuttle
 
-**The charge changes how the molecule moves.** Lactic acid is neutral, so it can cross cell membranes. Lactate carries a negative charge, so it crosses membranes poorly on its own. It moves in and out of cells through transporter proteins called monocarboxylate transporters (MCTs), which carry each lactate together with one H⁺. Fast fibers export lactate mainly through MCT4, and slow fibers and the heart take it up mainly through MCT1. Both transporters can move lactate in either direction, with the direction set by the lactate and H⁺ gradients across the membrane ([Juel and Halestrap, 1999](https://pubmed.ncbi.nlm.nih.gov/10358105/)). Because each lactate travels with an H⁺, export also helps clear acid from working fibers.
+The lactate shuttle is the movement of lactate from where it is made to where it is used, whether between tissues, between cells, or within one cell ([Brooks, 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372)). Within one cell, lactate made in the cytosol turns back into pyruvate, which the same cell’s mitochondria burn (Figure 3). Brooks also proposed that mitochondria take up lactate directly, but other labs found no direct lactate oxidation in isolated muscle mitochondria (for example, [Sahlin et al., 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290342)). Despite the shared word, the lactate shuttle differs from the mitochondrial shuttles described earlier. It moves whole lactate molecules, while the mitochondrial shuttles move only the electrons from NADH, carried on other molecules, into the mitochondria.
 
-This movement of lactate between cells and tissues is called the lactate shuttle ([Brooks, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7498672)). Despite the shared word, it differs from the mitochondrial shuttles described earlier. The lactate shuttle moves whole lactate molecules between cells and tissues, while the mitochondrial shuttles move only the electrons from NADH, carried on other molecules, into the mitochondria. Brooks calls cells that release lactate driver cells and cells that take it up recipient cells. A cell can switch roles as its activity and conditions change.
+Between cells, the shuttle carries lactate from driver cells to recipient cells. Driver cells release lactate into the fluid around them. Recipient cells take it up and burn it for energy. Liver and kidney cells also rebuild it into glucose, which returns to the blood and can fuel muscle again (the Cori cycle, described under Rebuilt into Glucose). Cells can switch roles. Slow fibers, for example, take up lactate during exercise and release it after a carbohydrate meal.
 
-Use “lactate” for the molecule muscle produces, and treat its buildup separately from the rise in acidity during intense exercise. “Lactic acid” names the form that still holds its acidic H⁺, which is scarce in the body.
+*Image: Three regions. Left, a working muscle fiber labeled driver cell: glycogen breaks into glucose, glucose becomes pyruvate, LDH converts pyruvate and lactate in both directions, and pyruvate enters the fiber's own mitochondrion. Lactate leaves the fiber and the circulation carries it to recipient cells: another muscle fiber beside a capillary, whose mitochondria turn lactate back into pyruvate and burn it, and the liver and kidneys, which rebuild lactate into glucose. Lines from the liver and the kidneys join into one arrow along the bottom that returns glucose to the first fiber, labeled Cori cycle*
+
+Figure 3. Lactate production, transport, and reuse. A working muscle fiber (driver cell) breaks glycogen into glucose and glucose into pyruvate. LDH turns some pyruvate into lactate, which frees NAD⁺ for glycolysis, and turns lactate back into pyruvate, which the fiber’s own mitochondria burn. Lactate that leaves the fiber travels in the blood to recipient cells. Other muscle fibers burn it in their mitochondria, and the liver and kidneys rebuild it into glucose, which returns to muscle in the Cori cycle. Adapted from Brooks et al. (2023).
+
+Lactate needs a transporter to cross cell membranes. Lactic acid is neutral, so it can cross cell membranes. Lactate carries a negative charge, so it crosses membranes poorly on its own. It moves in and out of cells through transporter proteins called monocarboxylate transporters (MCTs), which carry each lactate together with one H⁺. Fast fibers export lactate mainly through MCT4, and slow fibers and the heart take it up mainly through MCT1. Both transporters can move lactate in either direction, with the direction set by the lactate and H⁺ gradients across the membrane ([Juel and Halestrap, 1999](https://pubmed.ncbi.nlm.nih.gov/10358105/)). Because each lactate travels with an H⁺, export also helps clear acid from working fibers.
 
 ### What Happens to Lactate
 
@@ -453,6 +455,8 @@ The terms below are defined where they first appear in the text. This table coll
 - [Spencer and Gastin, Energy System Contribution During 200- to 1500-m Running in Highly Trained Athletes (2001)](https://ocw.ehu.eus/file.php/154/jarduera_fisikoaren_eta_kirolaren_fisiologia/pdf/Energy%20system%20contribution.pdf)
 - Serresse et al., [Estimation of the Contribution of the Various Energy Systems During Maximal Work of Short Duration (1988)](https://thieme-connect.de/products/all/doi/10.1055/s-2007-1025051)
 - [Brooks, The Tortuous Path of Lactate Shuttle Discovery (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7498672)
+- [Brooks, Cell–cell and intracellular lactate shuttles (2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372)
+- [Sahlin et al., No evidence of an intracellular lactate shuttle in rat skeletal muscle (2002)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290342)
 - [Brooks et al., Lactate as a Myokine and Exerkine (2023)](https://pubmed.ncbi.nlm.nih.gov/36633863/)
 - [Lactate Metabolism: Historical Context, Prior Misinterpretations, and Current Understanding (2018)](https://pubmed.ncbi.nlm.nih.gov/29322250/)
 - [Juel and Halestrap, Lactate Transport in Skeletal Muscle: Role and Regulation of the Monocarboxylate Transporter (1999)](https://pubmed.ncbi.nlm.nih.gov/10358105/)

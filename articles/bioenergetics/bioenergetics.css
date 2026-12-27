@@ -21,10 +21,10 @@
 
   --pathway-text-label: 17px;
   --pathway-text-title: 17.5px;
-  --pathway-text-symbol: 52px;
-  --pathway-text-marker: 54px;
-  --pathway-text-name: 44px;
-  --pathway-text-joined: 40px;
+  --pathway-text-symbol: 30px;
+  --fiber-text-label: 15.5px;
+  --fiber-text-title: 16.5px;
+  --pathway-stroke-width: 2.8;
   --pathway-text-place: 19px;
   --chart-text: 16px;
 
@@ -38,7 +38,6 @@
   --space-block: 1.4rem;
   --radius-icon: .4rem;
   --radius-figure: .6rem;
-  --key-size: 1.4rem;
   --line-height-compact: 1.5;
   --line-height-caption: 1.6;
   --border-figure: 1px solid var(--color-border);
@@ -66,8 +65,6 @@
 
 @media (min-width: 40rem) {
   :root {
-    --pathway-text-symbol: 30px;
-    --pathway-text-name: 30px;
     --chart-text: 11px;
   }
 }
@@ -208,6 +205,14 @@
     --system-color: var(--color-inner-membrane);
   }
 
+  .fuel {
+    --system-color: var(--color-diagram-ink);
+  }
+
+  .mitochondrion-interior {
+    --system-color: var(--color-anatomy);
+  }
+
   .proton {
     --system-color: var(--color-proton);
   }
@@ -217,9 +222,15 @@
   --system-color: var(--color-anatomy);
 }
 
-.energy-pathways > :where(div) {
-  position: relative;
+.energy-pathways [role="region"] {
   border: var(--border-figure);
+}
+
+/* The drawing keeps a readable size, and its box scrolls sideways when it is wider
+   than the column. */
+.energy-pathways :where([role="region"] > div) {
+  position: relative;
+  min-width: 48rem;
   background-color: var(--color-diagram-ground);
 
   img {
@@ -239,48 +250,13 @@
     fill: var(--color-diagram-ink);
     font-family: var(--font-body);
   }
-
 }
 
-/* All values are in the overlay's 1344 by 756 units. The art starts at 176, 100 in
-   them. The label layout keeps room at the left for the anatomy labels, and the
-   marker layout starts at the fiber. */
 .muscle-fiber {
-  --crop-left: 158;
-  --crop-top: 100;
-  --crop-width: 1150;
-  --crop-height: 656;
-  --pathway-text-label: 16.3px;
+  --pathway-text-label: var(--fiber-text-label);
+  --pathway-text-title: var(--fiber-text-title);
 
-  aspect-ratio: var(--crop-width) / var(--crop-height);
-  overflow: hidden;
-
-  .lightbox-link {
-    position: absolute;
-    inset: 0;
-  }
-
-  :is(img, svg) {
-    position: absolute;
-    inset: auto;
-    top: calc((var(--start-top) - var(--crop-top)) / var(--crop-height) * 100%);
-    left: calc((var(--start-left) - var(--crop-left)) / var(--crop-width) * 100%);
-    width: calc(var(--drawn-width) / var(--crop-width) * 100%);
-    max-width: none;
-    height: auto;
-  }
-
-  svg {
-    --start-left: 0;
-    --start-top: 0;
-    --drawn-width: 1344;
-  }
-
-  img {
-    --start-left: 176;
-    --start-top: 100;
-    --drawn-width: 1128;
-  }
+  min-width: 54rem;
 }
 
 /* The close-up crops 40 of the art's 756 rows from the top and 8 from the
@@ -295,12 +271,18 @@
   path {
     fill: none;
     stroke: var(--system-color);
-    stroke-width: 6;
+    stroke-width: var(--pathway-stroke-width);
   }
 
   .atp-cycle {
     fill: var(--color-diagram-ground);
     fill-opacity: .7;
+  }
+
+  .krebs-cycle {
+    fill: none;
+    stroke: var(--color-oxidative);
+    stroke-width: var(--pathway-stroke-width);
   }
 }
 
@@ -316,7 +298,7 @@
   fill: var(--color-inner-membrane-callout);
 }
 
-:is(.pathway-annotations, .pathway-names) text {
+.pathway-annotations text {
   fill: var(--system-color, var(--color-diagram-ink));
   stroke: var(--color-diagram-ground);
   stroke-linejoin: round;
@@ -324,7 +306,6 @@
 }
 
 .pathway-annotations {
-  display: none;
   font-size: var(--pathway-text-label);
 
   text {
@@ -341,7 +322,7 @@
   }
 
   :is(.reaction-equation, .energy-carrier, .mitochondrial-process,
-      .fuel-inputs, .enzyme, .mitochondrial-callout) {
+      .mitochondrial-callout) {
     font-weight: var(--weight-label);
   }
 
@@ -386,105 +367,6 @@
 
   text {
     fill: var(--system-color, var(--color-diagram-ink));
-  }
-}
-
-.pathway-key {
-  --marker-fill: var(--color-diagram-ink);
-  --marker-outline: var(--color-diagram-ground);
-  --marker-letter: var(--color-diagram-ground);
-
-  circle {
-    fill: var(--marker-fill);
-    stroke: var(--marker-outline);
-    stroke-width: 5;
-  }
-
-  text {
-    fill: var(--marker-letter);
-    font-size: var(--pathway-text-marker);
-    font-weight: var(--weight-title);
-    text-anchor: middle;
-    dominant-baseline: central;
-  }
-}
-
-.pathway-callout {
-  rect {
-    fill: var(--marker-fill);
-    stroke: var(--marker-outline);
-    stroke-width: 4;
-  }
-
-  text {
-    fill: var(--marker-letter);
-    font-size: var(--pathway-text-joined);
-    font-weight: var(--weight-label);
-    text-anchor: middle;
-    dominant-baseline: central;
-  }
-}
-
-.pathway-names {
-  font-size: var(--pathway-text-name);
-  font-weight: var(--weight-label);
-
-  text {
-    stroke-width: 10;
-    dominant-baseline: central;
-  }
-
-  circle {
-    fill: var(--color-diagram-ground);
-    stroke: var(--system-color, var(--color-anatomy));
-    stroke-width: 6;
-  }
-}
-
-.energy-pathways :is(.energy-system, .oxphos-step) {
-  --marker-fill: var(--system-color, var(--color-diagram-ink));
-  --marker-letter: var(--color-diagram-ground);
-}
-
-/* The key sits on the page, which is dark in the dark theme. */
-.energy-pathways li .oxphos-step {
-  --marker-fill: var(--color-text);
-  --marker-letter: var(--color-bg);
-}
-
-.energy-pathways .pathway-detail {
-  --marker-fill: var(--color-diagram-ground);
-  --marker-outline: var(--system-color, var(--color-diagram-ink));
-  --marker-letter: var(--system-color, var(--color-diagram-ink));
-}
-
-#bioenergetics .energy-pathways > ul {
-  display: grid;
-  gap: var(--space-sm) var(--space-2xl);
-  margin: var(--space-lg) 0;
-  padding: 0;
-  list-style: none;
-  font-family: var(--font-body);
-  font-size: var(--text-sm);
-  line-height: var(--line-height-compact);
-
-  li {
-    position: relative;
-    margin: 0;
-    padding-left: var(--space-indent);
-  }
-
-  b {
-    position: absolute;
-    left: 0;
-    width: var(--key-size);
-    border-radius: 50%;
-    background-color: var(--marker-fill, var(--color-text));
-    box-shadow: inset 0 0 0 .125rem var(--marker-outline, transparent);
-    color: var(--marker-letter, var(--color-bg));
-    font-size: var(--text-xs);
-    line-height: var(--key-size);
-    text-align: center;
   }
 }
 
@@ -694,20 +576,6 @@
   }
 }
 
-/* The labels shrink towards the arrow they belong to once the art is wider. */
-@media (min-width: 40rem) {
-  .pathway-callout {
-    transform: scale(.72);
-  }
-}
-
-/* The markers shrink once the art is wide enough to keep their letters readable. */
-@media (min-width: 48rem) {
-  .pathway-key {
-    transform: scale(.7);
-  }
-}
-
 @media (min-width: 64rem) {
   #bioenergetics :is(.energy-pathways, .exercise-experiences) {
     width: var(--wide-figure);
@@ -735,27 +603,6 @@
     padding-left: calc(
       var(--experience-name-width) + var(--space-indent) + var(--experience-border)
     );
-  }
-}
-
-@media (min-width: 64rem) {
-  .muscle-fiber {
-    --crop-left: 64;
-    --crop-width: 1280;
-  }
-
-  .pathway-annotations {
-    display: block;
-  }
-
-  .pathway-names,
-  .pathway-keys,
-  #bioenergetics .energy-pathways > ul {
-    display: none;
-  }
-
-  .energy-transfer path {
-    stroke-width: 2.8;
   }
 }
 

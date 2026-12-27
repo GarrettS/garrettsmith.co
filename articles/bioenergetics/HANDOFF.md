@@ -20,7 +20,7 @@ Every figure title and caption goes in HTML, never inside the image. Labels that
 
 ### Figure 1, the Three Energy Systems
 
-The art is `media/fiber-base.png` (1128 × 656, starting at 176, 100 in the 1344 × 756 overlay), a text-free cutaway of a muscle fiber. `media/fig1-labeled.png` shows the finished labels, and `tools/fig1_overlay.py` holds their exact coordinates. The script draws on a 1344 × 806 canvas with the art in the top 756 px. Convert its coordinates to percentages of 1344 × 756 for the overlay.
+The art is `media/fiber-base.webp` (1304 × 668, the same units as the overlay), a text-free cutaway of a muscle fiber. `media/fig1-labeled.png` shows the finished labels, and `tools/fig1_overlay.py` holds their exact coordinates. The script draws on a 1344 × 806 canvas with the art in the top 756 px. Convert its coordinates to percentages of 1344 × 756 for the overlay.
 
 The title, subtitle, and footer strip drawn in the reference move into the `figcaption`, together with the doc's caption from `source/article.md`.
 
@@ -36,7 +36,7 @@ Figures 1 and 2 share one color code.
 The art is `media/etc-base.png`, a text-free close-up of the two mitochondrial membranes. `media/fig2-oxphos-labeled.png` shows the finished figure, and `tools/fig2_overlay.py` builds it. The script does four things.
 
 1. It crops the close-up to y 40–748, which trims the empty cytosol above and the matrix below.
-2. It places the whole mitochondrion from `fiber-base.png`, crop box (880, 370, 1200, 630), at half size in the upper-left corner, with its pink background removed and a thin white edge.
+2. It places the whole mitochondrion from the earlier `fiber-base.png` (in git history), crop box (880, 370, 1200, 630), at half size in the upper-left corner, with its pink background removed and a thin white edge.
 3. It draws two tapered arrows. The teal arrow runs from the mitochondrion's outer membrane, at its right tip, to the enlarged outer membrane. The gold arrow runs from its inner membrane, just inside the lower edge, to the enlarged inner membrane. Both start narrow and widen to the arrowhead. Garrett noted that the gold arrow should start a few pixels deeper, on the gold of the cristae.
 4. It places every label and the numbered markers 1 to 4.
 

@@ -228,7 +228,15 @@ Several processes limit the rise. Breaking down phosphocreatine consumes H⁺, a
 H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O
 ```
 
-This extra CO₂ is one reason breathing rises faster than oxygen use at higher intensities. Chemoreceptors that sense CO₂ and acidity, signals from the brain that drive movement, and feedback from working muscle also raise breathing. Together they make speech harder as intensity rises, which is why the talk test in the coaching section works as an approximation.
+This reaction also makes water (H₂O), which mixes into the blood in an amount too small to matter. The extra CO₂ is one reason breathing rises faster than oxygen use at higher intensities. Chemoreceptors that sense CO₂ and acidity, signals from the brain that drive movement, and feedback from working muscle also raise breathing. Together they make speech harder as intensity rises, which is why the talk test in the coaching section works as an approximation.
+
+> **Did You Know? Creatine, Acidity, and Lactate**
+>
+> Creatine supplements can help people do more work in repeated short sprints. The main reason is more phosphocreatine. In one study, supplements raised the creatine stored in thigh muscle, and about 20% or more of the creatine taken up was measured as phosphocreatine ([Harris et al., 1992](https://pubmed.ncbi.nlm.nih.gov/1327657/)). A larger store can rebuild more ATP at the fastest rate. In a review of 14 trials of repeated sprints lasting 10 seconds or less, creatine raised average power output ([Glaister and Rhodes, 2022](https://pubmed.ncbi.nlm.nih.gov/36041731/)).
+>
+> The H⁺ effect is a small extra. Rebuilding ATP from phosphocreatine consumes H⁺, but splitting that ATP releases about as much. The small net uptake comes from the phosphate left over, which binds some H⁺.
+>
+> Creatine does not appear to increase lactate. In the same review, blood lactate after the sprints did not differ significantly between creatine and placebo.
 
 ## What Clients Feel
 
@@ -493,6 +501,8 @@ The terms below are defined where they first appear in the text. This table coll
 - [Resynthesis of Creatine Phosphate in Human Muscle After Exercise in Relation to Intramuscular pH and Availability of Oxygen (1979)](https://pubmed.ncbi.nlm.nih.gov/43580/)
 - [Forbes et al., Short-Term High-Intensity Interval Training Improves Phosphocreatine Recovery Kinetics Following Moderate-Intensity Exercise in Humans (2008)](https://doi.org/10.1139/h08-099)
 - [Hill-Haas et al., Effects of Rest Interval During High-Repetition Resistance Training on Strength, Aerobic Fitness, and Repeated-Sprint Ability (2007)](https://doi.org/10.1080/02640410600874849)
+- [Harris et al., Elevation of Creatine in Resting and Exercised Muscle of Normal Subjects by Creatine Supplementation (1992)](https://pubmed.ncbi.nlm.nih.gov/1327657/)
+- [Glaister and Rhodes, Short-Term Creatine Supplementation and Repeated Sprint Ability: A Systematic Review and Meta-Analysis (2022)](https://pubmed.ncbi.nlm.nih.gov/36041731/)
 - [Zhang et al., Metabolic Regulation of Gene Expression by Histone Lactylation (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6818755/)
 - [Acute and Chronic Resistance Training, Acute Endurance Exercise, nor Physiologically Plausible Lactate In Vitro Affect Skeletal Muscle Lactylation (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11594461/)
 - [Schwane et al., Is Lactic Acid Related to Delayed-Onset Muscle Soreness? (1983)](https://informahealthcare.com/doi/full/10.1080/00913847.1983.11708485)

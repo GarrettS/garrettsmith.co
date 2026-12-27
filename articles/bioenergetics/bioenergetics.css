@@ -107,7 +107,7 @@
     min-width: 38rem;
   }
 
-  .gene-regulation {
+  .did-you-know {
     --callout-bar: var(--color-labs-border);
     --callout-bg: var(--color-labs-bg);
     --callout-icon: url("/articles/bioenergetics/media/icon-flask.svg");

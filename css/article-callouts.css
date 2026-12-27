@@ -1,5 +1,5 @@
 #bioenergetics {
-  .gene-regulation {
+  .did-you-know {
     margin: calc(var(--spacing-unit) * 3) 0;
     padding: calc(var(--spacing-unit) * 2.5);
     border: 1px solid var(--callout-bar);
@@ -10,7 +10,7 @@
     font-size: var(--text-sm);
   }
 
-  .gene-regulation::before {
+  .did-you-know::before {
     content: "";
     float: left;
     width: var(--space-2xl);
@@ -21,7 +21,7 @@
     mask: var(--callout-icon) no-repeat center / contain;
   }
 
-  .gene-regulation h3 {
+  .did-you-know h3 {
     margin: 0 0 calc(var(--spacing-unit) * 1.5);
     font-family: var(--font-body);
     font-size: var(--text-sm);
@@ -29,7 +29,7 @@
     letter-spacing: var(--tracking-label);
   }
 
-  .gene-regulation p:last-child {
+  .did-you-know p:last-child {
     margin-bottom: 0;
   }
 }

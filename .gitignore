@@ -10,3 +10,9 @@
 
 # Editorial style guide (working doc, not published)
 /writing-style.md
+
+# Web XP code-loop output
+review-findings.json
+
+# Files shared with Claude
+claude-dropbox/

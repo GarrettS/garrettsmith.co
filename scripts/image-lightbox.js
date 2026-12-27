@@ -1,5 +1,6 @@
 let lightboxDialog;
 let lightboxImage;
+let lightboxCaption;
 let lightboxStatus;
 let lightboxOriginalLink;
 let lightboxLastTrigger = null;
@@ -13,8 +14,9 @@ function initImageLightbox() {
   lightboxDialog = document.querySelector('dialog.image-lightbox');
   if (typeof lightboxDialog?.showModal !== 'function') return;
 
-  lightboxImage = lightboxDialog.querySelector('.image-lightbox__img');
-  lightboxStatus = lightboxDialog.querySelector('.image-lightbox__status');
+  lightboxImage = lightboxDialog.querySelector('img');
+  lightboxCaption = lightboxDialog.querySelector('figcaption');
+  lightboxStatus = lightboxDialog.querySelector('[role="status"]');
   lightboxOriginalLink = lightboxDialog.querySelector('.image-lightbox__original');
 
   mainContent.addEventListener('click', mainContentClickHandler);
@@ -49,8 +51,9 @@ function openLightbox(link) {
   lightboxOriginalLink.href = link.href;
   lightboxStatus.textContent = 'Loading image…';
   setLightboxState('image-lightbox--loading');
-  lightboxImage.alt = sourceImage ? sourceImage.alt : '';
+  lightboxImage.alt = sourceImage?.alt ?? '';
   lightboxImage.src = link.href;
+  if (lightboxCaption) showLightboxCaption(link);
 
   if (!lightboxDialog.open) lightboxDialog.showModal();
 
@@ -59,6 +62,13 @@ function openLightbox(link) {
   if (lightboxImage.complete && lightboxImage.naturalWidth > 0) {
     lightboxImageLoadHandler();
   }
+}
+
+function showLightboxCaption(link) {
+  const sourceCaption = link.closest('figure')?.querySelector('figcaption');
+  const captionCopy = sourceCaption?.cloneNode(true);
+
+  lightboxCaption.replaceChildren(...(captionCopy?.childNodes ?? []));
 }
 
 function setLightboxState(stateClass) {

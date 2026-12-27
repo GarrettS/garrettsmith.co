@@ -24,6 +24,8 @@
   --pathway-text-symbol: 52px;
   --pathway-text-marker: 54px;
   --pathway-text-name: 44px;
+  --pathway-text-joined: 40px;
+  --pathway-text-place: 19px;
   --chart-text: 16px;
 
   --space-xs: .4rem;
@@ -183,7 +185,7 @@
     display: contents;
   }
 
-  figcaption p:last-child {
+  .figure-description {
     order: 1;
     margin: var(--space-md) 0 0;
   }
@@ -339,7 +341,7 @@
   }
 
   :is(.reaction-equation, .energy-carrier, .mitochondrial-process,
-      .fuel-inputs, .enzyme, .cellular-compartment) {
+      .fuel-inputs, .enzyme, .mitochondrial-callout) {
     font-weight: var(--weight-label);
   }
 
@@ -348,6 +350,15 @@
     fill-opacity: .9;
     stroke: var(--system-color);
     stroke-width: 2;
+  }
+
+  .mitochondrial-callout text {
+    font-size: var(--pathway-text-place);
+    stroke: none;
+  }
+
+  .compartment text {
+    fill: var(--color-diagram-ink);
   }
 
   .oxphos-step circle {
@@ -393,6 +404,22 @@
     fill: var(--marker-letter);
     font-size: var(--pathway-text-marker);
     font-weight: var(--weight-title);
+    text-anchor: middle;
+    dominant-baseline: central;
+  }
+}
+
+.pathway-callout {
+  rect {
+    fill: var(--marker-fill);
+    stroke: var(--marker-outline);
+    stroke-width: 4;
+  }
+
+  text {
+    fill: var(--marker-letter);
+    font-size: var(--pathway-text-joined);
+    font-weight: var(--weight-label);
     text-anchor: middle;
     dominant-baseline: central;
   }
@@ -664,6 +691,13 @@
 
   .energy-transfer path {
     stroke-width: 4;
+  }
+}
+
+/* The labels shrink towards the arrow they belong to once the art is wider. */
+@media (min-width: 40rem) {
+  .pathway-callout {
+    transform: scale(.72);
   }
 }
 

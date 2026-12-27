@@ -46,7 +46,7 @@ The art has one known flaw. Creatine enters the intermembrane space from the sid
 
 ### Figures 3, 4, and 5
 
-Use `media/fig3-redox-shuttle.png`, `media/fig4-driver-recipient.png`, and `media/fig5-signaling.png` as they are, each inside a `figure` with the caption from the doc.
+Use `media/fig3-lactate-production-transport-reuse.webp`, `media/fig4-driver-recipient.png`, and `media/fig5-signaling.png` as they are, each inside a `figure` with the caption from the doc.
 
 - Figure 4's center label was corrected to say that blood carries lactate between tissues and that MCT1 and MCT4 move it into and out of cells. Use this file, not any older copy.
 - Figure 3's title reads "Affector of Redox Change." "Effector" is the usual word. That is unconfirmed against Brooks et al. (2023), so leave it and list it for Garrett.

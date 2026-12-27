@@ -8,9 +8,11 @@ Muscle contraction runs on ATP, adenosine triphosphate, a molecule with a chain 
 
 Two kinds of enzyme do most of this splitting, myosin and ion pumps. Myosin heads use the energy to pull on actin, which produces force. Each attachment of a myosin head to actin is called a cross-bridge. Ion pumps use the energy to move charged particles across membranes. Calcium pumps pull calcium back into storage so the muscle can relax, and sodium-potassium pumps reset the balance of those ions across the fiber’s membrane, which each electrical impulse needs.
 
-Muscle stores only enough ATP for a few seconds of hard work, so it must rebuild ATP from ADP and Pi as fast as it splits it. Splitting and rebuilding run together as a continuous cycle, and three energy systems do the rebuilding.
+Muscle stores only enough ATP for 1 to 2 seconds of maximal effort ([2010 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/); [1992 review](https://pubmed.ncbi.nlm.nih.gov/1581850/)). Any longer effort uses ATP that the muscle has just rebuilt.
 
-- **Phosphagen system (ATP-PC).** Phosphocreatine stored in muscle transfers its phosphate to ADP, rebuilding ATP almost instantly. The store runs low within seconds of hard work, and the oxidative system refills it.
+Rebuilding from ADP and Pi starts at the first contraction and nearly keeps pace with splitting, so ATP never runs out. In one study, ATP in thigh muscle was still about 70% of its resting amount after a 30-second all-out cycling sprint ([Bogdanis et al., 1995](https://pubmed.ncbi.nlm.nih.gov/7714837/)). Even in muscle stimulated to contractile failure, ATP stays above about 60% of its resting amount ([2010 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/)). Fatigue sets in before that point and slows ATP splitting. Splitting and rebuilding run together as a continuous cycle, and three energy systems do the rebuilding.
+
+- **Phosphagen system (ATP-PC).** Phosphocreatine stored in muscle transfers its phosphate to ADP, rebuilding ATP almost instantly. Most of the store is used within 6 seconds of maximal effort ([Gaitanos et al., 1993](https://doi.org/10.1152/jappl.1993.75.2.712)). The oxidative system refills it, largely after the effort eases or stops.
 - **Glycolytic system.** In the cytosol, glucose from the blood or from glycogenolysis (breakdown of stored glycogen) is split into two pyruvate molecules. This rebuilds ATP faster than the oxidative system can, without using oxygen.
 - **Oxidative system.** Inside the mitochondria, the Krebs cycle and oxidative phosphorylation (OXPHOS) break down carbohydrate, fat, and lactate using oxygen. This rebuilds the most ATP, but at the slowest rate.
 
@@ -476,6 +478,9 @@ The terms below are defined where they first appear in the text. This table coll
 
 ## Sources
 
+- [Interaction among Skeletal Muscle Metabolic Energy Systems during Intense Exercise (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/)
+- [Anaerobic Metabolism in Human Skeletal Muscle During Short-Term, Intense Activity (1992)](https://pubmed.ncbi.nlm.nih.gov/1581850/)
+- [Gaitanos et al., Human Muscle Metabolism During Intermittent Maximal Exercise (1993)](https://doi.org/10.1152/jappl.1993.75.2.712)
 - [Gastin and Suppiah, Anaerobic and Aerobic Energy System Contribution During Maximal Exercise (2026)](https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/04/Anaerobic-and-Aerobic-Energy-System-Contribution-During-Maximal-Exercise.pdf)
 - [Spencer and Gastin, Energy System Contribution During 200- to 1500-m Running in Highly Trained Athletes (2001)](https://ocw.ehu.eus/file.php/154/jarduera_fisikoaren_eta_kirolaren_fisiologia/pdf/Energy%20system%20contribution.pdf)
 - Serresse et al., [Estimation of the Contribution of the Various Energy Systems During Maximal Work of Short Duration (1988)](https://thieme-connect.de/products/all/doi/10.1055/s-2007-1025051)

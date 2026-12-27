@@ -86,10 +86,24 @@
             the muscle can relax, and sodium-potassium pumps reset the balance of those
             ions across the fiber’s membrane, which each electrical impulse needs.</p>
 
-          <p>Muscle stores only enough ATP for a few seconds of hard work, so it must
-            rebuild ATP from ADP and Pi as fast as it splits it. Splitting and
-            rebuilding run together as a continuous cycle, and three energy systems do
-            the rebuilding.</p>
+          <p>Muscle stores only enough ATP for 1 to 2 seconds of maximal effort (<a
+            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/"
+            class="citation">2010 review</a>; <a
+            href="https://pubmed.ncbi.nlm.nih.gov/1581850/" class="citation">1992
+            review</a>). Any longer effort uses ATP that the muscle has just
+            rebuilt.</p>
+
+          <p>Rebuilding from ADP and Pi starts at the first contraction and nearly keeps
+            pace with splitting, so ATP never runs out. In one study, ATP in thigh
+            muscle was still about 70% of its resting amount after a 30-second all-out
+            cycling sprint (<a href="https://pubmed.ncbi.nlm.nih.gov/7714837/"
+            class="citation">Bogdanis et al., 1995</a>). Even in muscle stimulated to
+            contractile failure, ATP stays above about 60% of its resting amount (<a
+            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/"
+            class="citation">2010 review</a>). <dfn data-title="A loss of capacity to
+            produce force or power">Fatigue</dfn> sets in before that point and slows
+            ATP splitting. Splitting and rebuilding run together as a continuous cycle,
+            and three energy systems do the rebuilding.</p>
 
           <ul>
             <li><strong><dfn data-title="The energy system that rebuilds ATP from
@@ -97,9 +111,12 @@
               data-title="Phosphocreatine, a store in muscle that transfers its
               phosphate to ADP, rebuilding ATP almost instantly">Phosphocreatine</dfn>
               stored in muscle transfers its phosphate to ADP, rebuilding ATP almost
-              instantly. The store runs low within seconds of hard work, and the <dfn
-              data-title="The energy system that rebuilds ATP in the mitochondria using
-              oxygen">oxidative system</dfn> refills it.</li>
+              instantly. Most of the store is used within 6 seconds of maximal effort
+              (<a href="https://doi.org/10.1152/jappl.1993.75.2.712"
+              class="citation">Gaitanos et al., 1993</a>). The <dfn data-title="The
+              energy system that rebuilds ATP in the mitochondria using
+              oxygen">oxidative system</dfn> refills it, largely after the effort eases
+              or stops.</li>
             <li><strong><dfn data-title="The energy system that rebuilds ATP through
               glycolysis, outside the mitochondria and without oxygen">Glycolytic
               system</dfn>.</strong> In the <dfn data-title="The liquid that fills a
@@ -163,7 +180,7 @@
                       passes NADH and FADH₂ to the electron transport chain and ATP
                       synthase, where O₂ becomes H₂O.">
                 </a>
-                <svg viewBox="0 0 1304 668" aria-hidden="true">
+                <svg class="wide-view" viewBox="0 0 1304 668" aria-hidden="true">
                   <defs>
                   <marker id="fiber-phosphagen" class="phosphagen" viewBox="0 0 10 10"
                     refX="8" refY="5" markerWidth="4.5" markerHeight="4.5"
@@ -348,6 +365,201 @@
                 <path class="oxidative" marker-end="url(#fiber-oxidative)" d="M1090
                     614V588"/>
                 <path class="fuel" marker-end="url(#fiber-fuel)" d="M1210 586V612"/>
+                  </g>
+                </svg>
+                <svg class="stacked-view" viewBox="0 0 400 1323" aria-hidden="true">
+                  <defs>
+                  <marker id="stacked-phosphagen" class="phosphagen" viewBox="0 0 10 10"
+                    refX="8" refY="5" markerWidth="4.5" markerHeight="4.5"
+                    orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z"/></marker>
+                <marker id="stacked-glycolytic" class="glycolytic" viewBox="0 0 10 10"
+                  refX="8" refY="5" markerWidth="4.5" markerHeight="4.5"
+                  orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z"/></marker>
+                <marker id="stacked-oxidative" class="oxidative" viewBox="0 0 10 10"
+                  refX="8" refY="5" markerWidth="4.5" markerHeight="4.5"
+                  orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z"/></marker>
+                <marker id="stacked-inner-membrane" class="inner-membrane"
+                  viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5"
+                  markerHeight="4.5" orient="auto-start-reverse"><path d="M0 0 10 5 0
+                  10Z"/></marker>
+                <marker id="stacked-fuel" class="fuel" viewBox="0 0 10 10" refX="8"
+                  refY="5" markerWidth="4.5" markerHeight="4.5"
+                  orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z"/></marker>
+                  </defs>
+                  <svg x="0" y="324" width="400" height="379"
+                    viewBox="140 15 689.7 653.4">
+                    <image href="media/fiber-base.webp" width="1304" height="668"/>
+                  </svg>
+                  <g class="energy-transfer">
+                  <circle class="atp-cycle" cx="196" cy="520" r="55"/>
+                <path class="phosphagen" marker-end="url(#stacked-phosphagen)" d="M179.9
+                    475.8A47 47 0 0 0 179.9 564.2"/>
+                <path class="oxidative" marker-end="url(#stacked-oxidative)" d="M212.1
+                    564.2A47 47 0 0 0 212.1 475.8"/>
+                <path class="phosphagen" marker-end="url(#stacked-phosphagen)" d="M196
+                    469V424"/>
+                <path class="phosphagen" marker-end="url(#stacked-phosphagen)" d="M142
+                    469Q190 458 216 473"/>
+                <path class="glycolytic" marker-end="url(#stacked-glycolytic)" d="M136
+                    560Q168 580 204 569"/>
+                <path class="inner-membrane" marker-end="url(#stacked-inner-membrane)"
+                    d="M262 572Q262 556 248 546"/>
+                <path class="inner-membrane" marker-end="url(#stacked-inner-membrane)"
+                    d="M350 502Q290 436 142 460"/>
+                <path class="glycolytic" marker-end="url(#stacked-glycolytic)" d="M100
+                    570V580Q100 598 150 598T258 588"/>
+                <path class="glycolytic" marker-start="url(#stacked-glycolytic)"
+                    marker-end="url(#stacked-glycolytic)" d="M192 600V615"/>
+                <path class="glycolytic" marker-start="url(#stacked-glycolytic)"
+                    marker-end="url(#stacked-glycolytic)" d="M192 633V668"/>
+                <path class="glycolytic" marker-end="url(#stacked-glycolytic)" d="M46
+                    670V572"/>
+                <path class="oxidative" marker-end="url(#stacked-oxidative)" d="M268
+                    670V600"/>
+                  </g>
+                  <g class="pathway-annotations">
+                  <rect class="phosphagen" x="1" y="1" width="190" height="232" rx="8"/>
+                <text x="9" y="21" class="pathway-name phosphagen">1. Phosphagen
+                    System</text>
+                <text x="9" y="39" class="pathway-name phosphagen">(ATP-PC)</text>
+                <text x="9" y="57" class="pathway-explanation">In cytosol</text>
+                <text x="9" y="75" class="pathway-explanation">Near myofibrils</text>
+                <text x="9" y="93" class="reaction-equation">PCr + ADP → Cr + ATP</text>
+                <text x="9" y="111">Instant ATP</text>
+                <text x="9" y="129">regeneration</text>
+                <text x="9" y="147">Small store runs low</text>
+                <text x="9" y="165">within seconds</text>
+                <rect class="glycolytic" x="199" y="1" width="200" height="232" rx="8"/>
+                <text x="207" y="21" class="pathway-name glycolytic">2. Glycolytic
+                    System</text>
+                <text x="207" y="39" class="pathway-explanation">In cytosol</text>
+                <text x="207" y="57" class="pathway-explanation">Does not require
+                    O₂</text>
+                <text x="207" y="75" class="reaction-equation">Glucose → G6P</text>
+                <text x="207" y="93" class="reaction-equation">→ 2 Pyruvate</text>
+                <text x="207" y="111">Stored glycogen ↔ G6P</text>
+                <text x="207" y="129" class="pathway-explanation">(glycogenolysis
+                    ↔</text>
+                <text x="207" y="147" class="pathway-explanation">glycogenesis)</text>
+                <text x="207" y="165">Lactate (LDH):</text>
+                <text x="207" y="183">always some, more as</text>
+                <text x="207" y="201">glycolysis outpaces</text>
+                <text x="207" y="219">mitochondrial uptake</text>
+                <g class="anatomy-callouts">
+                  <path d="M196 266 196 384"/><circle cx="196" cy="384" r="3"/>
+                  <path d="M26 308 15 386"/><circle cx="15" cy="386" r="3"/>
+                  <path d="M145 290 129 350"/><circle cx="129" cy="350" r="3"/>
+                  <path d="M236 308 230 343"/><circle cx="230" cy="343" r="3"/>
+                  <path d="M345 290 337 347"/><circle cx="337" cy="347" r="3"/>
+                  <path d="M44 708 60 679"/><circle cx="60" cy="679" r="3"/>
+                  <path d="M350 616 345 586"/><circle cx="345" cy="586" r="3"/>
+                  <path d="M388 546V739"/>
+                </g>
+                <text x="2" y="261">Myofibrils <tspan
+                    class="pathway-explanation">(contractile proteins)</tspan></text>
+                <text x="2" y="286">Cell membrane</text>
+                <text x="2" y="304" class="pathway-explanation">(sarcolemma)</text>
+                <text x="114" y="286">T-tubules</text>
+                <text x="204" y="286">Nuclei</text>
+                <text x="204" y="304" class="pathway-explanation">(many per
+                    fiber)</text>
+                <text x="398" y="286" text-anchor="end">Mitochondria</text>
+                <text x="2" y="722">Blood capillary <tspan
+                    class="pathway-explanation">with red blood cells</tspan></text>
+                <text x="384" y="630" text-anchor="end">Mitochondrion</text>
+                <text x="384" y="648" text-anchor="end">(enlarged)</text>
+                <rect class="phosphagen" x="18" y="450" width="122" height="26" rx="8"/>
+                <text x="25" y="469" class="pathway-name phosphagen">1.
+                    Phosphagen</text>
+                <rect class="glycolytic" x="24" y="542" width="112" height="26" rx="8"/>
+                <text x="31" y="561" class="pathway-name glycolytic">2.
+                    Glycolytic</text>
+                <text x="188" y="445" text-anchor="end">powers contraction</text>
+                <text x="137" y="498" text-anchor="end">ATP split</text>
+                <text x="137" y="514" text-anchor="end">during</text>
+                <text x="137" y="530" text-anchor="end">contraction</text>
+                <text x="256" y="500">ATP rebuilt</text>
+                <text x="256" y="516">by all 3</text>
+                <text x="256" y="532">systems</text>
+                <text x="398" y="445" class="inner-membrane" text-anchor="end">ATP
+                    refills PCr</text>
+                <text x="398" y="462" class="inner-membrane" text-anchor="end">(creatine
+                    kinase)</text>
+                <text x="226" y="586" class="energy-carrier inner-membrane">ATP</text>
+                <text x="108" y="589" class="energy-carrier glycolytic">Pyruvate</text>
+                <text x="192" y="629" class="energy-carrier glycolytic"
+                    text-anchor="middle">Lactate</text>
+                <text x="184" y="647" class="glycolytic" text-anchor="end">Lactate to
+                    and</text>
+                <text x="184" y="664" class="glycolytic" text-anchor="end">from
+                    blood</text>
+                <text x="54" y="612" class="glycolytic">Glucose</text>
+                <text x="54" y="629" class="glycolytic">(GLUT4)</text>
+                <text x="262" y="656" class="oxidative" text-anchor="end">O₂</text>
+                <text x="196" y="502" class="pathway-name"
+                    text-anchor="middle">ATP</text>
+                <text x="196" y="519" class="pathway-explanation"
+                    text-anchor="middle">ATP–ADP</text>
+                <text x="196" y="535" class="pathway-explanation"
+                    text-anchor="middle">CYCLE</text>
+                <text x="196" y="552" class="pathway-name" text-anchor="middle">ADP +
+                    Pi</text>
+                  </g>
+                  <g transform="translate(-902 660)">
+                    <g class="pathway-annotations">
+                    <rect class="mitochondrion-interior" x="905" y="80" width="395"
+                      height="580" rx="8"/>
+                <text x="918" y="103" class="pathway-name">Inside mitochondria</text>
+                <rect class="oxidative" x="918" y="114" width="369" height="66" rx="8"/>
+                <text x="927" y="134" class="pathway-name oxidative">3. Oxidative
+                    System</text>
+                <text x="927" y="152" class="pathway-explanation">Inside mitochondria ·
+                    Requires O₂</text>
+                <text x="927" y="170">Slow rate · High capacity</text>
+                <text x="918" y="218" class="energy-carrier glycolytic">Pyruvate</text>
+                <text x="918" y="265" class="energy-carrier">Fatty acids</text>
+                <text x="918" y="312" class="energy-carrier">Amino acids</text>
+                <text x="1096" y="218" class="pathway-explanation">PDH</text>
+                <text x="1014" y="253" class="pathway-explanation">beta-oxidation</text>
+                <text x="1112" y="307" class="pathway-explanation">several routes</text>
+                <text x="1244" y="265" class="mitochondrial-process oxidative"
+                    text-anchor="middle">Acetyl-CoA</text>
+                <text x="1170" y="398" class="mitochondrial-process oxidative"
+                    text-anchor="middle">Krebs cycle</text>
+                <text x="1170" y="416" class="oxidative"
+                    text-anchor="middle">(matrix)</text>
+                <text x="1260" y="407">CO₂</text>
+                <text x="1170" y="493" class="energy-carrier" text-anchor="middle">NADH
+                    and FADH₂</text>
+                <rect class="inner-membrane" x="1010" y="533" width="277" height="50"
+                  rx="8"/>
+                <text x="1148" y="553" class="mitochondrial-process inner-membrane"
+                    text-anchor="middle">ETC + ATP synthase</text>
+                <text x="1148" y="571" class="inner-membrane"
+                    text-anchor="middle">(inner membrane, Figure 2)</text>
+                <text x="1090" y="630" class="oxidative" text-anchor="middle">O₂</text>
+                <text x="1210" y="630" text-anchor="middle">H₂O</text>
+                    </g>
+                    <g class="energy-transfer">
+                    <path class="glycolytic" marker-end="url(#stacked-glycolytic)"
+                        d="M990 211 1204 243"/>
+                <path class="fuel" marker-end="url(#stacked-fuel)" d="M1005 260H1193"/>
+                <path class="fuel" marker-end="url(#stacked-fuel)" d="M1014 306 1204
+                    278"/>
+                <path class="fuel" marker-end="url(#stacked-fuel)" d="M958 320Q980 396
+                    1114 400"/>
+                <path class="oxidative" marker-end="url(#stacked-oxidative)" d="M1240
+                    274 1200 351"/>
+                <circle class="krebs-cycle" cx="1170" cy="402" r="52"/>
+                <path class="fuel" marker-end="url(#stacked-fuel)" d="M1224 402H1254"/>
+                <path class="oxidative" marker-end="url(#stacked-oxidative)" d="M1170
+                    456V475"/>
+                <path class="oxidative" marker-end="url(#stacked-oxidative)" d="M1170
+                    501V530"/>
+                <path class="oxidative" marker-end="url(#stacked-oxidative)" d="M1090
+                    614V588"/>
+                <path class="fuel" marker-end="url(#stacked-fuel)" d="M1210 586V612"/>
+                    </g>
                   </g>
                 </svg>
               </div>
@@ -1341,9 +1553,8 @@ lactate       CH3 – CH(OH) – COO⁻</pre>
 
           <p>The burn is a sensation, separate from the processes that weaken
             contraction. Sensory nerve endings in muscle respond to the chemical
-            environment, and they signal <dfn data-title="A loss of capacity to produce
-            force or power">fatigue</dfn> and pain as three substances rise together. H⁺
-            is one, and lactate is another. The third is <abbr
+            environment, and they signal fatigue and pain as three substances rise
+            together. H⁺ is one, and lactate is another. The third is <abbr
             title="adenosine triphosphate">ATP</abbr> released from working cells into
             the fluid around them, where it acts as a chemical signal rather than an
             energy source. In a human infusion study, single substances produced no
@@ -2236,6 +2447,15 @@ lactate       CH3 – CH(OH) – COO⁻</pre>
         <section id="references" class="article-references">
           <h2>Sources <a href="#references" aria-label="Link to this section">🔗</a></h2>
 
+          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/"
+            class="citation">Interaction among Skeletal Muscle Metabolic Energy Systems
+            during Intense Exercise (2010)</a></p>
+          <p><a href="https://pubmed.ncbi.nlm.nih.gov/1581850/"
+            class="citation">Anaerobic Metabolism in Human Skeletal Muscle During
+            Short-Term, Intense Activity (1992)</a></p>
+          <p><a href="https://doi.org/10.1152/jappl.1993.75.2.712"
+            class="citation">Gaitanos et al., Human Muscle Metabolism During
+            Intermittent Maximal Exercise (1993)</a></p>
           <p><a
             href="https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/04/Anaerobic-and-Aerobic-Energy-System-Contribution-During-Maximal-Exercise.pdf"
             class="citation">Gastin and Suppiah, Anaerobic and Aerobic Energy System

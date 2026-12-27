@@ -254,7 +254,30 @@
   --pathway-text-label: var(--fiber-text-label);
   --pathway-text-title: var(--fiber-text-title);
 
-  min-width: 52rem;
+  max-width: 25rem;
+  min-width: 0;
+  margin: 0 auto;
+
+  /* The stacked view shows this art, so on phones the image is only the tap target
+     and its text alternative. */
+  :is(.lightbox-link, img) {
+    position: absolute;
+    inset: 0;
+  }
+
+  img {
+    height: 100%;
+    opacity: 0;
+  }
+
+  .stacked-view {
+    position: static;
+    height: auto;
+  }
+
+  .wide-view {
+    display: none;
+  }
 }
 
 /* The close-up crops 40 of the art's 756 rows from the top and 8 from the
@@ -578,6 +601,27 @@
 @media (min-width: 48rem) {
   .energy-pathways [role="region"] > div {
     min-width: 0;
+  }
+
+  .muscle-fiber {
+    max-width: none;
+
+    :is(.lightbox-link, img) {
+      position: static;
+    }
+
+    img {
+      height: auto;
+      opacity: 1;
+    }
+
+    .wide-view {
+      display: block;
+    }
+
+    .stacked-view {
+      display: none;
+    }
   }
 }
 

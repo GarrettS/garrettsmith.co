@@ -225,8 +225,7 @@
   border: var(--border-figure);
 }
 
-/* The drawing keeps a readable size, and its box scrolls sideways when it is wider
-   than the column. */
+/* On phones the drawing keeps a readable size, and its box scrolls sideways. */
 .energy-pathways :where([role="region"] > div) {
   position: relative;
   min-width: 48rem;
@@ -572,6 +571,13 @@
 
   .energy-transfer path {
     stroke-width: 4;
+  }
+}
+
+/* Wider than a phone, the drawings scale to fit the column. */
+@media (min-width: 48rem) {
+  .energy-pathways [role="region"] > div {
+    min-width: 0;
   }
 }
 

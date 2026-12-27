@@ -1,6 +1,7 @@
 let lightboxDialog;
 let lightboxImage;
 let lightboxCaption;
+let lightboxDrawing;
 let lightboxStatus;
 let lightboxOriginalLink;
 let lightboxLastTrigger = null;
@@ -16,6 +17,7 @@ function initImageLightbox() {
 
   lightboxImage = lightboxDialog.querySelector('img');
   lightboxCaption = lightboxDialog.querySelector('figcaption');
+  lightboxDrawing = lightboxDialog.querySelector('figure > div');
   lightboxStatus = lightboxDialog.querySelector('[role="status"]');
   lightboxOriginalLink = lightboxDialog.querySelector('.image-lightbox__original');
 
@@ -48,12 +50,20 @@ function openLightbox(link) {
   const sourceImage = link.querySelector('img');
 
   lightboxLastTrigger = link;
+  if (lightboxCaption) showLightboxCaption(link);
+
+  const sourceDrawing = lightboxDrawing && link.closest('[role="region"]');
+  lightboxDrawing?.replaceChildren();
+  if (sourceDrawing) {
+    showLightboxDrawing(sourceDrawing);
+    return;
+  }
+
   lightboxOriginalLink.href = link.href;
   lightboxStatus.textContent = 'Loading image…';
   setLightboxState('image-lightbox--loading');
   lightboxImage.alt = sourceImage?.alt ?? '';
   lightboxImage.src = link.href;
-  if (lightboxCaption) showLightboxCaption(link);
 
   if (!lightboxDialog.open) lightboxDialog.showModal();
 
@@ -62,6 +72,24 @@ function openLightbox(link) {
   if (lightboxImage.complete && lightboxImage.naturalWidth > 0) {
     lightboxImageLoadHandler();
   }
+}
+
+// A drawing made of live text over art is copied into the viewer, so the viewer
+// always matches the page.
+function showLightboxDrawing(sourceDrawing) {
+  const drawingCopy = sourceDrawing.cloneNode(true);
+  const copiedLink = drawingCopy.querySelector('a.lightbox-link');
+
+  // The copy's arrows keep using the arrowheads defined in the page's drawing.
+  drawingCopy.querySelectorAll('[id]').forEach(removeId);
+  copiedLink.replaceWith(...copiedLink.childNodes);
+  lightboxDrawing.append(drawingCopy);
+  setLightboxState('image-lightbox--drawing');
+  lightboxDialog.showModal();
+}
+
+function removeId(element) {
+  element.removeAttribute('id');
 }
 
 function showLightboxCaption(link) {

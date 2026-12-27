@@ -18,7 +18,7 @@ The systems are linked. The pyruvate that glycolysis makes is also the main carb
 
 ## Figure 1. The Three Energy Systems in a Muscle Fiber
 
-*Image: Cutaway of a skeletal muscle fiber showing myofibrils, T-tubules, nuclei, mitochondria, and a capillary. The phosphagen and glycolytic systems sit in the cytosol and the oxidative system in an enlarged mitochondrion with a teal outer membrane, gold inner membrane and cristae, and a cream matrix; all three feed an ATP-ADP cycle, mitochondrial ATP also refills phosphocreatine, and pyruvate leads to the mitochondrion or to lactate*
+*Image: Cutaway of a skeletal muscle fiber showing myofibrils, T-tubules, nuclei, mitochondria, and a capillary. The phosphagen and glycolytic systems sit in the cytosol, and the oxidative system sits in an enlarged mitochondrion with a teal outer membrane, light teal space inside it, and gold cristae and matrix. All three feed an ATP-ADP cycle, mitochondrial ATP also refills phosphocreatine, and pyruvate leads to the mitochondrion or to lactate. Lactate moves in both directions between the fiber and the capillary. A panel at the right enlarges the inside of the mitochondrion. Pyruvate, fatty acids, and amino acids are converted to acetyl-CoA, which enters the Krebs cycle, and some amino acids enter the cycle directly. The cycle releases CO₂ and passes NADH and FADH₂ to the electron transport chain and ATP synthase, where O₂ becomes H₂O.*
 
 The phosphagen and glycolytic systems work in the cytosol, the oxidative system works in the mitochondria, and all three rebuild the ATP that contraction splits. ATP from the mitochondria also refills phosphocreatine. Pyruvate links glycolysis to the mitochondria or to lactate. Schematic, not to scale.
 

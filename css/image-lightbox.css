@@ -37,7 +37,7 @@ dialog.image-lightbox:has(figcaption) {
   overflow-y: auto;
   background: var(--color-bg);
 
-  img {
+  > figure > img {
     flex-shrink: 0;
     max-width: 100%;
     max-height: 62dvh;
@@ -76,5 +76,25 @@ dialog.image-lightbox:has(figcaption) {
   figcaption > .figure-description {
     order: 1;
     margin: calc(var(--spacing-unit) * 2) 0 0;
+  }
+}
+
+/* A drawing fills the window's width, and scrolls sideways where it does not fit. */
+dialog.image-lightbox--drawing {
+  > figure > :is(img, [role="status"], a) {
+    display: none;
+  }
+
+  > figure > div {
+    width: min(100vw - var(--spacing-unit) * 4, 90rem);
+  }
+
+  [role="region"] {
+    overflow-x: auto;
+  }
+
+  img {
+    display: block;
+    margin: 0;
   }
 }

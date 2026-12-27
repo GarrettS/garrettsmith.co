@@ -222,13 +222,13 @@ Adapted from Brooks et al. (2023).
 
 Making lactate consumes H⁺, yet muscle still becomes more acidic during intense exercise. The main source is ATP splitting (ATP + H₂O → ADP + Pi + H⁺), which releases an H⁺ each time, as the introduction describes. Rebuilding ATP takes that H⁺ back up, so when the mitochondria keep pace, the two balance. During intense exercise, ATP demand exceeds what the mitochondria can rebuild, and phosphocreatine and glycolysis supply the rest. H⁺ accumulates when it is released faster than it is taken back up, buffered, and carried out of the fiber. Glycolysis releases H⁺ at some steps and takes it up at others. Counted on its own, glycolysis from glucose to lactate releases no net H⁺, because LDH takes up the H⁺ released on the way to pyruvate. Counted together with the splitting of the ATP it makes, the combined process releases H⁺. The two accounts describe the same reactions, and both show that making lactate does not add H⁺.
 
-Several processes limit the rise. Breaking down phosphocreatine consumes H⁺, and so does making lactate. MCTs carry H⁺ out of fibers along with lactate. In the blood, bicarbonate (HCO₃⁻) neutralizes H⁺, releasing CO₂.
+Muscle and blood both slow the buildup of H⁺. Inside the fiber, two reactions use up H⁺. One is phosphocreatine rebuilding ATP, and the other is LDH making lactate. MCTs carry H⁺ out of the fiber along with lactate. In the blood, H⁺ combines with bicarbonate (HCO₃⁻), which produces CO₂ and water.
 
 ```
 H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O
 ```
 
-This reaction also makes water (H₂O), which mixes into the blood in an amount too small to matter. The extra CO₂ is one reason breathing rises faster than oxygen use at higher intensities. Chemoreceptors that sense CO₂ and acidity, signals from the brain that drive movement, and feedback from working muscle also raise breathing. Together they make speech harder as intensity rises, which is why the talk test in the coaching section works as an approximation.
+This extra CO₂ is one reason breathing rises faster than oxygen use at higher intensities. Chemoreceptors that sense CO₂ and acidity, signals from the brain that drive movement, and feedback from working muscle also raise breathing. Together they make speech harder as intensity rises, which is why the talk test in the coaching section works as an approximation.
 
 > **Did You Know? Creatine and Acidity**
 >

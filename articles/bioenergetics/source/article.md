@@ -52,14 +52,14 @@ The article first covers how the three systems share the work and how mitochondr
 
 ### The Three Systems Run at Once
 
-All three systems supply ATP from the first second of exercise. Intensity and duration change each one’s share, not which one is switched on. Two measures describe that share, and they give different answers.
+All three systems supply ATP from the first second of exercise. Intensity and duration change each one’s share, not which one is switched on. The phosphagen and glycolytic systems together make up anaerobic supply, and the oxidative system makes up aerobic supply. Two measures describe each system’s share, and they give different answers.
 
 - **Rate** is how fast a system supplies ATP at one moment.
 - **Total** is how much energy a system has supplied over a whole effort.
 
 **ATP Production by System**
 
-| System | Main fuel | Speed of ATP supply | How long it can sustain that speed |
+| System | Main fuel | Rate of ATP supply | How long it can sustain that rate |
 | --- | --- | --- | --- |
 | Phosphagen (ATP-PC) | Phosphocreatine | Fastest | About 10 seconds |
 | Glycolytic | Glucose and glycogen | Fast | Tens of seconds |
@@ -67,7 +67,7 @@ All three systems supply ATP from the first second of exercise. Intensity and du
 
 *Approximate values from standard physiology references.*
 
-Rates change throughout a maximal effort. The phosphagen and glycolytic systems together make up anaerobic supply, because neither uses oxygen, and the oxidative system is aerobic supply. Anaerobic supply is fastest at the start, then falls as phosphocreatine runs low and glycolysis slows. Aerobic supply starts slowly, then rises as heart rate, breathing, and oxygen uptake climb. In one study of 90-second all-out cycling, each system supplied its largest share of ATP at a different point, the phosphagen system at 5 to 15 seconds, the glycolytic system at 16 to 30 seconds, and the oxidative system at 61 to 75 seconds ([Serresse et al., 1988](https://thieme-connect.de/products/all/doi/10.1055/s-2007-1025051)).
+In a maximal effort, the rate of anaerobic supply is highest at the start and then falls, while the rate of aerobic supply starts low and rises. Anaerobic supply falls as phosphocreatine runs low and glycolysis slows. Aerobic supply rises as heart rate, breathing, and oxygen uptake climb. In one study of 90-second all-out cycling, each system supplied its largest share of ATP at a different point, the phosphagen system at 5 to 15 seconds, the glycolytic system at 16 to 30 seconds, and the oxidative system at 61 to 75 seconds ([Serresse et al., 1988](https://thieme-connect.de/products/all/doi/10.1055/s-2007-1025051)).
 
 Because one rate falls while the other rises, the aerobic rate soon exceeds the anaerobic rate. In highly trained runners doing treadmill efforts that simulated 400- to 1,500-meter races, that happened 15 to 30 seconds in ([Spencer and Gastin, 2001](https://ocw.ehu.eus/file.php/154/jarduera_fisikoaren_eta_kirolaren_fisiologia/pdf/Energy%20system%20contribution.pdf)). Untrained clients, whose oxygen uptake rises more slowly, may reach that point later.
 
@@ -113,7 +113,7 @@ The two stages also show where inhaled oxygen goes and where exhaled CO₂ comes
 
 ## Lactate
 
-Lactate connects the glycolytic and oxidative systems. Muscle makes it from the pyruvate that glycolysis produces, and muscle and other tissues burn it in their mitochondria.
+Lactate connects the glycolytic and oxidative systems. Muscle makes it from the pyruvate that glycolysis produces, and muscle and other tissues burn it in their mitochondria. During moderate exercise, lactate turnover, its production plus its removal, often exceeds glucose turnover ([Miller et al., 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635)). How the body handles lactate depends on intensity and on the muscle’s mitochondrial capacity. Endurance athletes, who have more muscle mitochondria, burn more fat and have lower blood lactate during exercise than moderately active people. People with metabolic syndrome burn less fat and have higher blood lactate ([San-Millán and Brooks, 2018](https://pubmed.ncbi.nlm.nih.gov/28623613/)).
 
 ### Glycolysis Needs a Steady Supply of NAD⁺
 
@@ -487,6 +487,8 @@ Most terms below are defined where they first appear in the text. This table col
 - [Spencer and Gastin, Energy System Contribution During 200- to 1500-m Running in Highly Trained Athletes (2001)](https://ocw.ehu.eus/file.php/154/jarduera_fisikoaren_eta_kirolaren_fisiologia/pdf/Energy%20system%20contribution.pdf)
 - Serresse et al., [Estimation of the Contribution of the Various Energy Systems During Maximal Work of Short Duration (1988)](https://thieme-connect.de/products/all/doi/10.1055/s-2007-1025051)
 - [Gibala, Regulation of Skeletal Muscle Amino Acid Metabolism During Exercise (2001)](https://doi.org/10.1123/ijsnem.11.1.87)
+- [Miller et al., Lactate and Glucose Interactions During Rest and Exercise in Men: Effect of Exogenous Lactate Infusion (2002)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635)
+- [San-Millán and Brooks, Assessment of Metabolic Flexibility by Means of Measuring Blood Lactate, Fat, and Carbohydrate Oxidation Responses to Exercise in Professional Endurance Athletes and Less-Fit Individuals (2018)](https://pubmed.ncbi.nlm.nih.gov/28623613/)
 - [Brooks, The Tortuous Path of Lactate Shuttle Discovery (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7498672)
 - [Brooks, Cell–cell and intracellular lactate shuttles (2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372)
 - [Sahlin et al., No evidence of an intracellular lactate shuttle in rat skeletal muscle (2002)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290342)

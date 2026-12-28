@@ -90,7 +90,7 @@ The review did not test sex or age. Of the study samples, 78% were all male, wit
 
 Mitochondria are the cell’s main ATP regenerators. They rebuild ATP in two stages. First, fuel is converted to acetyl-CoA, and the Krebs cycle (also called the citric acid cycle or TCA cycle) breaks it down and loads its hydrogen onto carrier molecules. Then oxidative phosphorylation uses the electrons from that hydrogen to make ATP.
 
-In the first stage, fuel is converted to acetyl-CoA, which carries a two-carbon acetyl group into the Krebs cycle. PDH converts pyruvate, beta-oxidation converts fat, and lactate is first converted back to pyruvate. Amino acids supply a small share, almost none in short, intense exercise and about 3 to 6% of ATP in prolonged exercise ([Gibala, 2001](https://doi.org/10.1123/ijsnem.11.1.87)). The Krebs cycle breaks acetyl-CoA down and releases its carbon as CO₂. Along the way, it strips hydrogen from the fuel and loads it onto two carrier molecules, NADH and FADH₂, the loaded forms of NAD⁺ (nicotinamide adenine dinucleotide) and FAD (flavin adenine dinucleotide).
+In the first stage, fuel is converted to acetyl-CoA, which carries a two-carbon acetyl group into the Krebs cycle. The enzyme pyruvate dehydrogenase (PDH) converts pyruvate, a series of reactions called beta-oxidation converts fat, and lactate is first converted back to pyruvate. Amino acids supply a small share, almost none in short, intense exercise and about 3 to 6% of ATP in prolonged exercise ([Gibala, 2001](https://doi.org/10.1123/ijsnem.11.1.87)). The Krebs cycle breaks acetyl-CoA down and releases its carbon as CO₂. Along the way, it strips hydrogen from the fuel and loads it onto two carrier molecules, NADH and FADH₂, the loaded forms of NAD⁺ (nicotinamide adenine dinucleotide) and FAD (flavin adenine dinucleotide).
 
 In the second stage, oxidative phosphorylation makes ATP in four steps.
 
@@ -99,7 +99,7 @@ In the second stage, oxidative phosphorylation makes ATP in four steps.
 3. The H⁺ flows back into the matrix through an enzyme called ATP synthase, which uses the flow to make ATP from ADP and Pi.
 4. At the end of the chain, oxygen accepts the spent electrons and picks up H⁺, forming H₂O.
 
-Steps 2 and 4 are the work of the ETC, which builds the proton gradient, the difference in H⁺ across the membrane. Step 3 is ATP synthase using that gradient. Together, these steps make up oxidative phosphorylation (OXPHOS). Each NADH delivers its electrons at the start of the chain, at complex I, and yields about 2.5 ATP. Each FADH₂ delivers its electrons one step later, at coenzyme Q, skipping the pumping at complex I, and yields about 1.5 ATP.
+Steps 1, 2, and 4 are the work of the ETC, which builds the proton gradient, the difference in H⁺ across the membrane. Step 3 is ATP synthase using that gradient. Together, these steps make up oxidative phosphorylation (OXPHOS). Each NADH delivers its electrons at the start of the chain, at complex I, and yields about 2.5 ATP. Each FADH₂ delivers its electrons one step later, at coenzyme Q, skipping the pumping at complex I, and yields about 1.5 ATP.
 
 #### Figure 2. Oxidative Phosphorylation on the Inner Mitochondrial Membrane
 
@@ -133,7 +133,7 @@ Both routes run all the time, even at rest. As intensity rises, faster glycolysi
 
 ### Lactate and Lactic Acid
 
-Lactate and lactic acid are two forms of one molecule, and lactate is the form that predominates in the body. Lactic acid is lactate with an H⁺ attached to its end group. An acid is a molecule that releases an H⁺ in water. Chemists express how readily it does so as its pKa, the pH at which half the molecules have released their H⁺. Lactic acid’s pKa is about 3.9, and resting muscle pH is near 7, so lactate outnumbers lactic acid by roughly 1,000 to 1. Even after an all-out sprint, when muscle pH falls to about 6.7, lactate still outnumbers lactic acid by roughly 700 to 1. The released H⁺ does not stay free. It binds to a water molecule.
+Lactate and lactic acid are two forms of one molecule, and lactate is the form that predominates in the body. Lactic acid is lactate with an H⁺ attached to its end group. An acid is a molecule that releases an H⁺ in water. Chemists express how readily it does so as its pKa, the pH at which half the molecules have released their H⁺. Lactic acid’s pKa is about 3.9, and resting muscle pH is near 7, so lactate outnumbers lactic acid by roughly 1,300 to 1. Even after an all-out sprint, when muscle pH falls to about 6.7, lactate still outnumbers lactic acid by roughly 600 to 1. In muscle, buffers such as proteins and phosphate bind H⁺, limiting the fall in pH.
 
 **LDH makes lactate directly, not lactic acid.** It converts pyruvate to lactate and consumes an H⁺ in the process, as the equation in the previous section shows. Lactic acid releasing its H⁺ into water is a separate reaction from the one LDH runs, and the two reactions involve different parts of the molecule.
 
@@ -163,7 +163,7 @@ Between cells, the shuttle carries lactate from driver cells to recipient cells.
 
 *Image: Three regions. At left, a working muscle fiber labeled driver cell. Inside it, glycogen breaks into glucose, glucose becomes pyruvate, LDH converts pyruvate and lactate in both directions, and pyruvate enters the fiber’s own mitochondrion. Lactate leaves the fiber, and the circulation carries it to recipient cells. Another muscle fiber beside a capillary turns lactate back into pyruvate in its mitochondria and burns it. The heart and brain also burn lactate. The liver and kidneys rebuild lactate into glucose. Lines from the liver and the kidneys join into one arrow along the bottom that returns glucose to the first fiber, labeled Cori cycle.*
 
-A working muscle fiber (driver cell) breaks glycogen into glucose and glucose into pyruvate. LDH turns some pyruvate into lactate, which frees NAD⁺ for glycolysis, and turns lactate back into pyruvate, which the fiber’s own mitochondria burn. Lactate that leaves the fiber travels in the blood to recipient cells. Other muscle fibers, the heart, and the brain burn it in their mitochondria, and the liver and kidneys rebuild it into glucose, which returns to muscle in the Cori cycle. Adapted from Brooks et al. (2023).
+A working muscle fiber (driver cell) breaks glycogen into glucose and glucose into pyruvate. LDH turns some pyruvate into lactate, which frees NAD⁺ for glycolysis, and turns lactate back into pyruvate, which the fiber’s own mitochondria burn. Lactate that leaves the fiber reaches neighboring fibers through the fluid between them and more distant cells through the blood. Other muscle fibers, the heart, and the brain burn it in their mitochondria, and the liver and kidneys rebuild it into glucose, which returns to muscle in the Cori cycle. Adapted from Brooks et al. (2023).
 
 Lactate needs a transporter to cross cell membranes. Lactic acid is neutral and diffuses through them, but lactate carries a negative charge and crosses them poorly on its own. It moves in and out of cells through transporter proteins called monocarboxylate transporters (MCTs), which carry each lactate together with one H⁺. Fast fibers export lactate mainly through MCT4, and slow fibers and the heart take it up mainly through MCT1. Both transporters can move lactate in either direction, with the direction set by the lactate and H⁺ gradients across the membrane ([Juel and Halestrap, 1999](https://pubmed.ncbi.nlm.nih.gov/10358105/)). Because each lactate travels with an H⁺, export also helps clear acid from working fibers.
 
@@ -194,17 +194,17 @@ The liver, and to a lesser extent the kidneys, convert lactate back to glucose, 
 
 #### A Signal
 
-Lactate also works as a signal between tissues. Brooks and colleagues describe it as a myokine and exerkine, a signal released by working muscle that acts on the muscle itself, nearby cells, and distant organs ([Brooks et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9970662)). Lactate circulates in millimolar amounts, far above the picomolar to nanomolar amounts of better-known muscle signals such as IL-6. Which tissues release the most depends on conditions. Fast fibers release it during exercise, slow fibers after a carbohydrate meal, and the skin and gut also contribute. The heart, working slow fibers, liver, kidneys, fat, and brain take it up. Its signaling effects that matter most for trainers are these.
+Lactate also works as a signal between tissues. Brooks and colleagues describe it as a myokine and exerkine, a signal released by working muscle that acts on the muscle itself, nearby cells, and distant organs ([Brooks et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC9970662)). Lactate circulates in millimolar amounts, far above the picomolar to nanomolar amounts of better-known muscle signals such as IL-6. Which tissues release the most depends on conditions. Fast fibers release it during exercise, slow fibers after a carbohydrate meal, and the skin and gut also contribute. The heart, working slow fibers, liver, kidneys, and brain take it up. Fat tissue releases lactate at rest, takes some up briefly early in exercise, and responds to it through the HCAR1 receptor ([Stallknecht et al., 2001](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278837/)). Its signaling effects that matter most for trainers are these.
 
 - **Fat use.** Lactate binds a receptor on fat cells, HCAR1 (hydroxycarboxylic acid receptor 1), and slows the release of fat into the blood. In muscle, it also lowers fat burning.
-- **Mitochondria and capillaries.** Repeated lactate exposure from regular exercise promotes the growth of new mitochondria and new blood vessels.
-- **Heart, lungs, and appetite.** Lactate acts in feedback loops that raise cardiac output and breathing, and it affects appetite signals, including the hunger hormone ghrelin.
+- **Mitochondria and capillaries.** Cell and animal studies show that lactate stimulates pathways involved in building new mitochondria and new blood vessels. These effects may contribute to the increases in mitochondria and capillaries from regular exercise.
+- **Heart, lungs, and appetite.** Lactate is among the metabolites in working muscle that stimulate sensory nerves, which raise cardiac output. It may also raise breathing, though part of that evidence comes from mice. It may reduce hunger after hard exercise by lowering the hunger hormone ghrelin.
 
 ##### Figure 4. Driver and Recipient Tissues
 
-*Image: Driver tissues that release lactate, namely exercising and post-meal skeletal muscle, skin, and gut, and recipient tissues that take it up, namely heart, oxidative muscle, liver, kidneys, brain, and fat. Blood carries lactate between tissues, and MCT1 and MCT4 move it into and out of cells*
+*Image: Driver tissues that release lactate, namely exercising and post-meal skeletal muscle, skin, and gut, and recipient tissues that take it up or respond to it, namely heart, oxidative muscle, liver, kidneys, brain, and fat. Blood carries lactate between tissues, and MCT1 and MCT4 move it into and out of cells*
 
-Driver tissues release lactate, and recipient tissues take it up. Adapted from Brooks et al. (2023).
+Driver tissues release lactate, and recipient tissues take it up or respond to it. Adapted from Brooks et al. (2023).
 
 The review’s graphical abstract summarizes these effects organ by organ, and its Figure 1 and Table 1 map which tissues send and receive lactate and what each signal does.
 
@@ -216,13 +216,13 @@ Adapted from Brooks et al. (2023).
 
 > **Did You Know? Lactate and Gene Regulation**
 >
-> Training adaptations, such as building more mitochondria, require cells to make more of certain proteins. A gene is a section of DNA that holds building instructions. Most genes hold the instructions for a protein, and some hold the instructions for an RNA molecule that does a job of its own. Reading a gene to build its product is called gene expression. Cells control which genes they express and how much of each product they make.
+> Training adaptations, such as building more mitochondria, require cells to make more of certain proteins. A gene is a section of DNA that holds building instructions. Genes are transcribed (copied into RNA). Some RNAs carry the instructions for making a protein, and others perform functions of their own. Reading a gene to build its product is called gene expression. Cells control which genes they express and how much of each product they make.
 >
 > Lactate may be one of the signals that changes gene expression. DNA is wrapped around proteins called histones, and chemical groups attached to histones change how readily cells read particular genes. Attaching a group made from lactate is called histone lactylation. In immune cells responding to bacteria, it increased the expression of genes involved in tissue repair ([Zhang et al., 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6818755/)). If the same happens in muscle, the lactate made during a workout could help shape the adaptations that follow. That is unproven in humans. One study found no significant increase in overall muscle protein lactylation after a resistance exercise session, a resistance training program, or a cycling session ([2024 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11594461/)).
 
 ### Why Muscle Becomes More Acidic During Intense Exercise
 
-Making lactate consumes H⁺, yet muscle still becomes more acidic during intense exercise. The main source is ATP splitting (ATP + H₂O → ADP + Pi + H⁺), which releases an H⁺ each time, as the introduction describes. Rebuilding ATP takes that H⁺ back up, so when the mitochondria keep pace, the two balance. During intense exercise, ATP demand exceeds what the mitochondria can rebuild, and phosphocreatine and glycolysis supply the rest. H⁺ accumulates when it is released faster than it is taken back up, buffered, and carried out of the fiber. Glycolysis releases H⁺ at some steps and takes it up at others. Counted on its own, glycolysis from glucose to lactate releases no net H⁺, because LDH takes up the H⁺ released on the way to pyruvate. Counted together with the splitting of the ATP it makes, the combined process releases H⁺. The two accounts describe the same reactions, and both show that making lactate does not add H⁺.
+Converting pyruvate to lactate (via LDH) consumes an H⁺, yet muscle still becomes more acidic during intense exercise. Most of that H⁺ comes from ATP splitting (ATP + H₂O → ADP + Pi + H⁺), which releases an H⁺ each time, as the introduction describes. Rebuilding ATP takes that H⁺ back up, so when the mitochondria keep pace, the two balance. During intense exercise, ATP demand exceeds what the mitochondria can rebuild, and phosphocreatine and glycolysis supply the rest. H⁺ accumulates when it is released faster than it is taken back up, buffered, and carried out of the fiber. Glycolysis releases H⁺ at some steps and takes it up at others. Counted on its own, glycolysis from glucose to lactate releases no net H⁺, because LDH takes up the H⁺ released on the way to pyruvate. Counted together with the splitting of the ATP it makes, the combined process releases H⁺. The two accounts describe the same reactions, and both show that making lactate does not add H⁺.
 
 Muscle and blood both slow the buildup of H⁺. Inside the fiber, two reactions use up H⁺. One is phosphocreatine rebuilding ATP, and the other is LDH making lactate. MCTs carry H⁺ out of the fiber along with lactate. In the blood, H⁺ combines with bicarbonate (HCO₃⁻), which produces CO₂ and water.
 
@@ -265,12 +265,12 @@ The burn is a sensation, separate from the processes that weaken contraction. Se
 
 These nerve endings detect each substance with a receptor, a protein in the nerve membrane that makes the nerve fire when the substance is present.
 
-- **An acid sensor detects H⁺.** This receptor, ASIC3 (acid-sensing ion channel 3), is a channel that opens as acidity rises. Calcium bound to the channel keeps it partly closed, and H⁺ opens it by displacing that calcium.
+- **An acid sensor detects H⁺.** This receptor, ASIC3 (acid-sensing ion channel 3), is a channel that opens as acidity rises. At normal pH, calcium blocks the channel’s pore. H⁺ opens it by displacing that calcium and by changing the channel’s shape.
 - **An ATP sensor makes the acid sensor more sensitive.** This receptor, likely P2X5 (one of the P2X receptors, which open when ATP binds them), pairs with the acid sensor on these nerves. With ATP present, the acid sensor opens at milder acidity ([Birdsong et al., 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000793)).
 - **Lactate may also make the acid sensor more sensitive.** Lactate binds some of the calcium and magnesium near the channel, so less of them holds it closed. This may need more lactate than muscle reaches.
 - **A second sensor also detects H⁺.** This receptor, TRPV1 (transient receptor potential vanilloid 1), also responds to heat and to capsaicin, the compound that makes chili peppers hot.
 
-Working muscle makes all three substances together, and in the infusion study the combination drove sensation far more than any one alone. That helps explain why hard exercise burns so readily, though acidity from other causes can also cause pain. The mechanism is not settled. A 2020 study found lactate excited some muscle nerves in a way ASIC3 did not explain, possibly through HCAR1, the lactate receptor that also slows fat release ([2020 study](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf)).
+Working muscle makes all three substances together, and in the infusion study the combination drove sensation far more than any one alone. That helps explain why hard exercise burns so readily, though acidity from other causes can also cause pain. The mechanism is not settled. A 2020 study in mice found that lactate can excite some muscle sensory nerves without acting through ASIC3, by a route not yet identified ([2020 study](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf)).
 
 ### What Causes the Pump
 
@@ -281,7 +281,7 @@ The pump is the swelling and tightness of a muscle during and after a hard set. 
 - **Vessels in working muscle widen.** Metabolites relax the small arteries in working muscle, so more blood flows in.
 - **Restricted outflow adds to it.** When a cuff restricted blood flow during light resistance exercise, the fluid inside fibers increased, which did not happen with unrestricted exercise ([Haddock et al.](https://research.regionh.dk/da/publications/exercise-induced-fluid-shifts-are-distinct-to-exercise-mode-and-i/)).
 
-**The metaboreflex raises the pressure behind that inflow.** The metaboreflex is the metabolic part of the exercise pressor reflex. When metabolites accumulate in working muscle, they stimulate the group III and IV sensory nerves, the same nerves behind the burn, and those nerves trigger a reflex rise in blood pressure and sympathetic activity ([2015 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4698425)). During dynamic exercise, the rise comes mainly from higher cardiac output, which partly restores blood flow to muscle that is short of it. Higher pressure pushes more blood into the widened vessels of working muscle. This likely adds to the pump, but no study has measured it. The same reflex also narrows vessels in the working muscle, which limits how much flow it restores.
+**The metaboreflex raises the pressure behind that inflow.** The metaboreflex is the metabolic part of the exercise pressor reflex. When metabolites accumulate in working muscle, they stimulate the group III and IV sensory nerves, the same nerves behind the burn, and those nerves trigger a reflex rise in blood pressure and sympathetic activity ([2015 study](https://pmc.ncbi.nlm.nih.gov/articles/PMC4698425)). During dynamic exercise, the rise comes mainly from higher cardiac output, which partly restores blood flow to muscle that is short of it. Higher pressure pushes more blood into the widened vessels of working muscle. This likely adds to the pump, but no study has measured it. In dogs exercising with reduced blood flow to the hindlimbs, the same reflex also narrowed vessels in the working muscle, which limited how much flow it restored.
 
 **The pump is a temporary shift of fluid and blood.** It shows local metabolic demand, not mechanical tension or muscle damage. A review of hypertrophy research found no causal evidence that the pump itself promotes muscle growth ([review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080)). Use it as a sign of metabolic stress, not as a measure of a workout’s success.
 
@@ -291,7 +291,7 @@ Fatigue comes mostly from changes inside the fiber, separate from the burn. A cl
 
 | Cause | Where it comes from | What it does |
 | --- | --- | --- |
-| Inorganic phosphate (Pi) | Released as ATP is split, and accumulates as phosphocreatine is spent rebuilding that ATP; rises from about 5 to 30 mM in intense fatigue | Weakens the force of each cross-bridge; may bind calcium in its stores and reduce its release |
+| Inorganic phosphate (Pi) | Released as ATP is split, and accumulates as phosphocreatine is spent rebuilding that ATP; rises from about 5 to 30 mM in intense fatigue | Inhibits cross-bridge force and power, makes the fiber less sensitive to calcium, and reduces calcium release from its stores |
 | H⁺ (acidosis) | Mainly ATP splitting, as the section on acidity explains | Acts with Pi to impair contraction; its share varies with exercise type, intensity, temperature, and fiber type |
 | Potassium | Exits fibers through ion channels with each electrical impulse | Excess outside the fiber can weaken the impulse and calcium release, though small rises can raise force |
 | Nervous system feedback | Group III and IV sensory nerves in muscle, including those behind the burn | Reduces drive to the muscle, while also raising breathing and blood flow |
@@ -304,7 +304,7 @@ Lactate accumulation does not explain delayed-onset muscle soreness. Blood lacta
 
 In a 1983 study, level running raised blood lactate without significant soreness, while downhill running never raised lactate yet caused significant soreness ([Schwane et al.](https://informahealthcare.com/doi/full/10.1080/00913847.1983.11708485)). In a related study by the same group, plasma creatine kinase (CK), a marker of muscle damage, rose significantly 24 hours after downhill running, while lactate dehydrogenase did not. Neither rose after level running ([Schwane et al., 1983](https://scilit.com/publications/c2e6c819b5cb637f854f39fff251e1dd)).
 
-**Unaccustomed eccentric work is the common trigger.** Downhill running, slow lowering phases, and landings make muscles absorb force while they lengthen. That work damages muscle more than concentric work does ([Proske and Morgan, 2001](https://pubmed.ncbi.nlm.nih.gov/11731568/)), and more at long muscle lengths than at short ones ([Nosaka and Sakamoto, 2001](https://pubmed.ncbi.nlm.nih.gov/11194107/)).
+**Unaccustomed eccentric work is the common trigger.** Downhill running, slow lowering phases, and landings make muscles produce force while they lengthen. That work damages muscle more than concentric work does ([Proske and Morgan, 2001](https://pubmed.ncbi.nlm.nih.gov/11731568/)), and more at long muscle lengths than at short ones ([Nosaka and Sakamoto, 2001](https://pubmed.ncbi.nlm.nih.gov/11194107/)).
 
 **Soreness comes from sensitized nerves.** Damage is the leading explanation, but soreness tracks it poorly ([Nosaka et al., 2002](https://pubmed.ncbi.nlm.nih.gov/12453160/)). Lengthening contractions trigger chemical signals that make sensory nerves in muscle more sensitive. In rats, two such signals, the growth factors NGF and GDNF, produced soreness even without visible muscle damage ([Mizumura and Taguchi, 2016](https://pubmed.ncbi.nlm.nih.gov/26467448/)). Changes in the connective tissue around the muscle may also contribute ([2022 trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC9050985)). The exact mechanism is not settled.
 
@@ -334,13 +334,13 @@ The refill rate depends on oxygen and on the effort that came before. Refill sto
 
 The refill rate can be conditioned. Training adds mitochondria and capillaries, so the muscle refills faster. In one study, six sessions of 30-second all-out cycling sprints over 2 weeks, with 4 minutes of rest between sprints, cut the time refill took after moderate leg-extension exercise by about 14% ([Forbes et al., 2008](https://doi.org/10.1139/h08-099)).
 
-Different goals need different recovery between hard efforts. Heavy and explosive work goes best with near-complete recovery, because a short recovery leaves less phosphocreatine for the next effort. Conditioning can use partial recovery, through continuous work with rising and falling intensity, or intervals with full rest.
+Different goals need different recovery between hard efforts. Heavy and explosive work goes best with near-complete recovery, because a short recovery leaves less phosphocreatine for the next effort. Conditioning can use partial recovery, either through continuous work with rising and falling intensity or through hard intervals separated by short periods of complete rest.
 
 **Rest Between Sets by Goal**
 
 | Goal | Session structure | Recovery between hard efforts | What it develops |
 | --- | --- | --- | --- |
-| Conditioning | Continuous work, intensity rises and falls | Easy segments, or full rest between hard intervals | Aerobic capacity and the rate of phosphocreatine refill |
+| Conditioning | Continuous work, intensity rises and falls | Easy segments, or short periods of complete rest between hard intervals | Aerobic capacity and the rate of phosphocreatine refill |
 | Muscle growth | Sets close to failure | 1 to 3 minutes | Muscle size, through volume at a useful load |
 | Strength or power | Few heavy or explosive reps | 2 to 5 minutes, passive | Maximal force and power, by keeping each set’s force high |
 | Learning a movement | Low reps, low fatigue | As long as needed | Consistent technique, practiced while fresh |
@@ -365,11 +365,11 @@ Short rests between sets train recovery between efforts, at a cost in strength. 
 
 ### Coach the Breath
 
-Breath timing changes how a hard set goes, and few trainers coach it. Exhaling removes CO₂, which lowers H⁺ in the blood through the bicarbonate reaction described in the section on acidity. A breath-hold that runs across several reps raises pressure in the chest, which reduces the blood returning to the heart and the amount it pumps out, and spikes blood pressure.
+Coach breathing to support the energy demands of the set. As sets lengthen and reliance on oxidative metabolism increases, maintaining ventilation supports sustained ATP production and helps regulate pH. Breathing on each rep keeps oxygen coming in and removes CO₂. In the blood, H⁺ and bicarbonate combine to form CO₂ and water, so removing CO₂ lets more H⁺ combine with bicarbonate, which limits the rise of H⁺. Holding the breath across several reps, a sustained Valsalva maneuver (straining against a closed airway), works against this. It raises pressure in the chest, which reduces the blood returning to the heart and the blood pumped to working muscle, and it spikes blood pressure ([MacDougall et al., 1985](https://pubmed.ncbi.nlm.nih.gov/3980383/)).
 
-- **Breathe every rep.** Inhale at the top, brace through the hard part of the rep, and exhale on the way up. A brief brace within a rep stabilizes the spine. A hold that runs across reps is the problem.
+- **Breathe every rep.** A brief brace within a rep stabilizes the spine. A hold that runs across reps is the problem.
 - **Watch the face.** A strained, clenched face usually means a breath-hold, plus tension in muscles that do not help the lift. Cue the breath, and the face relaxes.
-- **Use the breath to extend a set.** In a set such as 20 reps at a 10- to 12-rep max weight, with a full breath at the top of each rep, the breaths let the client keep going well past where a continuous set without pauses would stop. With a 2-second rep and a 4-second breath at the top, the set lasts about 2 minutes. All three systems supply ATP throughout, and during each pause, refill outpaces use, because the muscle relaxes and more blood flows back into it. Across 20 pauses that refill adds up, so the phosphagen system keeps contributing longer than in a continuous set, while each exhale clears CO₂.
+- **Use the breath to extend a set.** In a set such as 20 reps at a 10- to 12-rep max weight, with a full breath between reps, the breaths let the client keep going well past where a continuous set without pauses would stop. With a 2-second rep and a 4-second breath between reps, the set lasts about 2 minutes. All three systems supply ATP throughout, and during each pause, refill outpaces use, because the muscle relaxes and more blood flows back into it. Across 20 pauses that refill adds up, so the phosphagen system keeps contributing longer than in a continuous set, while each exhale clears CO₂.
 - **Use the breath in rest-pause sets.** When a client is straining for the last few reps, have them pause, take a deep breath that expands the back of the rib cage, hold it briefly, exhale, and stretch the working muscle before continuing. Exercises differ in how far they let the rib cage expand. In heavy supine pressing, the bench and the set position of the upper back hold the rib cage in place, so the deep breath has to come before the set.
 - **Teach breathing with each exercise.** The benefits above, clearing CO₂, keeping blood returning to the heart, and extending the set, depend on breathing at the right points in each movement, and those points differ by exercise. Practice the pattern at low effort, when it is easiest to learn, so it holds late in a hard set, when clients tend to fall back on holding their breath.
 - **Train deep breathing beyond the set.** Practiced regularly, diaphragmatic breathing may aid relaxation and postural control. In one trial, 8 weeks of slow diaphragmatic breathing training improved sustained attention and mood and lowered cortisol in healthy adults ([Ma et al., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5455070)). In people with chronic low back pain, adding diaphragm-strengthening training to standard training improved trunk stability limits more than standard training alone ([2020 trial](https://medicaljournals.se/jrm/content/html/10.2340/16501977-2645)). Exercises that let the rib cage expand fully are the place to practice it.
@@ -406,7 +406,7 @@ This table collects common claims for quick reference. Each answer names the sec
 
 ## Glossary
 
-The terms below are defined where they first appear in the text. This table collects them for quick reference.
+Most terms below are defined where they first appear in the text. This table collects them for quick reference.
 
 | Term | Definition |
 | --- | --- |
@@ -446,12 +446,14 @@ The terms below are defined where they first appear in the text. This table coll
 | HCAR1 | Hydroxycarboxylic acid receptor 1, a receptor that lactate activates; on fat cells it slows the release of fat |
 | Histone | A protein that DNA wraps around inside the cell nucleus; chemical groups attached to histones change how readily the cell reads nearby genes |
 | Hydride | A hydrogen nucleus with two electrons |
+| Intermembrane space | The narrow space between a mitochondrion’s outer and inner membranes, into which the electron transport chain pumps H⁺ |
 | Krebs cycle | A cycle of reactions in the mitochondria that breaks down acetyl-CoA, releasing CO₂ and loading NADH and FADH₂; also called the citric acid cycle or tricarboxylic acid (TCA) cycle |
 | Lactate | The negatively charged molecule that LDH makes from pyruvate; the form that predominates in the body |
 | Lactate shuttle | The movement of lactate within and between cells, tissues, and organs |
 | Lactic acid | Lactate with an H⁺ attached to its end group; scarce in the body |
 | Lactylation | Attaching a chemical group made from lactate to a protein; on histones, it can change which genes a cell uses; shown in immune cells, not found to increase in exercised human muscle |
 | LDH | Lactate dehydrogenase, the enzyme that converts pyruvate to lactate and back, converting NADH to NAD⁺ and back |
+| Matrix | The space inside a mitochondrion’s inner membrane, where the Krebs cycle runs and ATP synthase makes ATP |
 | MCT1 and MCT4 | Monocarboxylate transporters 1 and 4, which move lactate and H⁺ together across cell membranes, in either direction |
 | Metabolic threshold | An intensity at which blood lactate and breathing begin to rise more steeply |
 | Metaboreflex | A reflex in which metabolites in working muscle stimulate sensory nerves, raising blood pressure and cardiac output |
@@ -489,6 +491,7 @@ The terms below are defined where they first appear in the text. This table coll
 - [Brooks, Cell–cell and intracellular lactate shuttles (2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372)
 - [Sahlin et al., No evidence of an intracellular lactate shuttle in rat skeletal muscle (2002)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290342)
 - [Brooks et al., Lactate as a Myokine and Exerkine (2023)](https://pubmed.ncbi.nlm.nih.gov/36633863/)
+- [Stallknecht et al., Role of the Sympathoadrenergic System in Adipose Tissue Metabolism During Exercise in Humans (2001)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278837/)
 - [Lactate Metabolism: Historical Context, Prior Misinterpretations, and Current Understanding (2018)](https://pubmed.ncbi.nlm.nih.gov/29322250/)
 - [Juel and Halestrap, Lactate Transport in Skeletal Muscle: Role and Regulation of the Monocarboxylate Transporter (1999)](https://pubmed.ncbi.nlm.nih.gov/10358105/)
 - Pollak et al., [Exogenously Applied Muscle Metabolites Synergistically Evoke Sensations of Muscle Fatigue and Pain in Human Subjects (2014)](https://pubmed.ncbi.nlm.nih.gov/24142455/)
@@ -522,6 +525,7 @@ The terms below are defined where they first appear in the text. This table coll
 - [Haddock et al., Exercise-Induced Fluid Shifts Are Distinct to Exercise Mode and Intensity](https://research.regionh.dk/da/publications/exercise-induced-fluid-shifts-are-distinct-to-exercise-mode-and-i/)
 - [Muscle Metaboreflex Activation During Dynamic Exercise Vasoconstricts Ischemic Active Skeletal Muscle](https://pmc.ncbi.nlm.nih.gov/articles/PMC4698425)
 - [Review of Mechanical Tension, Metabolites, and Cell Swelling in Muscle Hypertrophy](https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080)
+- [MacDougall et al., Arterial Blood Pressure Response to Heavy Resistance Exercise (1985)](https://pubmed.ncbi.nlm.nih.gov/3980383/)
 - [Ma et al., The Effect of Diaphragmatic Breathing on Attention, Negative Affect and Stress in Healthy Adults (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5455070)
 - [Effects of Diaphragm-Strengthening Training on the Stability Limits of the Trunk and Inspiratory Function in Low Back Pain (2020)](https://medicaljournals.se/jrm/content/html/10.2340/16501977-2645)
 

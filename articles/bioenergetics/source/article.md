@@ -109,7 +109,7 @@ Electron transport builds the proton gradient that drives ATP synthesis.
 
 The whole mitochondrion is at the upper left, and the rest of the figure magnifies one short stretch of its edge. The teal arrow leads from its outer membrane to the enlarged outer membrane, and the gold arrow leads from its inner membrane to the enlarged inner membrane. The numbers match the four steps above. Coenzyme Q (Q) and cytochrome c (c) carry electrons (e⁻) between complexes I to IV. At the right, an exchanger in the inner membrane moves ATP out and ADP in, creatine kinase uses that ATP to make phosphocreatine (PCr) from creatine, and PCr leaves the mitochondrion through a channel in the outer membrane. Schematic, not to scale.
 
-Oxidative phosphorylation also shows where inhaled oxygen goes and where exhaled CO₂ comes from. Inhaled oxygen is used only at the end of the chain, where it becomes water. The CO₂ comes from the fuel’s carbon, cut off one carbon at a time with two oxygen atoms attached. The fuel supplies about half of that oxygen, and water molecules added during the Krebs cycle supply the rest. The fuel’s hydrogen ends up in water. For one lactate, the net result is C₃H₅O₃⁻ + H⁺ + 3 O₂ → 3 CO₂ + 3 H₂O.
+The two stages also show where inhaled oxygen goes and where exhaled CO₂ comes from. Inhaled oxygen is used only at the end of the chain, where it becomes water. The CO₂ comes from the fuel’s carbon, cut off one carbon at a time with two oxygen atoms attached. For lactate and carbohydrate, the fuel supplies about half of that oxygen, and water molecules added during the Krebs cycle supply the rest. Fat holds little oxygen, so for fat, water supplies most of it. The fuel’s hydrogen ends up in water. For one lactate, the net result is C₃H₅O₃⁻ + H⁺ + 3 O₂ → 3 CO₂ + 3 H₂O.
 
 ## Lactate
 
@@ -222,7 +222,7 @@ Adapted from Brooks et al. (2023).
 
 ### Why Muscle Becomes More Acidic During Intense Exercise
 
-Converting pyruvate to lactate (via LDH) consumes an H⁺, yet muscle still becomes more acidic during intense exercise. Most of that H⁺ comes from ATP splitting (ATP + H₂O → ADP + Pi + H⁺), which releases an H⁺ each time, as the introduction describes. Rebuilding ATP takes that H⁺ back up, so when the mitochondria keep pace, the two balance. During intense exercise, ATP demand exceeds what the mitochondria can rebuild, and phosphocreatine and glycolysis supply the rest. H⁺ accumulates when it is released faster than it is taken back up, buffered, and carried out of the fiber. Glycolysis releases H⁺ at some steps and takes it up at others. Counted on its own, glycolysis from glucose to lactate releases no net H⁺, because LDH takes up the H⁺ released on the way to pyruvate. Counted together with the splitting of the ATP it makes, the combined process releases H⁺. The two accounts describe the same reactions, and both show that making lactate does not add H⁺.
+Converting pyruvate to lactate (via LDH) consumes an H⁺, yet muscle still becomes more acidic during intense exercise. The H⁺ that makes muscle acidic comes mostly from ATP splitting (ATP + H₂O → ADP + Pi + H⁺), which releases an H⁺ each time, as the introduction describes. Rebuilding ATP takes that H⁺ back up, so when the mitochondria keep pace, the two balance. During intense exercise, ATP demand exceeds what the mitochondria can rebuild, and phosphocreatine and glycolysis supply the rest. H⁺ accumulates when it is released faster than it is taken back up, buffered, and carried out of the fiber. Glycolysis releases H⁺ at some steps and takes it up at others. Counted on its own, glycolysis from glucose to lactate releases no net H⁺, because LDH takes up the H⁺ released on the way to pyruvate. Counted together with the splitting of the ATP it makes, the combined process releases H⁺. The two accounts describe the same reactions, and both show that making lactate does not add H⁺.
 
 Muscle and blood both slow the buildup of H⁺. Inside the fiber, two reactions use up H⁺. One is phosphocreatine rebuilding ATP, and the other is LDH making lactate. MCTs carry H⁺ out of the fiber along with lactate. In the blood, H⁺ combines with bicarbonate (HCO₃⁻), which produces CO₂ and water.
 
@@ -296,7 +296,7 @@ Fatigue comes mostly from changes inside the fiber, separate from the burn. A cl
 | Potassium | Exits fibers through ion channels with each electrical impulse | Excess outside the fiber can weaken the impulse and calcium release, though small rises can raise force |
 | Nervous system feedback | Group III and IV sensory nerves in muscle, including those behind the burn | Reduces drive to the muscle, while also raising breathing and blood flow |
 
-Pi and H⁺ act together, and their shares vary by exercise. Acidosis alone contributes less to fatigue than was once believed ([Sundberg and Fitts, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370)).
+Pi and H⁺ act together, and their shares vary by exercise. Each directly reduces cross-bridge force and power, and together they reduce power more than either does alone ([Sundberg and Fitts, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370)).
 
 ### What Causes Muscle Soreness
 
@@ -365,7 +365,7 @@ Short rests between sets train recovery between efforts, at a cost in strength. 
 
 ### Coach the Breath
 
-Coach breathing to support the energy demands of the set. As sets lengthen and reliance on oxidative metabolism increases, maintaining ventilation supports sustained ATP production and helps regulate pH. Breathing on each rep keeps oxygen coming in and removes CO₂. In the blood, H⁺ and bicarbonate combine to form CO₂ and water, so removing CO₂ lets more H⁺ combine with bicarbonate, which limits the rise of H⁺. Holding the breath across several reps, a sustained Valsalva maneuver (straining against a closed airway), works against this. It raises pressure in the chest, which reduces the blood returning to the heart and the blood pumped to working muscle, and it spikes blood pressure ([MacDougall et al., 1985](https://pubmed.ncbi.nlm.nih.gov/3980383/)).
+Coach breathing to support the energy demands of the set. As sets lengthen and reliance on oxidative metabolism increases, maintaining ventilation supports sustained ATP production and helps regulate pH. Breathing on each rep keeps oxygen coming in and removes CO₂. In the blood, H⁺ and bicarbonate combine to form CO₂ and water, so removing CO₂ lets more H⁺ combine with bicarbonate, which limits the rise of H⁺. Holding the breath across several reps, a sustained Valsalva maneuver (straining against a closed airway), works against this. It raises pressure in the chest, which reduces the blood returning to the heart and the blood pumped to working muscle, and it adds to the sharp rise in blood pressure during heavy lifts ([MacDougall et al., 1992](https://experts.mcmaster.ca/scholarly-works/236017)).
 
 - **Breathe every rep.** A brief brace within a rep stabilizes the spine. A hold that runs across reps is the problem.
 - **Watch the face.** A strained, clenched face usually means a breath-hold, plus tension in muscles that do not help the lift. Cue the breath, and the face relaxes.
@@ -525,7 +525,7 @@ Most terms below are defined where they first appear in the text. This table col
 - [Haddock et al., Exercise-Induced Fluid Shifts Are Distinct to Exercise Mode and Intensity](https://research.regionh.dk/da/publications/exercise-induced-fluid-shifts-are-distinct-to-exercise-mode-and-i/)
 - [Muscle Metaboreflex Activation During Dynamic Exercise Vasoconstricts Ischemic Active Skeletal Muscle](https://pmc.ncbi.nlm.nih.gov/articles/PMC4698425)
 - [Review of Mechanical Tension, Metabolites, and Cell Swelling in Muscle Hypertrophy](https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080)
-- [MacDougall et al., Arterial Blood Pressure Response to Heavy Resistance Exercise (1985)](https://pubmed.ncbi.nlm.nih.gov/3980383/)
+- [MacDougall et al., Factors Affecting Blood Pressure During Heavy Weight Lifting and Static Contractions (1992)](https://experts.mcmaster.ca/scholarly-works/236017)
 - [Ma et al., The Effect of Diaphragmatic Breathing on Attention, Negative Affect and Stress in Healthy Adults (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5455070)
 - [Effects of Diaphragm-Strengthening Training on the Stability Limits of the Trunk and Inspiratory Function in Low Back Pain (2020)](https://medicaljournals.se/jrm/content/html/10.2340/16501977-2645)
 

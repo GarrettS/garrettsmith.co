@@ -412,6 +412,7 @@ This table collects common claims for quick reference. Each answer names the sec
 | Claim | What the evidence shows |
 | --- | --- |
 | The systems switch on one after another. | All three run from the start, and only their shares change. See “The Three Systems Run at Once.” |
+| The 90-second all-out cycling test (W90) is an anaerobic test. | It is about half aerobic. Over 90 seconds, aerobic supply provides about 54% of the total energy on average. Anaerobic supply is highest in the opening seconds, then falls while aerobic supply rises. See “The Three Systems Run at Once.” |
 | Lactate is a waste product. | Lactate is a fuel, the main source of new glucose, and a signal. See “What Happens to Lactate.” |
 | Muscle produces lactic acid, which makes it acidic. | Muscle makes lactate, and making it consumes H⁺. Acidity comes from ATP splitting and glycolysis. See “Why Muscle Becomes More Acidic During Intense Exercise.” |
 | Lactic acid causes the burn. | H⁺, ATP, and lactate act together on sensory nerves. See “The Burn.” |

@@ -132,9 +132,20 @@ The two stages also show where inhaled oxygen goes and where exhaled CO₂ comes
 
 Creatine kinase (CK) is the enzyme that uses and refills phosphocreatine. It moves a phosphate from phosphocreatine to ADP, or from ATP back to creatine.
 
-- **During hard work, CK uses phosphocreatine to rebuild ATP.** It moves the phosphate from phosphocreatine to ADP. The ADP becomes ATP, and the phosphocreatine becomes creatine.
-- **Free phosphate (Pi) builds up as phosphocreatine falls.** Muscle splits the new ATP into ADP and Pi. The ADP gets a phosphate from the next phosphocreatine, but the Pi stays free. Glycogen breakdown and the mitochondria use some of it, and the rest builds up.
-- **During recovery, the mitochondria refill phosphocreatine.** ATP synthase joins Pi to ADP, which makes ATP. CK then moves a phosphate from that ATP to creatine, which makes phosphocreatine and leaves ADP for ATP synthase to use again. Pi reaches creatine only as part of ATP.
+#### Figure 3. Where the Phosphate Goes
+
+Four reactions move the same phosphates from one molecule to another.
+
+*Image: Four reactions drawn as rows, with each phosphate shown as a circle marked P. Row 1, muscle works, by myosin and ion pumps, runs during work: ATP becomes ADP and Pi. Row 2, fast rebuild, by creatine kinase, almost instant: ADP and PCr become ATP and creatine. Row 3, slow rebuild, by mitochondria, runs all the time: ADP and Pi become ATP. Row 4, PCr refill, by creatine kinase, takes minutes: ATP and creatine become ADP and PCr.*
+
+Every row has the same number of phosphates on both sides of the arrow. PCr is phosphocreatine, which is creatine holding a phosphate, and Pi is a free phosphate. The four reactions overlap in time. Glycolysis also rebuilds ATP and is not shown.
+
+1. **Muscle work splits ATP.** Myosin and ion pumps split ATP into ADP and free phosphate (Pi) for as long as the muscle works.
+2. **Phosphocreatine rebuilds ATP almost instantly.** CK moves the phosphate from phosphocreatine to ADP, which makes ATP. The creatine left over stays in the fiber until reaction 4 uses it. In a maximal effort, most of the phosphocreatine is used within 6 seconds.
+3. **The mitochondria rebuild ATP more slowly.** ATP synthase joins Pi to ADP, which makes ATP. This reaction never finishes, because muscle splits ATP even at rest. It speeds up during work, but in a hard set it cannot keep pace with reaction 1.
+4. **Extra ATP refills phosphocreatine over minutes.** When the effort eases, the mitochondria make more ATP than the muscle splits. CK moves a phosphate from the extra ATP to the creatine left over from reaction 2. After a 30-second all-out sprint, phosphocreatine was at about 65% of its resting amount after 90 seconds and about 85% after 6 minutes ([Bogdanis et al., 1995](https://pubmed.ncbi.nlm.nih.gov/7714837/)).
+
+Pi builds up during a hard set because reaction 1 releases it and reaction 2 does not use it. If a muscle splits 10 ATP and rebuilds all 10 from phosphocreatine, its ATP is unchanged, but it has 10 fewer phosphocreatine and 10 more Pi. Reaction 3 and glycogen breakdown use some of that Pi. When the effort eases, reaction 3 uses Pi faster than reaction 1 releases it, so Pi falls as phosphocreatine refills.
 
 ## Lactate
 
@@ -170,13 +181,13 @@ Lactate is not lactic acid. Lactic acid is lactate with an H⁺ attached, and th
 
 ### The Lactate Shuttle
 
-The lactate shuttle is the movement of lactate from where it is made to where it is used, whether between tissues, between cells, or within one cell ([Brooks, 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372)). Within one cell, lactate made in the cytosol turns back into pyruvate, which the same cell’s mitochondria burn (Figure 3). Brooks also proposed that mitochondria take up lactate directly, but other labs found no direct lactate oxidation in isolated muscle mitochondria (for example, [Sahlin et al., 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290342)).
+The lactate shuttle is the movement of lactate from where it is made to where it is used, whether between tissues, between cells, or within one cell ([Brooks, 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372)). Within one cell, lactate made in the cytosol turns back into pyruvate, which the same cell’s mitochondria burn (Figure 4). Brooks also proposed that mitochondria take up lactate directly, but other labs found no direct lactate oxidation in isolated muscle mitochondria (for example, [Sahlin et al., 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290342)).
 
 The lactate shuttle is not one of the mitochondrial shuttles described earlier. It moves whole lactate molecules. The mitochondrial shuttles move only the electrons from NADH, carried on other molecules, into the mitochondria.
 
 Between cells, the shuttle carries lactate from driver cells to recipient cells. Driver cells release lactate into the fluid around them. Recipient cells take it up and burn it for energy. Liver and kidney cells also rebuild it into glucose, which returns to the blood and can fuel muscle again (the Cori cycle, described under Rebuilt into Glucose). Cells can switch roles. Slow fibers, for example, take up lactate during exercise and release it after a carbohydrate meal.
 
-#### Figure 3. Lactate Production, Transport, and Reuse
+#### Figure 4. Lactate Production, Transport, and Reuse
 
 *Image: Three regions. At left, a working muscle fiber labeled driver cell. Inside it, glycogen breaks into glucose, glucose becomes pyruvate, LDH converts pyruvate and lactate in both directions, and pyruvate enters the fiber’s own mitochondrion. Lactate leaves the fiber, and the circulation carries it to recipient cells. Another muscle fiber beside a capillary turns lactate back into pyruvate in its mitochondria and burns it. The heart and brain also burn lactate. The liver and kidneys rebuild lactate into glucose. Lines from the liver and the kidneys join into one arrow along the bottom that returns glucose to the first fiber, labeled Cori cycle.*
 
@@ -221,13 +232,13 @@ Three groups of effects matter most for trainers.
 - **Mitochondria and capillaries.** Cell and animal studies show that lactate stimulates pathways involved in building new mitochondria and new blood vessels. These effects may contribute to the increases in mitochondria and capillaries from regular exercise.
 - **Heart, lungs, and appetite.** Lactate is among the metabolites in working muscle that stimulate sensory nerves, which raise cardiac output. It may also raise breathing, though part of that evidence comes from mice. It may reduce hunger after hard exercise by lowering the hunger hormone ghrelin.
 
-##### Figure 4. Driver and Recipient Tissues
+##### Figure 5. Driver and Recipient Tissues
 
 *Image: Driver tissues that release lactate, namely exercising and post-meal skeletal muscle, skin, and gut, and recipient tissues that take it up or respond to it, namely heart, oxidative muscle, liver, kidneys, brain, and fat. Blood carries lactate between tissues, and MCT1 and MCT4 move it into and out of cells*
 
 Driver tissues release lactate, and recipient tissues take it up or respond to it. Adapted from Brooks et al. (2023).
 
-##### Figure 5. Signaling Roles of Lactate, Organ by Organ
+##### Figure 6. Signaling Roles of Lactate, Organ by Organ
 
 *Image: Lactate at the center with arrows to organs: muscle and mitochondria, liver and kidneys, fat tissue, lungs, brain, DNA, immune system, and heart, each with its signaling effects. The DNA entry lists histone lactylation as proposed and unproven in human muscle*
 
@@ -274,7 +285,7 @@ Hard exercise produces several distinct experiences that clients and trainers te
 
 How far each effect rises, and when it peaks, depends on how the work is structured, including the length of the set, pauses within it, rest between sets, and breathing.
 
-### Figure 6. How the Experiences of Hard Exercise Rise and Fade
+### Figure 7. How the Experiences of Hard Exercise Rise and Fade
 
 *Image: Five rows on one timeline (during the set, minutes after, 1 hour after, 24 to 72 hours after). Muscle burn rises through the set and drops quickly after it. The pump rises through the set and fades over about an hour. Breathlessness rises through the set and eases over minutes. Local muscular fatigue rises to momentary muscular failure at the end of the set and recovers over minutes. DOMS stays flat, begins at 12 to 24 hours, and peaks within 24 to 72 hours*
 
@@ -354,7 +365,7 @@ The oxidative system refills phosphocreatine whenever it falls below its resting
 
 After an all-out sprint, phosphocreatine takes minutes to refill. In one study, researchers measured phosphocreatine in thigh muscle before and after a 30-second all-out cycling sprint ([Bogdanis et al., 1995](https://pubmed.ncbi.nlm.nih.gov/7714837/)). The sprint used up about 80% of it. Curves fitted to each person’s data put the half-time of the refill at about a minute. Phosphocreatine was at about 65% of its resting amount after 90 seconds, and about 85% after 6 minutes.
 
-#### Figure 7. Phosphocreatine Resynthesis After a 30-Second All-Out Sprint
+#### Figure 8. Phosphocreatine Resynthesis After a 30-Second All-Out Sprint
 
 *Image: Phosphocreatine after a 30-second all-out sprint, measured: 19.7% of resting at the end of the sprint, 65.0% at 90 seconds, and 85.5% at 6 minutes*
 

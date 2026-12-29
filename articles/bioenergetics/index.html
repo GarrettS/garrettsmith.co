@@ -156,11 +156,11 @@
           <figure class="energy-pathways" id="figure-1">
             <figcaption>
               <h2>Figure 1. The Three Energy Systems in a Muscle Fiber</h2>
-              <p class="figure-description">The phosphagen and glycolytic systems work
-                  in the cytosol, the oxidative system works in the mitochondria, and
-                  all three rebuild the ATP that contraction splits. ATP from the
-                  mitochondria also refills phosphocreatine. Pyruvate links glycolysis
-                  to the mitochondria or to lactate. Schematic, not to scale.</p>
+              <p>The phosphagen and glycolytic systems work in the cytosol, the
+                oxidative system works in the mitochondria, and all three rebuild the
+                ATP that contraction splits. ATP from the mitochondria also refills
+                phosphocreatine. Pyruvate links glycolysis to the mitochondria or to
+                lactate. Schematic, not to scale.</p>
             </figcaption>
             <div role="region" aria-label="Figure 1 diagram" tabindex="0">
               <div class="muscle-fiber">
@@ -862,16 +862,16 @@
                 Membrane</h4>
               <p>Electron transport builds the proton gradient that drives ATP
                 synthesis.</p>
-              <p class="figure-description">The whole mitochondrion is at the upper
-                  left, and the rest of the figure magnifies one short stretch of its
-                  edge. The teal arrow leads from its outer membrane to the enlarged
-                  outer membrane, and the gold arrow leads from its inner membrane to
-                  the enlarged inner membrane. The numbers match the four steps above.
-                  Coenzyme Q (Q) and cytochrome c (c) carry electrons (e⁻) from one
-                  complex to the next. At the right, an exchanger in the inner membrane
-                  moves ATP out and ADP in, creatine kinase uses that ATP to make
-                  phosphocreatine (PCr) from creatine, and PCr leaves the mitochondrion
-                  through a channel in the outer membrane. Schematic, not to scale.</p>
+              <p>The whole mitochondrion is at the upper left, and the rest of the
+                figure magnifies one short stretch of its edge. The teal arrow leads
+                from its outer membrane to the enlarged outer membrane, and the gold
+                arrow leads from its inner membrane to the enlarged inner membrane. The
+                numbers match the four steps above. Coenzyme Q (Q) and cytochrome c (c)
+                carry electrons (e⁻) from one complex to the next. At the right, an
+                exchanger in the inner membrane moves ATP out and ADP in, creatine
+                kinase uses that ATP to make phosphocreatine (PCr) from creatine, and
+                PCr leaves the mitochondrion through a channel in the outer membrane.
+                Schematic, not to scale.</p>
             </figcaption>
             <div role="region" aria-label="Figure 2 diagram" tabindex="0">
               <div class="mitochondrial-membranes">
@@ -996,21 +996,151 @@
             phosphocreatine to <abbr title="adenosine diphosphate">ADP</abbr>, or from
             <abbr title="adenosine triphosphate">ATP</abbr> back to creatine.</p>
 
-          <ul>
-            <li><strong>During hard work, CK uses phosphocreatine to rebuild
-              ATP.</strong> It moves the phosphate from phosphocreatine to ADP. The ADP
-              becomes ATP, and the phosphocreatine becomes creatine.</li>
-            <li><strong>Free phosphate (<abbr title="inorganic phosphate">Pi</abbr>)
-              builds up as phosphocreatine falls.</strong> Muscle splits the new ATP
-              into ADP and Pi. The ADP gets a phosphate from the next phosphocreatine,
-              but the Pi stays free. Glycogen breakdown and the mitochondria use some of
-              it, and the rest builds up.</li>
-            <li><strong>During recovery, the mitochondria refill
-              phosphocreatine.</strong> ATP synthase joins Pi to ADP, which makes ATP.
-              CK then moves a phosphate from that ATP to creatine, which makes
-              phosphocreatine and leaves ADP for ATP synthase to use again. Pi reaches
-              creatine only as part of ATP.</li>
-          </ul>
+          <figure class="phosphate-reactions" id="figure-3">
+            <figcaption>
+              <h4>Figure 3. Where the Phosphate Goes</h4>
+              <p>Four reactions move the same phosphates from one molecule to
+                another.</p>
+              <p>Every row has the same number of phosphates on both sides of the arrow.
+                PCr is phosphocreatine, which is creatine holding a phosphate, and Pi is
+                a free phosphate. The four reactions overlap in time. Glycolysis also
+                rebuilds ATP and is not shown.</p>
+            </figcaption>
+            <ol>
+              <li>
+                <div>
+                  <p><strong>Muscle works</strong> <span>Myosin and ion pumps</span>
+                    <span>Runs during work</span></p>
+                  <svg viewBox="0 0 480 62" role="img"
+                      aria-label="ATP becomes ADP and Pi">
+                  <defs>
+                    <g id="molecule-phosphate">
+                      <circle cx="13" cy="18" r="13"/>
+                      <text x="13" y="23">P</text>
+                    </g>
+                    <g id="molecule-adenosine">
+                      <rect x="0" y="1" width="40" height="34" rx="5"/>
+                      <text x="20" y="23">A</text>
+                    </g>
+                    <g id="molecule-creatine">
+                      <rect x="0" y="1" width="40" height="34" rx="5"/>
+                      <text x="20" y="23">Cr</text>
+                    </g>
+                    <g id="molecule-adp">
+                      <use href="#molecule-adenosine"/>
+                      <use href="#molecule-phosphate" x="40"/>
+                      <use href="#molecule-phosphate" x="66"/>
+                    </g>
+                    <g id="molecule-atp">
+                      <use href="#molecule-adp"/>
+                      <use href="#molecule-phosphate" x="92"/>
+                    </g>
+                    <g id="molecule-pcr">
+                      <use href="#molecule-creatine"/>
+                      <use href="#molecule-phosphate" x="40"/>
+                    </g>
+                    <path id="reaction-arrow"
+                        d="M225 18h28m-7 -6l7 6l-7 6"/>
+                  </defs>
+                    <use href="#molecule-atp" x="1"/>
+                  <text class="molecule-name" x="60" y="56">ATP</text>
+                  <use href="#reaction-arrow"/>
+                  <use href="#molecule-adp" x="266"/>
+                  <text class="molecule-name" x="312" y="56">ADP</text>
+                  <text x="398" y="24">+</text>
+                  <use href="#molecule-phosphate" x="412"/>
+                  <text class="molecule-name" x="425" y="56">Pi</text>
+                  </svg>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <p><strong>Fast rebuild</strong> <span>Creatine kinase</span>
+                    <span>Almost instant</span></p>
+                  <svg viewBox="0 0 480 62" role="img"
+                      aria-label="ADP and PCr become ATP and Creatine">
+                    <use href="#molecule-adp" x="1"/>
+                  <text class="molecule-name" x="47" y="56">ADP</text>
+                  <text x="132" y="24">+</text>
+                  <use href="#molecule-pcr" x="146"/>
+                  <text class="molecule-name" x="179" y="56">PCr</text>
+                  <use href="#reaction-arrow"/>
+                  <use href="#molecule-atp" x="266"/>
+                  <text class="molecule-name" x="325" y="56">ATP</text>
+                  <text x="398" y="24">+</text>
+                  <use href="#molecule-creatine" x="412"/>
+                  <text class="molecule-name" x="432" y="56">Creatine</text>
+                  </svg>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <p><strong>Slow rebuild</strong> <span>Mitochondria</span> <span>Runs
+                    all the time</span></p>
+                  <svg viewBox="0 0 480 62" role="img"
+                      aria-label="ADP and Pi become ATP">
+                    <use href="#molecule-adp" x="1"/>
+                  <text class="molecule-name" x="47" y="56">ADP</text>
+                  <text x="132" y="24">+</text>
+                  <use href="#molecule-phosphate" x="146"/>
+                  <text class="molecule-name" x="159" y="56">Pi</text>
+                  <use href="#reaction-arrow"/>
+                  <use href="#molecule-atp" x="266"/>
+                  <text class="molecule-name" x="325" y="56">ATP</text>
+                  </svg>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <p><strong>PCr refill</strong> <span>Creatine kinase</span>
+                    <span>Takes minutes</span></p>
+                  <svg viewBox="0 0 480 62" role="img"
+                      aria-label="ATP and Creatine become ADP and PCr">
+                    <use href="#molecule-atp" x="1"/>
+                  <text class="molecule-name" x="60" y="56">ATP</text>
+                  <text x="132" y="24">+</text>
+                  <use href="#molecule-creatine" x="146"/>
+                  <text class="molecule-name" x="166" y="56">Creatine</text>
+                  <use href="#reaction-arrow"/>
+                  <use href="#molecule-adp" x="266"/>
+                  <text class="molecule-name" x="312" y="56">ADP</text>
+                  <text x="398" y="24">+</text>
+                  <use href="#molecule-pcr" x="412"/>
+                  <text class="molecule-name" x="445" y="56">PCr</text>
+                  </svg>
+                </div>
+              </li>
+            </ol>
+            <p>P = phosphate, A = adenosine, Cr = creatine</p>
+          </figure>
+
+          <ol>
+            <li><strong>Muscle work splits ATP.</strong> Myosin and ion pumps split ATP
+              into ADP and free phosphate (<abbr title="inorganic phosphate">Pi</abbr>)
+              for as long as the muscle works.</li>
+            <li><strong>Phosphocreatine rebuilds ATP almost instantly.</strong> CK moves
+              the phosphate from phosphocreatine to ADP, which makes ATP. The creatine
+              left over stays in the fiber until reaction 4 uses it. In a maximal
+              effort, most of the phosphocreatine is used within 6 seconds.</li>
+            <li><strong>The mitochondria rebuild ATP more slowly.</strong> ATP synthase
+              joins Pi to ADP, which makes ATP. This reaction never finishes, because
+              muscle splits ATP even at rest. It speeds up during work, but in a hard
+              set it cannot keep pace with reaction 1.</li>
+            <li><strong>Extra ATP refills phosphocreatine over minutes.</strong> When
+              the effort eases, the mitochondria make more ATP than the muscle splits.
+              CK moves a phosphate from the extra ATP to the creatine left over from
+              reaction 2. After a 30-second all-out sprint, phosphocreatine was at about
+              65% of its resting amount after 90 seconds and about 85% after 6 minutes
+              (<a href="https://pubmed.ncbi.nlm.nih.gov/7714837/"
+              class="citation">Bogdanis et al., 1995</a>).</li>
+          </ol>
+
+          <p>Pi builds up during a hard set because reaction 1 releases it and reaction
+            2 does not use it. If a muscle splits 10 ATP and rebuilds all 10 from
+            phosphocreatine, its ATP is unchanged, but it has 10 fewer phosphocreatine
+            and 10 more Pi. Reaction 3 and glycogen breakdown use some of that Pi. When
+            the effort eases, reaction 3 uses Pi faster than reaction 1 releases it, so
+            Pi falls as phosphocreatine refills.</p>
 
         </section>
 
@@ -1115,7 +1245,7 @@
             one cell (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372"
             class="citation">Brooks, 2009</a>). Within one cell, lactate made in the
             cytosol turns back into pyruvate, which the same cell’s mitochondria burn
-            (Figure 3). Brooks also proposed that mitochondria take up lactate directly,
+            (Figure 4). Brooks also proposed that mitochondria take up lactate directly,
             but other labs found no direct lactate oxidation in isolated muscle
             mitochondria (for example, <a
             href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2290342"
@@ -1137,18 +1267,18 @@
             for example, take up lactate during exercise and release it after a
             carbohydrate meal.</p>
 
-          <figure id="figure-3">
+          <figure id="figure-4">
             <figcaption>
-              <h4>Figure 3. Lactate Production, Transport, and Reuse</h4>
-              <p class="figure-description">A working muscle fiber (driver cell) breaks
-                  glycogen into glucose and glucose into pyruvate. LDH turns some
-                  pyruvate into lactate, which frees NAD⁺ for glycolysis, and turns
-                  lactate back into pyruvate, which the fiber’s own mitochondria burn.
-                  Lactate that leaves the fiber reaches neighboring fibers through the
-                  fluid between them and more distant cells through the blood. Other
-                  muscle fibers, the heart, and the brain burn it in their mitochondria,
-                  and the liver and kidneys rebuild it into glucose, which returns to
-                  muscle in the Cori cycle. Adapted from Brooks et al. (2023).</p>
+              <h4>Figure 4. Lactate Production, Transport, and Reuse</h4>
+              <p>A working muscle fiber (driver cell) breaks glycogen into glucose and
+                glucose into pyruvate. LDH turns some pyruvate into lactate, which frees
+                NAD⁺ for glycolysis, and turns lactate back into pyruvate, which the
+                fiber’s own mitochondria burn. Lactate that leaves the fiber reaches
+                neighboring fibers through the fluid between them and more distant cells
+                through the blood. Other muscle fibers, the heart, and the brain burn it
+                in their mitochondria, and the liver and kidneys rebuild it into
+                glucose, which returns to muscle in the Cori cycle. Adapted from Brooks
+                et al. (2023).</p>
             </figcaption>
             <a class="lightbox-link"
                 href="media/fig3-lactate-production-transport-reuse.webp"
@@ -1317,12 +1447,11 @@
               hunger hormone ghrelin.</li>
           </ul>
 
-          <figure id="figure-4">
+          <figure id="figure-5">
             <figcaption>
-              <h5>Figure 4. Driver and Recipient Tissues</h5>
-              <p class="figure-description">Driver tissues release lactate, and
-                  recipient tissues take it up or respond to it. Adapted from Brooks et
-                  al. (2023).</p>
+              <h5>Figure 5. Driver and Recipient Tissues</h5>
+              <p>Driver tissues release lactate, and recipient tissues take it up or
+                respond to it. Adapted from Brooks et al. (2023).</p>
             </figcaption>
             <a class="lightbox-link" href="media/fig4-driver-recipient.png"
                 title="Open the full-size figure">
@@ -1335,10 +1464,10 @@
             </a>
           </figure>
 
-          <figure id="figure-5">
+          <figure id="figure-6">
             <figcaption>
-              <h5>Figure 5. Signaling Roles of Lactate, Organ by Organ</h5>
-              <p class="figure-description">Adapted from Brooks et al. (2023).</p>
+              <h5>Figure 6. Signaling Roles of Lactate, Organ by Organ</h5>
+              <p>Adapted from Brooks et al. (2023).</p>
             </figcaption>
             <a class="lightbox-link" href="media/fig5-signaling.png"
                 title="Open the full-size figure">
@@ -1464,17 +1593,17 @@
             trainers tend to group together. They have different causes and happen at
             different times.</p>
 
-          <figure class="exercise-experiences" id="figure-6">
+          <figure class="exercise-experiences" id="figure-7">
             <figcaption>
-              <h3>Figure 6. How the Experiences of Hard Exercise Rise and Fade</h3>
-              <p class="figure-description">The burn builds with effort and fades soon
-                  after it stops. The pump fades over the following hour or so.
-                  Breathlessness eases with rest. Local muscular fatigue ends the set at
-                  momentary muscular failure and recovers with rest. DOMS develops later
-                  and peaks 24 to 72 hours after the session. Each has its own cause.
-                  The burn signals metabolite buildup, the pump signals metabolic stress
-                  rather than a successful workout, and DOMS is unrelated to lactate.
-                  Progression only, not to scale.</p>
+              <h3>Figure 7. How the Experiences of Hard Exercise Rise and Fade</h3>
+              <p>The burn builds with effort and fades soon after it stops. The pump
+                fades over the following hour or so. Breathlessness eases with rest.
+                Local muscular fatigue ends the set at momentary muscular failure and
+                recovers with rest. DOMS develops later and peaks 24 to 72 hours after
+                the session. Each has its own cause. The burn signals metabolite
+                buildup, the pump signals metabolic stress rather than a successful
+                workout, and DOMS is unrelated to lactate. Progression only, not to
+                scale.</p>
             </figcaption>
             <ol class="experience-periods">
               <li>During the set</li>
@@ -1893,13 +2022,12 @@
             Phosphocreatine was at about 65% of its resting amount after 90 seconds, and
             about 85% after 6 minutes.</p>
 
-          <figure class="phosphocreatine-resynthesis" id="figure-7">
+          <figure class="phosphocreatine-resynthesis" id="figure-8">
             <figcaption>
-              <h4>Figure 7. Phosphocreatine Resynthesis After a 30-Second All-Out
+              <h4>Figure 8. Phosphocreatine Resynthesis After a 30-Second All-Out
                 Sprint</h4>
-              <p class="figure-description">Points are measured means from muscle
-                  biopsies, with standard errors. Data from Bogdanis et al. (1995), The
-                  Journal of Physiology.</p>
+              <p>Points are measured means from muscle biopsies, with standard errors.
+                Data from Bogdanis et al. (1995), The Journal of Physiology.</p>
             </figcaption>
             <svg viewBox="0 0 480 310" role="img" aria-label="Phosphocreatine after a
               30-second all-out sprint, measured: 19.7% of resting at the end of the

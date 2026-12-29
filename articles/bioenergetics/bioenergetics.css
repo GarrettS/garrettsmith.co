@@ -19,6 +19,9 @@
   --color-fatigue: #2b5580;
   --color-soreness: #b8741a;
 
+  --color-phosphate: #993c1d;
+  --color-creatine: #0f6e56;
+
   --pathway-text-label: 17px;
   --pathway-text-title: 17.5px;
   --pathway-text-symbol: 30px;
@@ -27,6 +30,8 @@
   --pathway-stroke-width: 2.8;
   --pathway-text-place: 19px;
   --chart-text: 16px;
+  --molecule-text-symbol: 16px;
+  --molecule-text-name: 18px;
 
   --space-xs: .4rem;
   --space-sm: .5rem;
@@ -50,6 +55,7 @@
   --experience-border: 5px;
   --experience-name-width: 14rem;
   --experience-details-width: 15rem;
+  --reaction-name-width: 11rem;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -59,6 +65,8 @@
     --color-breathlessness: #a9a3ea;
     --color-fatigue: #86b2de;
     --color-soreness: #e9ad5c;
+    --color-phosphate: #f2a68c;
+    --color-creatine: #74d0b0;
   }
 }
 
@@ -181,7 +189,7 @@
     display: contents;
   }
 
-  .figure-description {
+  figcaption > p:last-child {
     order: 1;
     margin: var(--space-md) 0 0;
   }
@@ -587,7 +595,100 @@
   }
 }
 
+#bioenergetics .phosphate-reactions {
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  line-height: var(--line-height-compact);
+
+  ol {
+    margin: 0;
+    padding-left: var(--space-xl);
+  }
+
+  li {
+    margin: 0;
+    padding: var(--space-md) 0;
+    border-bottom: var(--border-figure);
+  }
+
+  li::marker {
+    font-weight: var(--weight-title);
+  }
+
+  li > div {
+    display: grid;
+    gap: var(--space-sm) var(--space-xl);
+    align-items: center;
+  }
+
+  p {
+    margin: 0;
+    font-family: inherit;
+  }
+
+  li p > * {
+    display: block;
+  }
+
+  :is(li span, ol + p) {
+    color: var(--color-text-secondary);
+  }
+
+  ol + p {
+    margin-top: var(--space-md);
+  }
+
+  svg {
+    width: 100%;
+    max-width: 34rem;
+    fill: var(--color-text);
+    font-size: var(--molecule-text-symbol);
+    font-weight: var(--weight-label);
+    text-anchor: middle;
+  }
+
+  .molecule-name {
+    font-size: var(--molecule-text-name);
+  }
+}
+
+/* A <use> copy matches only selectors that lie within the shape it copies, so these
+   rules do not name the figure. */
+:is(#molecule-adenosine, #molecule-phosphate, #molecule-creatine) {
+  fill: color-mix(in srgb, var(--molecule-color) 12%, var(--color-bg));
+  stroke: var(--molecule-color);
+
+  text {
+    fill: var(--molecule-color);
+    stroke: none;
+  }
+}
+
+#reaction-arrow {
+  fill: none;
+  stroke: var(--color-text);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+#molecule-adenosine {
+  --molecule-color: var(--color-text-secondary);
+}
+
+#molecule-phosphate {
+  --molecule-color: var(--color-phosphate);
+}
+
+#molecule-creatine {
+  --molecule-color: var(--color-creatine);
+}
+
 @media (min-width: 40rem) {
+  #bioenergetics .phosphate-reactions li > div {
+    grid-template-columns: var(--reaction-name-width) minmax(0, 1fr);
+  }
+
   #bioenergetics .energy-pathways > ul {
     grid-template-columns: 1fr 1fr;
   }

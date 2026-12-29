@@ -73,7 +73,7 @@ dialog.image-lightbox:has(figcaption) {
     font-weight: 600;
   }
 
-  figcaption > .figure-description {
+  figcaption > p:last-child {
     order: 1;
     margin: calc(var(--spacing-unit) * 2) 0 0;
   }

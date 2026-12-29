@@ -119,6 +119,8 @@ The two stages also show where inhaled oxygen goes and where exhaled CO₂ comes
 
 Lactate connects the glycolytic and oxidative systems. Muscle makes it from the pyruvate that glycolysis produces, and muscle and other tissues burn it in their mitochondria. During moderate exercise, lactate turnover, its production plus its removal, often exceeds glucose turnover ([Miller et al., 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635)). How the body handles lactate depends on intensity and on the muscle’s mitochondrial capacity. Endurance athletes, who have more muscle mitochondria, burn more fat and have lower blood lactate during exercise than moderately active people. People with metabolic syndrome burn less fat and have higher blood lactate ([San-Millán and Brooks, 2018](https://pubmed.ncbi.nlm.nih.gov/28623613/)).
 
+The lactate threshold is the intensity at which lactate begins to accumulate in the blood, because it enters faster than the body clears it. It does not mark a switch to anaerobic work. Endurance training raises the clearance rate, so the threshold comes at a higher workload. At their thresholds, trained men put more lactate into the blood than untrained men, cleared it faster, and held 259 watts against 161 ([Messonnier et al., 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC9094885)).
+
 ### Glycolysis Needs a Steady Supply of NAD⁺
 
 Glycolysis splits one glucose into two pyruvates and makes a small amount of ATP quickly. During hard exercise, most of the glucose comes from glycogen, the chains of glucose stored in muscle. Breaking glycogen into glucose units, called glycogenolysis, attaches a phosphate to each unit using Pi rather than ATP, so glycolysis from glycogen nets 3 ATP per glucose instead of 2.
@@ -414,11 +416,11 @@ This table collects common claims for quick reference. Each answer names the sec
 | The systems switch on one after another. | All three run from the start, and only their shares change. See “The Three Systems Run at Once.” |
 | The 90-second all-out cycling test (W90) is an anaerobic test. | It is about half aerobic. Over 90 seconds, aerobic supply provides about 54% of the total energy on average. Anaerobic supply is highest in the opening seconds, then falls while aerobic supply rises. See “The Three Systems Run at Once.” |
 | Lactate is a waste product. | Lactate is a fuel, the main source of new glucose, and a signal. See “What Happens to Lactate.” |
+| The lactate threshold is where exercise turns anaerobic. | Muscle makes lactate at every intensity, even with enough oxygen. At the threshold, lactate begins to accumulate in the blood, because it enters faster than the body clears it. Aerobic supply keeps rising past that point. See “Lactate.” |
 | Muscle produces lactic acid, which makes it acidic. | Muscle makes lactate, and making it consumes H⁺. Acidity comes from ATP splitting and glycolysis. See “Why Muscle Becomes More Acidic During Intense Exercise.” |
 | Lactic acid causes the burn. | H⁺, ATP, and lactate act together on sensory nerves. See “The Burn.” |
 | Acid buildup causes fatigue. | Phosphate and acid act together, and their shares vary by exercise. See “Why Muscle Loses Force During Intense Exercise.” |
 | Lactic acid causes next-day soreness. | Blood lactate returns toward resting levels within about an hour, long before soreness appears. See “What Causes Muscle Soreness.” |
-| A fixed heart rate zone means the same effort for everyone. | People reach metabolic thresholds at different percentages of maximum heart rate. See “In Groups, Set the Effort, Not the Output.” |
 
 ## Glossary
 
@@ -506,6 +508,7 @@ Most terms below are defined where they first appear in the text. This table col
 - [Gibala, Regulation of Skeletal Muscle Amino Acid Metabolism During Exercise (2001)](https://doi.org/10.1123/ijsnem.11.1.87)
 - [Miller et al., Lactate and Glucose Interactions During Rest and Exercise in Men: Effect of Exogenous Lactate Infusion (2002)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635)
 - [San-Millán and Brooks, Assessment of Metabolic Flexibility by Means of Measuring Blood Lactate, Fat, and Carbohydrate Oxidation Responses to Exercise in Professional Endurance Athletes and Less-Fit Individuals (2018)](https://pubmed.ncbi.nlm.nih.gov/28623613/)
+- [Messonnier et al., Lactate Kinetics at the Lactate Threshold in Trained and Untrained Men (2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9094885)
 - [Brooks, The Tortuous Path of Lactate Shuttle Discovery (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7498672)
 - [Brooks, Cell–cell and intracellular lactate shuttles (2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372)
 - [Sahlin et al., No evidence of an intracellular lactate shuttle in rat skeletal muscle (2002)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290342)

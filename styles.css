@@ -53,14 +53,6 @@
   --color-doc-line: var(--color-accent);
   --color-doc-fill: #f5dad2;
 
-  /* Image viewer overlay, kept dark in both themes so photos read on a
-     neutral field. These take no prefers-color-scheme override by design. */
-  --color-lightbox-backdrop: rgba(0, 0, 0, .85);
-  --color-lightbox-chrome: #f3f1ec;
-  --color-lightbox-chrome-bg: rgba(0, 0, 0, .45);
-  --color-lightbox-chrome-bg-hover: rgba(0, 0, 0, .75);
-  --color-lightbox-chrome-border: rgba(243, 241, 236, .5);
-
   --color-term-popover-shadow: rgba(0, 0, 0, .25);
   --color-card-shadow: rgba(0, 0, 0, .08);
 
@@ -778,94 +770,6 @@ figcaption {
   top: -357.7%;
 }
 
-.image-lightbox {
-  position: fixed;
-  inset: 0;
-  width: fit-content;
-  height: fit-content;
-  margin: auto;
-  padding: 0;
-  border: none;
-  background: transparent;
-  overflow: visible;
-}
-
-.image-lightbox::backdrop {
-  background: var(--color-lightbox-backdrop);
-}
-
-.image-lightbox > figure {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  margin: 0;
-}
-
-.image-lightbox > figure > img {
-  display: none;
-  max-width: min(92vw, 1100px);
-  max-height: 86vh;
-  margin: 0;
-  border: none;
-  object-fit: contain;
-}
-
-.image-lightbox > figure > p {
-  margin: 0;
-  padding: calc(var(--spacing-unit) * 5);
-  min-width: min(80vw, 22rem);
-  color: var(--color-lightbox-chrome);
-  font-family: var(--font-body);
-  font-size: var(--text-base);
-  text-align: center;
-}
-
-.image-lightbox > figure > a {
-  margin-top: calc(var(--spacing-unit) * 2);
-  color: var(--color-lightbox-chrome);
-  font-family: var(--font-body);
-  font-size: var(--text-sm);
-  text-decoration: underline;
-}
-
-.image-lightbox__close {
-  position: fixed;
-  top: calc(var(--spacing-unit) * 2);
-  right: calc(var(--spacing-unit) * 2);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 2.5rem;
-  height: 2.5rem;
-  color: var(--color-lightbox-chrome);
-  font-size: var(--text-2xl);
-  line-height: 1;
-  background: var(--color-lightbox-chrome-bg);
-  border: 1px solid var(--color-lightbox-chrome-border);
-  border-radius: 50%;
-  cursor: pointer;
-  transition: all var(--dur-fast);
-
-  &:hover,
-  &:focus-visible {
-    background: var(--color-lightbox-chrome-bg-hover);
-    border-color: var(--color-lightbox-chrome);
-  }
-}
-
-.image-lightbox--ready {
-  > figure > img {
-    display: block;
-  }
-
-  > figure > p,
-  > figure > a {
-    display: none;
-  }
-}
-
-
 abbr[title],
 abbr[data-title] {
   text-decoration: underline dotted;
@@ -1054,8 +958,9 @@ abbr[data-title] {
 
 @media print {
   .site-nav,
-  .site-footer,
-  .image-lightbox { display: none; }
+  .site-footer {
+    display: none;
+  }
 
   .article-page {
     width: auto;

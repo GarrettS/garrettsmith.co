@@ -1,5 +1,64 @@
 :root {
   --lightbox-close-size: 2.5rem;
+
+  /* Image viewer overlay, kept dark in both themes so photos read on a
+     neutral field. These take no prefers-color-scheme override by design. */
+  --color-lightbox-backdrop: rgba(0, 0, 0, .85);
+  --color-lightbox-chrome: #f3f1ec;
+  --color-lightbox-chrome-bg: rgba(0, 0, 0, .45);
+  --color-lightbox-chrome-bg-hover: rgba(0, 0, 0, .75);
+  --color-lightbox-chrome-border: rgba(243, 241, 236, .5);
+}
+
+.image-lightbox {
+  position: fixed;
+  inset: 0;
+  width: fit-content;
+  height: fit-content;
+  margin: auto;
+  padding: 0;
+  border: none;
+  background: transparent;
+  overflow: visible;
+}
+
+.image-lightbox::backdrop {
+  background: var(--color-lightbox-backdrop);
+}
+
+.image-lightbox > figure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.image-lightbox > figure > img {
+  display: none;
+  max-width: min(92vw, 1100px);
+  max-height: 86vh;
+  margin: 0;
+  border: none;
+  object-fit: contain;
+}
+
+.image-lightbox > figure > p {
+  margin: 0;
+  padding: calc(var(--spacing-unit) * 5);
+  min-width: min(80vw, 22rem);
+  color: var(--color-lightbox-chrome);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  text-align: center;
+}
+
+.image-lightbox > figure > a {
+  margin-top: calc(var(--spacing-unit) * 2);
+  color: var(--color-lightbox-chrome);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  text-decoration: underline;
 }
 
 dialog.image-lightbox > button {
@@ -24,6 +83,17 @@ dialog.image-lightbox > button {
   &:focus-visible {
     background: var(--color-lightbox-chrome-bg-hover);
     border-color: var(--color-lightbox-chrome);
+  }
+}
+
+.image-lightbox--ready {
+  > figure > img {
+    display: block;
+  }
+
+  > figure > p,
+  > figure > a {
+    display: none;
   }
 }
 
@@ -95,5 +165,11 @@ dialog.image-lightbox--drawing {
   img {
     display: block;
     margin: 0;
+  }
+}
+
+@media print {
+  .image-lightbox {
+    display: none;
   }
 }

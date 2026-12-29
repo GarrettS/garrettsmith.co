@@ -30,6 +30,7 @@ The article first covers how the three systems share the work and how mitochondr
 - [Producing ATP](#m7n7xdbx59e.40329)
   - [The Three Systems Run at Once](#m7n7xdbx59e.40343)
   - [How Mitochondria Rebuild ATP](#m7n7xdbx59e.44304)
+  - [How Phosphocreatine Is Used and Refilled](#m7n7xdbx59e.154614)
 - [Lactate](#m7n7xdbx59e.46216)
   - [Glycolysis Needs a Steady Supply of NAD⁺](#m7n7xdbx59e.46382)
   - [Lactate and Lactic Acid](#m7n7xdbx59e.48097)
@@ -55,7 +56,7 @@ The article first covers how the three systems share the work and how mitochondr
 - **Phosphocreatine refill sets the rest between heavy sets.** Refill takes minutes, and heavy or explosive work goes best when the store is nearly full.
 - **Short rests trade strength for recovery between efforts.** Each set starts with less phosphocreatine, so the client lifts less, but the mitochondria stay near their top rate for more of the session.
 - **Lactate is a fuel, not waste and not lactic acid.** Muscle makes lactate at every intensity, and muscle, the heart, and the brain burn it.
-- **Endurance training raises the lactate threshold.** Trained muscle clears lactate faster, so lactate starts to accumulate at a higher workload.
+- **Endurance training raises the lactate threshold.** The trained body clears lactate faster, so lactate starts to accumulate at a higher workload.
 - **The burn, the pump, and soreness do not measure a workout.** The burn is a nerve signal, the pump is a temporary shift of fluid and blood, and soreness follows unaccustomed work.
 - **Clients should breathe on every rep.** Holding the breath across several reps stops air exchange and reduces the blood returning to the heart.
 - **In groups, set the effort instead of the pace or heart rate.** The same pace or heart rate is a different effort for each client.
@@ -127,15 +128,23 @@ The whole mitochondrion is at the upper left, and the rest of the figure magnifi
 
 The two stages also show where inhaled oxygen goes and where exhaled CO₂ comes from. Inhaled oxygen is used only at the end of the chain, where it becomes water. The CO₂ comes from the fuel’s carbon, cut off one carbon at a time with two oxygen atoms attached. For lactate and carbohydrate, the fuel supplies about half of that oxygen, and water molecules added during the Krebs cycle supply the rest. Fat holds little oxygen, so for fat, water supplies most of it. The fuel’s hydrogen ends up in water. For one lactate, the net result is C₃H₅O₃⁻ + H⁺ + 3 O₂ → 3 CO₂ + 3 H₂O.
 
+### How Phosphocreatine Is Used and Refilled
+
+Creatine kinase (CK) is the enzyme that uses and refills phosphocreatine. It moves a phosphate from phosphocreatine to ADP, or from ATP back to creatine.
+
+- **During hard work, CK uses phosphocreatine to rebuild ATP.** It moves the phosphate from phosphocreatine to ADP. The ADP becomes ATP, and the phosphocreatine becomes creatine.
+- **Free phosphate (Pi) builds up as phosphocreatine falls.** Muscle splits the new ATP into ADP and Pi. The ADP gets a phosphate from the next phosphocreatine, but the Pi stays free. Glycogen breakdown and the mitochondria use some of it, and the rest builds up.
+- **During recovery, the mitochondria refill phosphocreatine.** ATP synthase joins Pi to ADP, which makes ATP. CK then moves a phosphate from that ATP to creatine, which makes phosphocreatine and leaves ADP for ATP synthase to use again. Pi reaches creatine only as part of ATP.
+
 ## Lactate
 
-Lactate connects the glycolytic and oxidative systems. Muscle makes it from the pyruvate that glycolysis produces, and muscle and other tissues burn it in their mitochondria. During moderate exercise, lactate turnover, its production plus its removal, often exceeds glucose turnover ([Miller et al., 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635)).
+Lactate connects the glycolytic and oxidative systems. Muscle makes it from the pyruvate that glycolysis produces, and muscle and other tissues burn it in their mitochondria. During moderate exercise, lactate turnover, its production plus its removal, often exceeds glucose turnover ([Miller et al., 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635), citing Brooks, 1991).
 
 How the body handles lactate depends on intensity and on the muscle’s mitochondrial capacity. Endurance athletes, who have more muscle mitochondria, burn more fat and have lower blood lactate during exercise than moderately active people. People with metabolic syndrome burn less fat and have higher blood lactate ([San-Millán and Brooks, 2018](https://pubmed.ncbi.nlm.nih.gov/28623613/)).
 
 The lactate threshold is the intensity at which lactate begins to accumulate in the blood, because it enters faster than the body clears it. The threshold does not mark a switch to anaerobic work, because muscle makes lactate at every intensity and aerobic supply keeps rising past the threshold.
 
-Endurance training raises the lactate threshold. Trained muscle clears lactate faster, so the threshold comes at a higher workload. In a study of 12 men, the trained men put more lactate into the blood at their thresholds than the untrained men did, cleared it faster, and held 259 watts against 161 ([Messonnier et al., 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC9094885)).
+Endurance training raises the lactate threshold. The trained body clears lactate faster, so the threshold comes at a higher workload. In a study of 12 men, the trained men put more lactate into the blood at their thresholds than the untrained men did, cleared it faster, and held 259 watts against 161 ([Messonnier et al., 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC9094885)).
 
 ### Glycolysis Needs a Steady Supply of NAD⁺
 
@@ -281,7 +290,7 @@ The burn builds with effort and fades soon after it stops. The pump fades over t
 
 The nerve endings detect these substances with receptors that work together.
 
-- **ASIC3 detects acidity.** H⁺ opens it, and lactate may make it more sensitive.
+- **ASIC3 detects acidity.** H⁺ opens it, and lactate may make it more sensitive ([Immke and McCleskey, 2001](https://www.nature.com/articles/nn0901-869)).
 - **P2X receptors detect ATP.** Working cells leak some ATP, and when ATP is present, ASIC3 opens at milder acidity ([Birdsong et al., 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000793)).
 - **TRPV1 also responds to acidity.** It is the receptor for painful heat and for capsaicin, the compound that makes chili peppers burn.
 
@@ -310,14 +319,14 @@ The pump is the swelling and tightness of a muscle during and after a hard set. 
 
 **Muscle loses force because phosphate and H⁺ build up inside the fiber, potassium builds up outside it, and somatosensory signals reduce muscle activation.**
 
-- **Phosphate (Pi) weakens the pull of myosin on actin.** Normally, a myosin head attaches to actin, shifts from a weak hold to a strong one, and pulls. When phosphocreatine is used faster than it is rebuilt, Pi builds up and likely reverses that shift, so fewer heads pull. Pi also reduces the release of calcium, which switches contraction on, so fewer heads attach.
+- **Phosphate (Pi) weakens the pull of myosin on actin.** Normally, a myosin head attaches to actin, shifts from a weak hold to a strong one, and pulls. When phosphocreatine is used faster than it is rebuilt, Pi builds up and likely reverses that shift, so fewer heads pull. Pi also reduces the release of calcium, which switches contraction on, so fewer heads attach ([Allen and Trajanovska, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787)).
 - **H⁺ weakens the pull of myosin on actin, too.** As H⁺ from ATP splitting and glycolysis builds up, fewer myosin heads shift to the strong hold, and the heads that do shift pull with less force.
-- **Potassium can weaken the electrical impulse that starts contraction.** Potassium leaves the fiber with each impulse and builds up outside it. When enough builds up, some of the sodium channels that carry the impulse stop opening. The impulse weakens, so the fiber releases less calcium and produces less force.
-- **Signals from the somatosensory nervous system reduce muscle activation.** First, sensory nerves in the muscle detect H⁺, ATP, and lactate and signal the brain. The motor cortex, the part of the brain that commands movement, then sends the muscle a weaker signal, so fewer fibers fire or they fire more slowly.
+- **Potassium can weaken the electrical impulse that starts contraction.** Potassium leaves the fiber with each impulse and builds up outside it. When enough builds up, some of the sodium channels that carry the impulse stop opening. The impulse weakens, so the fiber releases less calcium and produces less force ([Renaud et al., 2023](https://link.springer.com/article/10.1007/s00421-023-05270-9)).
+- **Signals from the somatosensory nervous system reduce muscle activation.** First, sensory nerves in the muscle detect H⁺, ATP, and lactate and signal the brain. The motor cortex, the part of the brain that commands movement, then sends the muscle a weaker signal, so fewer fibers fire or they fire more slowly ([Sidhu et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6166070)).
 
 Pi and H⁺ reduce power more together than either does alone ([Sundberg and Fitts, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370)). How much each contributes varies with the type and intensity of exercise, temperature, and fiber type.
 
-The belief that lactic acid causes fatigue traces to experiments on frog muscle. In 1907, Fletcher and Hopkins found that isolated muscle worked to fatigue without oxygen builds up what they called lactic acid, nearly all of which is lactate. Meyerhof and Hill found that when oxygen returned, the lactate declined and the muscle recovered. Physiologists and clinicians presumed that the buildup caused the fatigue ([Brooks, 2001](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278833)). That misconception persists more than a century after the first experiments. Lactate rises alongside fatigue, but it is not one of the four factors above.
+The belief that lactic acid causes fatigue traces to experiments on frog muscle. In 1907, [Fletcher and Hopkins](https://doi.org/10.1113/jphysiol.1907.sp001194) found that isolated muscle worked to fatigue without oxygen builds up what they called lactic acid, nearly all of which is lactate. Meyerhof and Hill found that when oxygen returned, the lactate declined and the muscle recovered. Physiologists and clinicians presumed that the buildup caused the fatigue ([Brooks, 2001](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278833)). That misconception persists more than a century after the first experiments. Lactate rises alongside fatigue, but it is not one of the four factors above.
 
 ### What Causes Muscle Soreness
 
@@ -518,24 +527,23 @@ Most terms below are defined where they first appear in the text. This table col
 - [Miller et al., Lactate and Glucose Interactions During Rest and Exercise in Men: Effect of Exogenous Lactate Infusion (2002)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635)
 - [San-Millán and Brooks, Assessment of Metabolic Flexibility by Means of Measuring Blood Lactate, Fat, and Carbohydrate Oxidation Responses to Exercise in Professional Endurance Athletes and Less-Fit Individuals (2018)](https://pubmed.ncbi.nlm.nih.gov/28623613/)
 - [Messonnier et al., Lactate Kinetics at the Lactate Threshold in Trained and Untrained Men (2013)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9094885)
-- [Brooks, The Tortuous Path of Lactate Shuttle Discovery (2020)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7498672)
 - [Brooks, Cell–cell and intracellular lactate shuttles (2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372)
 - [Sahlin et al., No evidence of an intracellular lactate shuttle in rat skeletal muscle (2002)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2290342)
-- [Brooks et al., Lactate as a Myokine and Exerkine (2023)](https://pubmed.ncbi.nlm.nih.gov/36633863/)
+- [Brooks et al., Lactate as a Myokine and Exerkine (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9970662)
 - [Stallknecht et al., Role of the Sympathoadrenergic System in Adipose Tissue Metabolism During Exercise in Humans (2001)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278837/)
-- [Lactate Metabolism: Historical Context, Prior Misinterpretations, and Current Understanding (2018)](https://pubmed.ncbi.nlm.nih.gov/29322250/)
 - [Juel and Halestrap, Lactate Transport in Skeletal Muscle: Role and Regulation of the Monocarboxylate Transporter (1999)](https://pubmed.ncbi.nlm.nih.gov/10358105/)
 - [Robergs, Competitive Cation Binding Computations of Proton Balance for Reactions of the Phosphagen and Glycolytic Energy Systems Within Skeletal Muscle (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5739460/)
 - Pollak et al., [Exogenously Applied Muscle Metabolites Synergistically Evoke Sensations of Muscle Fatigue and Pain in Human Subjects (2014)](https://pubmed.ncbi.nlm.nih.gov/24142455/)
 - [Light et al., Dorsal Root Ganglion Neurons Innervating Skeletal Muscle Respond to Physiological Combinations of Protons, ATP, and Lactate (2008)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6195653)
 - [Birdsong et al., Sensing Muscle Ischemia: Coincident Detection of Acid and ATP via Interplay of Two Ion Channels (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000793)
 - [Immke and McCleskey, Lactate Enhances the Acid-Sensing Na⁺ Channel on Ischemia-Sensing Neurons (2001)](https://www.nature.com/articles/nn0901-869)
-- [Calcium Regulates Acid-Sensing Ion Channel 3 Activation (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9768671)
 - [Lactate and HCAR1 on Group III Muscle Afferents (2020)](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf)
 - [Brooks, Lactate Doesn’t Necessarily Cause Fatigue: Why Are We Surprised? (2001)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278833)
-- [Allen and Westerblad, Role of Phosphate and Calcium Stores in Muscle Fatigue (2001)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278904)
+- [Fletcher and Hopkins, Lactic Acid in Amphibian Muscle (1907)](https://doi.org/10.1113/jphysiol.1907.sp001194)
 - [Allen and Trajanovska, The Multiple Roles of Phosphate in Muscle Fatigue (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787)
 - [Sundberg and Fitts, Bioenergetic Basis of Skeletal Muscle Fatigue (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370)
+- [Renaud et al., Exercise and Fatigue: Integrating the Role of K⁺, Na⁺ and Cl⁻ in the Regulation of Sarcolemmal Excitability of Skeletal Muscle (2023)](https://link.springer.com/article/10.1007/s00421-023-05270-9)
+- [Sidhu et al., Fatigue-Related Group III/IV Muscle Afferent Feedback Facilitates Intracortical Inhibition During Locomotor Exercise (2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6166070)
 - [Bogdanis et al., Recovery of Power Output and Muscle Metabolites Following 30 s of Maximal Sprint Cycling in Man (1995)](https://pubmed.ncbi.nlm.nih.gov/7714837/)
 - [Resynthesis of Creatine Phosphate in Human Muscle After Exercise in Relation to Intramuscular pH and Availability of Oxygen (1979)](https://pubmed.ncbi.nlm.nih.gov/43580/)
 - [Forbes et al., Short-Term High-Intensity Interval Training Improves Phosphocreatine Recovery Kinetics Following Moderate-Intensity Exercise in Humans (2008)](https://doi.org/10.1139/h08-099)
@@ -561,7 +569,7 @@ Most terms below are defined where they first appear in the text. This table col
 - [Interval-Induced Metabolic Perturbation Determines Tissue Fluid Shifts Into Skeletal Muscle (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8077120/)
 - [Haddock et al., Exercise-Induced Fluid Shifts Are Distinct to Exercise Mode and Intensity](https://research.regionh.dk/da/publications/exercise-induced-fluid-shifts-are-distinct-to-exercise-mode-and-i/)
 - [Muscle Metaboreflex Activation During Dynamic Exercise Vasoconstricts Ischemic Active Skeletal Muscle](https://pmc.ncbi.nlm.nih.gov/articles/PMC4698425)
-- [Review of Mechanical Tension, Metabolites, and Cell Swelling in Muscle Hypertrophy](https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080)
+- [Van Every et al., Load-Induced Human Skeletal Muscle Hypertrophy: Mechanisms, Myths, and Misconceptions (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080)
 - [MacDougall et al., Factors Affecting Blood Pressure During Heavy Weight Lifting and Static Contractions (1992)](https://experts.mcmaster.ca/scholarly-works/236017)
 
-The shuttle systems, ATP yields per carrier, drivers of breathing, sources of acidity and buffering, nervous system feedback, recovery time scales, timing of lactate clearance, the repeated bout effect, and the values in the first table come from standard physiology references, not from these sources.
+The shuttle systems, ATP yields per carrier, drivers of breathing, phosphocreatine use and refill, sources of acidity and buffering, nervous system feedback, recovery time scales, timing of lactate clearance, the repeated bout effect, and the values in the first table come from standard physiology references, not from these sources.

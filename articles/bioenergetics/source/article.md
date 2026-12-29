@@ -6,7 +6,16 @@ Bioenergetics is the study of how cells release energy from fuel and use it to d
 
 Muscle contraction runs on ATP, adenosine triphosphate, a molecule with a chain of three phosphate groups. Inside the muscle fiber, enzymes break off the last phosphate to release energy, leaving ADP, adenosine diphosphate, and a free phosphate, called inorganic phosphate (Pi). Each of these reactions uses one water molecule and releases a hydrogen ion (H⁺), also called a proton. ADP and Pi together hold less free energy than ATP and water did. Free energy is the energy available to do work, so that difference is what powers the muscle.
 
-Two kinds of enzyme do most of this splitting, myosin and ion pumps. Myosin heads use the energy to pull on actin, which produces force. Each attachment of a myosin head to actin is called a cross-bridge. Ion pumps use the energy to move charged particles across membranes. Calcium pumps pull calcium back into storage so the muscle can relax, and sodium-potassium pumps reset the balance of those ions across the fiber’s membrane, which each electrical impulse needs.
+Two kinds of enzyme do most of this splitting, myosin and ion pumps. Myosin uses the energy to produce force, and ion pumps use it to move charged particles across membranes.
+
+Myosin produces force by pulling on actin. Each attachment of a myosin head to actin is called a cross-bridge. For each ATP, a head goes through four steps, called the cross-bridge cycle.
+
+1. ATP attaches to the head, and the head lets go of actin.
+2. The head splits the ATP into ADP and Pi and moves into position to pull. The ADP and Pi stay on the head.
+3. The head attaches to actin and pulls, and the Pi comes off. The pull is called the power stroke.
+4. The ADP comes off, and the head stays attached until another ATP arrives.
+
+Ion pumps let the muscle relax and contract again. Calcium pumps pull calcium back into storage so the muscle can relax, and sodium-potassium pumps reset the balance of sodium and potassium across the fiber’s membrane, which each electrical impulse needs.
 
 Muscle stores only enough ATP for 1 to 2 seconds of maximal effort ([2010 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/); [1992 review](https://pubmed.ncbi.nlm.nih.gov/1581850/)). Any longer effort uses ATP that the muscle has just rebuilt.
 
@@ -86,7 +95,7 @@ Because one rate falls while the other rises, the aerobic rate soon exceeds the 
 
 Totals shift toward aerobic supply more slowly than rates do. The best current estimate of how an effort’s total energy divides between the two supplies comes from a 2026 systematic review ([Gastin and Suppiah, 2026](https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/04/Anaerobic-and-Aerobic-Energy-System-Contribution-During-Maximal-Exercise.pdf)). The authors collected studies that measured both supplies during maximal efforts lasting from 6 seconds to about 14 minutes, and fitted one curve to 309 data points. Each data point is the average for the participants in one study condition, and the efforts included all-out, self-paced, and constant-pace maximal efforts.
 
-Over a 30-second effort, anaerobic supply provides about 75% of the total energy. Over a 90-second effort, aerobic supply provides about 54%. The totals are roughly equal for efforts lasting about 79 seconds, well after the rates cross, because the aerobic total must first equal the energy anaerobic supply provided in the opening seconds. Nothing in the muscle changes at 79 seconds. It is the effort length at which the totals are equal.
+Over a 30-second maximal effort, anaerobic supply provides about 75% of the total energy. Over a 90-second maximal effort, aerobic supply provides about 54%. The totals are roughly equal for maximal efforts lasting about 79 seconds, well after the rates cross, because the aerobic total must first equal the energy anaerobic supply provided in the opening seconds. Nothing in the muscle changes at 79 seconds. It is the effort length at which the totals are equal.
 
 #### How Much These Estimates Vary
 
@@ -519,6 +528,7 @@ Most terms below are defined where they first appear in the text. This table col
 | pH | The negative logarithm of H⁺ concentration, a measure of acidity; lower pH means more H⁺ |
 | Phosphagen system (ATP-PC) | The energy system that rebuilds ATP from phosphocreatine |
 | Pi | Inorganic phosphate, released when ATP is split |
+| Power stroke | The pull of a myosin head on actin |
 | Proton (H⁺) | A hydrogen ion, a hydrogen atom without its electron |
 | Proton gradient | The difference in H⁺ across the inner mitochondrial membrane, which drives ATP synthase |
 | Pyruvate | The three-carbon product of glycolysis, which LDH turns into lactate or PDH turns into acetyl-CoA |
@@ -584,4 +594,4 @@ Most terms below are defined where they first appear in the text. This table col
 - [Van Every et al., Load-Induced Human Skeletal Muscle Hypertrophy: Mechanisms, Myths, and Misconceptions (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080)
 - [MacDougall et al., Factors Affecting Blood Pressure During Heavy Weight Lifting and Static Contractions (1992)](https://experts.mcmaster.ca/scholarly-works/236017)
 
-The shuttle systems, ATP yields per carrier, drivers of breathing, phosphocreatine use and refill, sources of acidity and buffering, nervous system feedback, recovery time scales, timing of lactate clearance, the repeated bout effect, and the values in the first table come from standard physiology references, not from these sources.
+The cross-bridge cycle, shuttle systems, ATP yields per carrier, drivers of breathing, phosphocreatine use and refill, sources of acidity and buffering, nervous system feedback, recovery time scales, timing of lactate clearance, the repeated bout effect, and the values in the first table come from standard physiology references, not from these sources.

@@ -4,7 +4,9 @@ Dec 21, 2026
 
 Bioenergetics is the study of how cells release energy from fuel and use it to do work, such as contracting a muscle.
 
-Muscle contraction runs on ATP, adenosine triphosphate, a molecule with a chain of three phosphate groups. Inside the muscle fiber, enzymes break off the last phosphate to release energy, leaving ADP, adenosine diphosphate, and a free phosphate, called inorganic phosphate (Pi). Each of these reactions uses one water molecule and releases a hydrogen ion (H⁺), also called a proton. ADP and Pi together hold less free energy than ATP and water did. Free energy is the energy available to do work, so that difference is what powers the muscle.
+Muscle contraction runs on ATP, adenosine triphosphate, a molecule with a chain of three phosphate groups. Inside the muscle fiber, enzymes break off the last phosphate to release energy, leaving ADP, adenosine diphosphate, and a free phosphate, called inorganic phosphate (Pi). Each of these reactions uses one water molecule and releases a hydrogen ion (H⁺), also called a proton.
+
+Splitting ATP releases energy because ADP and Pi hold less free energy than ATP and water did. Free energy is the energy available to do work. Muscle turns part of that difference into work, and the rest becomes heat, which is one reason exercise warms the body.
 
 Two kinds of enzyme do most of this splitting, myosin and ion pumps. Myosin uses the energy to produce force, and ion pumps use it to move charged particles across membranes.
 
@@ -120,41 +122,46 @@ In the second stage, oxidative phosphorylation makes ATP in four steps.
 
 1. NADH and FADH₂ transfer the electrons from their hydrogen to the electron transport chain (ETC), a series of protein complexes in the inner mitochondrial membrane.
 2. As the electrons pass down the chain, their energy pumps H⁺ from the matrix into the intermembrane space.
-3. The H⁺ flows back into the matrix through an enzyme called ATP synthase, which uses the flow to make ATP from ADP and Pi.
+3. The H⁺ flows back into the matrix through an enzyme called ATP synthase, which uses the flow to make ATP from the ADP and Pi that are left when muscle splits ATP.
 4. At the end of the chain, oxygen accepts the spent electrons and picks up H⁺, forming H₂O.
 
 Steps 1, 2, and 4 are the work of the ETC, which builds the proton gradient, the difference in H⁺ across the membrane. Step 3 is ATP synthase using that gradient.
 
 NADH yields more ATP than FADH₂ because its electrons enter the chain earlier. Each NADH delivers its electrons at complex I, the start of the chain, and yields about 2.5 ATP. Each FADH₂ delivers its electrons one step later, at coenzyme Q, skipping the pumping at complex I, and yields about 1.5 ATP.
 
+**Inhaled oxygen ends up in water, along with the fuel’s hydrogen.** The mitochondria use the oxygen only at the end of the chain.
+
+**Exhaled CO₂ is made from the fuel and water, not from inhaled oxygen.** The mitochondria cut off the fuel’s carbon one atom at a time, each with two oxygen atoms attached. For lactate and carbohydrate, the fuel supplies about half of those oxygen atoms, and water molecules added during the Krebs cycle supply the rest. Fat holds little oxygen, so for fat, water supplies most of them. For one lactate, the net result is C₃H₅O₃⁻ + H⁺ + 3 O₂ → 3 CO₂ + 3 H₂O.
+
 #### Figure 2. Oxidative Phosphorylation on the Inner Mitochondrial Membrane
 
 Electron transport builds the proton gradient that drives ATP synthesis.
 
-*Image: Close-up of one short stretch of a mitochondrion's edge, from a thin band of cytosol through the outer membrane, intermembrane space, and inner membrane to the matrix. A small whole mitochondrion is in the upper-left corner; a tapered teal arrow runs from its outer membrane to the enlarged outer membrane, and a tapered gold arrow runs from its inner membrane to the enlarged inner membrane. Complexes I to IV, coenzyme Q, and cytochrome c pass electrons along the inner membrane; complexes I, III, and IV pump H+ into the intermembrane space; H+ flows back through ATP synthase, which makes ATP in the matrix; oxygen and H+ form water at complex IV. At the right, an exchanger moves ATP out and ADP in, creatine kinase makes phosphocreatine, and phosphocreatine leaves through a channel in the outer membrane. Numbered markers 1 to 4 match the four steps in the text*
+*Image: Close-up of one short stretch of a mitochondrion's edge, from a thin band of cytosol through the outer membrane, intermembrane space, and inner membrane to the matrix. A small whole mitochondrion is in the upper-left corner; a tapered teal arrow runs from its outer membrane to the enlarged outer membrane, and a tapered gold arrow runs from its inner membrane to the enlarged inner membrane. Complexes I to IV, coenzyme Q, and cytochrome c pass electrons along the inner membrane; complexes I, III, and IV pump H+ into the intermembrane space; H+ flows back through ATP synthase, which makes ATP in the matrix; oxygen and H+ form water at complex IV. At the right, an exchanger moves ATP out and ADP in, creatine kinase makes phosphocreatine, and phosphocreatine leaves through a channel in the outer membrane to the cytosol, where a label points to Figure 3. Numbered markers 1 to 4 match the four steps in the text*
 
-The whole mitochondrion is at the upper left, and the rest of the figure magnifies one short stretch of its edge. The teal arrow leads from its outer membrane to the enlarged outer membrane, and the gold arrow leads from its inner membrane to the enlarged inner membrane. The numbers match the four steps above. Coenzyme Q (Q) and cytochrome c (c) carry electrons (e⁻) from one complex to the next. At the right, an exchanger in the inner membrane moves ATP out and ADP in, creatine kinase uses that ATP to make phosphocreatine (PCr) from creatine, and PCr leaves the mitochondrion through a channel in the outer membrane. Schematic, not to scale.
-
-The two stages also show where inhaled oxygen goes and where exhaled CO₂ comes from. Inhaled oxygen is used only at the end of the chain, where it becomes water. The CO₂ comes from the fuel’s carbon, cut off one carbon at a time with two oxygen atoms attached. For lactate and carbohydrate, the fuel supplies about half of that oxygen, and water molecules added during the Krebs cycle supply the rest. Fat holds little oxygen, so for fat, water supplies most of it. The fuel’s hydrogen ends up in water. For one lactate, the net result is C₃H₅O₃⁻ + H⁺ + 3 O₂ → 3 CO₂ + 3 H₂O.
+The whole mitochondrion is at the upper left, and the teal and gold arrows lead to enlarged views of its two membranes. The numbers match the four steps above. Q is coenzyme Q, c is cytochrome c, and e⁻ is an electron. At the right, creatine kinase uses some of the new ATP to make phosphocreatine (PCr). Schematic, not to scale.
 
 ### How Phosphocreatine Is Used and Refilled
+
+Figure 2 raises two questions. What does muscle do with the phosphocreatine, and where does the creatine come from? Working muscle uses the phosphocreatine to rebuild ATP, and creatine is what’s left. The mitochondria then supply the ATP that turns the creatine back into phosphocreatine. Figure 3 shows the whole cycle.
 
 Creatine kinase (CK) is the enzyme that uses and refills phosphocreatine. It moves a phosphate from phosphocreatine to ADP, or from ATP back to creatine.
 
 #### Figure 3. Where the Phosphate Goes
 
-Four reactions move the same phosphates from one molecule to another.
+Each reaction moves one phosphate. One reaction splits ATP, three rebuild it, and one refills phosphocreatine.
 
-*Image: Four reactions drawn as rows, with each phosphate shown as a circle marked P. Row 1, muscle works, by myosin and ion pumps, runs during work: ATP becomes ADP and Pi. Row 2, fast rebuild, by creatine kinase, almost instant: ADP and PCr become ATP and creatine. Row 3, slow rebuild, by mitochondria, runs all the time: ADP and Pi become ATP. Row 4, PCr refill, by creatine kinase, takes minutes: ATP and creatine become ADP and PCr.*
+*Image: Five reactions drawn as rows. Each phosphate is a circle marked P, and the one that moves is filled with color. Row 1, ATP splitting, black: ATP becomes ADP and Pi. Myosin and ion pumps split ATP for as long as the muscle works. Row 2, phosphagen system, orange: ADP and PCr become ATP and creatine. Creatine kinase rebuilds ATP fastest, for about 10 seconds. Row 3, glycolytic system, blue: ADP and Pi become ATP. Glycolysis rebuilds ATP fast, for tens of seconds. Row 4, oxidative system, teal: ADP and Pi become ATP. The mitochondria rebuild ATP slowest, for hours. Row 5, PCr refill, gold: ATP and creatine become ADP and PCr. Creatine kinase refills PCr over minutes.*
 
-Every row has the same number of phosphates on both sides of the arrow. PCr is phosphocreatine, which is creatine holding a phosphate, and Pi is a free phosphate. The four reactions overlap in time. Glycolysis also rebuilds ATP and is not shown.
+PCr is phosphocreatine, which is creatine holding a phosphate, and Pi is a free phosphate. Reaction 4 is step 3 in Figure 2, and reaction 5 is the creatine kinase at the right of Figure 2. The times for reactions 2 to 4 are how long each system can keep up that rate. The reactions overlap in time. Colors match Figures 1 and 2.
 
 1. **Muscle work splits ATP.** Myosin and ion pumps split ATP into ADP and free phosphate (Pi) for as long as the muscle works.
-2. **Phosphocreatine rebuilds ATP almost instantly.** CK moves the phosphate from phosphocreatine to ADP, which makes ATP. The creatine left over stays in the fiber until reaction 4 uses it. In a maximal effort, most of the phosphocreatine is used within 6 seconds.
-3. **The mitochondria rebuild ATP more slowly.** ATP synthase joins Pi to ADP, which makes ATP. This reaction never finishes, because muscle splits ATP even at rest. It speeds up during work, but in a hard set it cannot keep pace with reaction 1.
-4. **Extra ATP refills phosphocreatine over minutes.** When the effort eases, the mitochondria make more ATP than the muscle splits. CK moves a phosphate from the extra ATP to the creatine left over from reaction 2. After a 30-second all-out sprint, phosphocreatine was at about 65% of its resting amount after 90 seconds and about 85% after 6 minutes ([Bogdanis et al., 1995](https://pubmed.ncbi.nlm.nih.gov/7714837/)).
+2. **The phosphagen system rebuilds ATP fastest, for about 10 seconds.** CK moves the phosphate from phosphocreatine to ADP, which makes ATP. The rate falls soon because most of the phosphocreatine is used within 6 seconds of maximal effort. The creatine left over stays in the fiber until reaction 5 uses it.
+3. **The glycolytic system rebuilds ATP fast, for tens of seconds.** Glycolysis joins Pi to ADP as it breaks down glucose and glycogen, which makes ATP.
+4. **The oxidative system rebuilds ATP slowest, for hours at moderate intensity.** ATP synthase in the mitochondria joins Pi to ADP, which makes ATP. The mitochondria do this all the time, even at rest, and faster during work. In a hard set, they cannot keep pace with reaction 1.
+5. **Extra ATP refills phosphocreatine over minutes.** When the effort eases, the mitochondria make more ATP than the muscle splits. CK moves a phosphate from the extra ATP to the creatine left over from reaction 2. After a 30-second all-out sprint, phosphocreatine was at about 65% of its resting amount after 90 seconds and about 85% after 6 minutes ([Bogdanis et al., 1995](https://pubmed.ncbi.nlm.nih.gov/7714837/)).
 
-Pi builds up during a hard set because reaction 1 releases it and reaction 2 does not use it. If a muscle splits 10 ATP and rebuilds all 10 from phosphocreatine, its ATP is unchanged, but it has 10 fewer phosphocreatine and 10 more Pi. Reaction 3 and glycogen breakdown use some of that Pi. When the effort eases, reaction 3 uses Pi faster than reaction 1 releases it, so Pi falls as phosphocreatine refills.
+Pi builds up during a hard set because reaction 1 releases it and reaction 2 does not use it. If a muscle splits 10 ATP and rebuilds all 10 from phosphocreatine, its ATP is unchanged, but it has 10 fewer phosphocreatine and 10 more Pi. Reactions 3 and 4 use some of that Pi, but not all of it. When the effort eases, reaction 4 uses Pi faster than reaction 1 releases it, so Pi falls as phosphocreatine refills.
 
 ## Lactate
 
@@ -474,6 +481,7 @@ Most terms below are defined where they first appear in the text. This table col
 | ASIC3 | Acid-sensing ion channel 3, a channel on sensory nerves in muscle that opens as acidity rises; ATP makes it more sensitive, and lactate may do the same |
 | ATP | Adenosine triphosphate, the molecule whose splitting powers contraction and ion pumps |
 | ATP synthase | The enzyme in the inner mitochondrial membrane that uses the flow of H⁺ back across the membrane to make ATP from ADP and Pi |
+| ATPase | An enzyme that uses water to split ATP into ADP and Pi, a reaction called ATP hydrolysis; myosin and ion pumps are ATPases |
 | Bicarbonate (HCO₃⁻) | A buffer in the blood that neutralizes H⁺, releasing CO₂ |
 | Bioenergetics | The study of how cells obtain energy from fuel, rebuild ATP, and use it to do work |
 | Buffering | Reactions that limit a change in pH by taking up or releasing H⁺ |

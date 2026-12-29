@@ -19,8 +19,13 @@
   --color-fatigue: #2b5580;
   --color-soreness: #b8741a;
 
-  --color-phosphate: #993c1d;
-  --color-creatine: #0f6e56;
+  /* Figure 3 sits on the page background, where --color-phosphagen is just under
+     4.5:1 contrast. */
+  --color-phosphagen-reaction: #ad4f0d;
+  --color-glycolytic-reaction: var(--color-glycolytic);
+  --color-oxidative-reaction: var(--color-oxidative);
+  --color-refill-reaction: var(--color-inner-membrane);
+  --color-molecule-ground: var(--color-diagram-ground);
 
   --pathway-text-label: 17px;
   --pathway-text-title: 17.5px;
@@ -55,7 +60,8 @@
   --experience-border: 5px;
   --experience-name-width: 14rem;
   --experience-details-width: 15rem;
-  --reaction-name-width: 11rem;
+  --reaction-name-width: 15rem;
+  --figure-text-margin: 0 0 var(--space-sm);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -65,8 +71,11 @@
     --color-breathlessness: #a9a3ea;
     --color-fatigue: #86b2de;
     --color-soreness: #e9ad5c;
-    --color-phosphate: #f2a68c;
-    --color-creatine: #74d0b0;
+    --color-phosphagen-reaction: #f0975a;
+    --color-glycolytic-reaction: #86b2de;
+    --color-oxidative-reaction: #5cc4bb;
+    --color-refill-reaction: #d9b45a;
+    --color-molecule-ground: var(--color-bg);
   }
 }
 
@@ -152,15 +161,7 @@
   }
 }
 
-#bioenergetics figure[id] figcaption {
-  margin: 0 0 var(--space-lg);
-  font-size: var(--text-sm);
-  font-style: normal;
-  line-height: var(--line-height-caption);
-  text-align: left;
-}
-
-#bioenergetics figcaption :is(h2, h3, h4, h5) {
+#bioenergetics figure[id] > :is(h2, h3, h4, h5) {
   margin: 0 0 var(--space-xs);
   padding: 0;
   border: 0;
@@ -170,28 +171,22 @@
   font-weight: var(--weight-label);
 }
 
-#bioenergetics figure[id] figcaption p {
-  margin-bottom: var(--space-sm);
-  font-family: inherit;
+#bioenergetics figure[id] > :is(figcaption, :is(h2, h3, h4, h5) + p) {
+  margin: var(--figure-text-margin);
+  color: var(--color-text-secondary);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-style: normal;
+  line-height: var(--line-height-caption);
+  text-align: left;
 }
 
-/* The heading and any subtitle stay above the art, and the caption text goes below
-   it. The figcaption box is removed so that its lines can be ordered with the art. */
-#bioenergetics figure[id] {
-  display: flex;
-  flex-direction: column;
+#bioenergetics figure[id] > figcaption {
+  --figure-text-margin: var(--space-md) 0 0;
 
-  > * {
-    min-width: 0;
-  }
-
-  figcaption {
-    display: contents;
-  }
-
-  figcaption > p:last-child {
-    order: 1;
-    margin: var(--space-md) 0 0;
+  p {
+    margin: 0;
+    font-family: inherit;
   }
 }
 
@@ -596,9 +591,27 @@
 }
 
 #bioenergetics .phosphate-reactions {
+  --system-color: var(--color-text);
+
   font-family: var(--font-body);
   font-size: var(--text-sm);
   line-height: var(--line-height-compact);
+
+  .phosphagen {
+    --system-color: var(--color-phosphagen-reaction);
+  }
+
+  .glycolytic {
+    --system-color: var(--color-glycolytic-reaction);
+  }
+
+  .oxidative {
+    --system-color: var(--color-oxidative-reaction);
+  }
+
+  .phosphocreatine-refill {
+    --system-color: var(--color-refill-reaction);
+  }
 
   ol {
     margin: 0;
@@ -612,6 +625,7 @@
   }
 
   li::marker {
+    color: var(--system-color);
     font-weight: var(--weight-title);
   }
 
@@ -621,21 +635,19 @@
     align-items: center;
   }
 
-  p {
+  :is(li p, ol + p) {
     margin: 0;
-    font-family: inherit;
-  }
-
-  li p > * {
-    display: block;
-  }
-
-  :is(li span, ol + p) {
     color: var(--color-text-secondary);
+    font-family: inherit;
   }
 
   ol + p {
     margin-top: var(--space-md);
+  }
+
+  strong {
+    display: block;
+    color: var(--system-color);
   }
 
   svg {
@@ -654,13 +666,38 @@
 
 /* A <use> copy matches only selectors that lie within the shape it copies, so these
    rules do not name the figure. */
-:is(#molecule-adenosine, #molecule-phosphate, #molecule-creatine) {
-  fill: color-mix(in srgb, var(--molecule-color) 12%, var(--color-bg));
+:is(#molecule-adenosine, #molecule-creatine, #molecule-phosphate) {
+  fill: color-mix(in srgb, var(--molecule-color) var(--molecule-tint, 8%),
+      var(--color-molecule-ground));
   stroke: var(--molecule-color);
 
   text {
-    fill: var(--molecule-color);
+    fill: var(--color-text);
     stroke: none;
+  }
+}
+
+:is(#molecule-adenosine, #molecule-phosphate) {
+  --molecule-color: var(--color-text-secondary);
+}
+
+#molecule-phosphate {
+  --molecule-tint: 0%;
+}
+
+#molecule-creatine {
+  --molecule-color: var(--color-phosphagen-reaction);
+
+  text {
+    fill: var(--molecule-color);
+  }
+}
+
+#molecule-moving-phosphate {
+  fill: var(--system-color);
+
+  text {
+    fill: var(--color-molecule-ground);
   }
 }
 
@@ -672,23 +709,7 @@
   stroke-linejoin: round;
 }
 
-#molecule-adenosine {
-  --molecule-color: var(--color-text-secondary);
-}
-
-#molecule-phosphate {
-  --molecule-color: var(--color-phosphate);
-}
-
-#molecule-creatine {
-  --molecule-color: var(--color-creatine);
-}
-
 @media (min-width: 40rem) {
-  #bioenergetics .phosphate-reactions li > div {
-    grid-template-columns: var(--reaction-name-width) minmax(0, 1fr);
-  }
-
   #bioenergetics .energy-pathways > ul {
     grid-template-columns: 1fr 1fr;
   }
@@ -700,6 +721,10 @@
 
 /* Wider than a phone, the drawings scale to fit the column. */
 @media (min-width: 48rem) {
+  #bioenergetics .phosphate-reactions li > div {
+    grid-template-columns: var(--reaction-name-width) minmax(0, 1fr);
+  }
+
   .energy-pathways [role="region"] > div {
     min-width: 0;
   }

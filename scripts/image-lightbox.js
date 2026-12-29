@@ -1,5 +1,6 @@
 let lightboxDialog;
 let lightboxImage;
+let lightboxHeader;
 let lightboxCaption;
 let lightboxDrawing;
 let lightboxStatus;
@@ -16,10 +17,11 @@ function initImageLightbox() {
   if (typeof lightboxDialog?.showModal !== 'function') return;
 
   lightboxImage = lightboxDialog.querySelector('img');
+  lightboxHeader = lightboxDialog.querySelector('header');
   lightboxCaption = lightboxDialog.querySelector('figcaption');
   lightboxDrawing = lightboxDialog.querySelector('figure > div');
   lightboxStatus = lightboxDialog.querySelector('[role="status"]');
-  lightboxOriginalLink = lightboxDialog.querySelector('.image-lightbox__original');
+  lightboxOriginalLink = lightboxDialog.querySelector('figure > a');
 
   mainContent.addEventListener('click', mainContentClickHandler);
   lightboxImage.addEventListener('load', lightboxImageLoadHandler);
@@ -50,7 +52,7 @@ function openLightbox(link) {
   const sourceImage = link.querySelector('img');
 
   lightboxLastTrigger = link;
-  if (lightboxCaption) showLightboxCaption(link);
+  if (lightboxCaption) showLightboxText(link);
 
   const sourceDrawing = lightboxDrawing && link.closest('[role="region"]');
   lightboxDrawing?.replaceChildren();
@@ -77,26 +79,38 @@ function openLightbox(link) {
 // A drawing made of live text over art is copied into the viewer, so the viewer
 // always matches the page.
 function showLightboxDrawing(sourceDrawing) {
-  const drawingCopy = sourceDrawing.cloneNode(true);
+  // The copy's arrows keep using the arrowheads defined in the page's drawing.
+  const drawingCopy = cloneWithoutIds(sourceDrawing);
   const copiedLink = drawingCopy.querySelector('a.lightbox-link');
 
-  // The copy's arrows keep using the arrowheads defined in the page's drawing.
-  drawingCopy.querySelectorAll('[id]').forEach(removeId);
   copiedLink.replaceWith(...copiedLink.childNodes);
   lightboxDrawing.append(drawingCopy);
   setLightboxState('image-lightbox--drawing');
   lightboxDialog.showModal();
 }
 
+function cloneWithoutIds(element) {
+  const elementCopy = element.cloneNode(true);
+
+  removeId(elementCopy);
+  elementCopy.querySelectorAll('[id]').forEach(removeId);
+  return elementCopy;
+}
+
 function removeId(element) {
   element.removeAttribute('id');
 }
 
-function showLightboxCaption(link) {
-  const sourceCaption = link.closest('figure')?.querySelector('figcaption');
-  const captionCopy = sourceCaption?.cloneNode(true);
+// The figure's heading, and the subtitle if it has one, go above the image. Its
+// caption goes below.
+function showLightboxText(link) {
+  const figure = link.closest('figure');
+  const headingAndSubtitle = figure.querySelectorAll(
+      ':scope > :is(h2, h3, h4, h5), :scope > :is(h2, h3, h4, h5) + p');
+  const captionCopy = cloneWithoutIds(figure.querySelector('figcaption'));
 
-  lightboxCaption.replaceChildren(...(captionCopy?.childNodes ?? []));
+  lightboxHeader.replaceChildren(...Array.from(headingAndSubtitle, cloneWithoutIds));
+  lightboxCaption.replaceChildren(...captionCopy.childNodes);
 }
 
 function setLightboxState(stateClass) {

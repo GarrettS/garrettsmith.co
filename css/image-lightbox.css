@@ -48,33 +48,32 @@ dialog.image-lightbox:has(figcaption) {
     color: var(--color-text);
   }
 
-  figcaption {
-    display: contents;
-  }
-
   /* Zero width plus a full minimum width wraps the text to the image's width. */
-  figcaption > * {
+  :is(header, figcaption) {
     width: 0;
     min-width: 100%;
-    margin: 0 0 var(--spacing-unit);
-    padding: 0;
-    border: 0;
+    margin: 0;
     font-family: var(--font-body);
     font-size: var(--text-sm);
     font-style: normal;
     text-align: left;
   }
 
-  figcaption > :is(h2, h3, h4, h5) {
-    box-sizing: border-box;
-    padding-right: var(--lightbox-close-size);
+  :is(header, figcaption) > * {
+    margin: 0 0 var(--spacing-unit);
+    font-family: inherit;
+    font-size: inherit;
+  }
+
+  header > :is(h2, h3, h4, h5) {
+    padding: 0 var(--lightbox-close-size) 0 0;
+    border: 0;
     color: var(--color-text);
     font-size: var(--text-lg);
     font-weight: 600;
   }
 
-  figcaption > p:last-child {
-    order: 1;
+  figcaption > p {
     margin: calc(var(--spacing-unit) * 2) 0 0;
   }
 }

@@ -319,8 +319,8 @@ The pump is the swelling and tightness of a muscle during and after a hard set. 
 
 **Muscle loses force because phosphate and H⁺ build up inside the fiber, potassium builds up outside it, and somatosensory signals reduce muscle activation.**
 
-- **Phosphate (Pi) weakens the pull of myosin on actin.** Normally, a myosin head attaches to actin, shifts from a weak hold to a strong one, and pulls. When phosphocreatine is used faster than it is rebuilt, Pi builds up and likely reverses that shift, so fewer heads pull. Pi also reduces the release of calcium, which switches contraction on, so fewer heads attach ([Allen and Trajanovska, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787)).
-- **H⁺ weakens the pull of myosin on actin, too.** As H⁺ from ATP splitting and glycolysis builds up, fewer myosin heads shift to the strong hold, and the heads that do shift pull with less force.
+- **Phosphate (Pi) reduces the number of myosin heads pulling on actin.** Each head splits an ATP, then releases the Pi as it pulls. When phosphocreatine is used faster than it is rebuilt, Pi builds up, and some of it likely reattaches to the heads and makes them let go early ([2025 study](https://pubmed.ncbi.nlm.nih.gov/40359046/)). Pi also likely binds calcium inside the fiber’s calcium store, so less calcium is released ([Allen and Trajanovska, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787)). Myosin needs calcium to attach to actin, so fewer heads attach.
+- **H⁺ weakens the pull of myosin on actin.** A myosin head first holds actin weakly, then shifts to a strong hold and pulls. As H⁺ from ATP splitting and glycolysis builds up, fewer heads shift to the strong hold, and the heads that do shift pull with less force.
 - **Potassium can weaken the electrical impulse that starts contraction.** Potassium leaves the fiber with each impulse and builds up outside it. When enough builds up, some of the sodium channels that carry the impulse stop opening. The impulse weakens, so the fiber releases less calcium and produces less force ([Renaud et al., 2023](https://link.springer.com/article/10.1007/s00421-023-05270-9)).
 - **Signals from the somatosensory nervous system reduce muscle activation.** First, sensory nerves in the muscle detect H⁺, ATP, and lactate and signal the brain. The motor cortex, the part of the brain that commands movement, then sends the muscle a weaker signal, so fewer fibers fire or they fire more slowly ([Sidhu et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6166070)).
 
@@ -541,6 +541,7 @@ Most terms below are defined where they first appear in the text. This table col
 - [Brooks, Lactate Doesn’t Necessarily Cause Fatigue: Why Are We Surprised? (2001)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278833)
 - [Fletcher and Hopkins, Lactic Acid in Amphibian Muscle (1907)](https://doi.org/10.1113/jphysiol.1907.sp001194)
 - [Allen and Trajanovska, The Multiple Roles of Phosphate in Muscle Fatigue (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787)
+- [Characterizing the Concentration and Load Dependence of Phosphate Binding to Rabbit Fast Skeletal Actomyosin (2025)](https://pubmed.ncbi.nlm.nih.gov/40359046/)
 - [Sundberg and Fitts, Bioenergetic Basis of Skeletal Muscle Fatigue (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370)
 - [Renaud et al., Exercise and Fatigue: Integrating the Role of K⁺, Na⁺ and Cl⁻ in the Regulation of Sarcolemmal Excitability of Skeletal Muscle (2023)](https://link.springer.com/article/10.1007/s00421-023-05270-9)
 - [Sidhu et al., Fatigue-Related Group III/IV Muscle Afferent Feedback Facilitates Intracortical Inhibition During Locomotor Exercise (2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6166070)

@@ -4,7 +4,7 @@ Dec 21, 2026
 
 Bioenergetics is the study of how cells release energy from fuel and use it to do work, such as contracting a muscle.
 
-Muscle contraction runs on ATP, adenosine triphosphate, a molecule with a chain of three phosphate groups. Inside the muscle fiber, enzymes break off the last phosphate to release energy, leaving ADP, adenosine diphosphate, and a free phosphate, called inorganic phosphate (Pi). Each of these reactions uses one water molecule and releases a hydrogen ion (H⁺), also called a proton.
+Muscle contraction is powered by ATP, adenosine triphosphate, a molecule with a chain of three phosphate groups. Inside the muscle fiber, enzymes break off the last phosphate to release energy, leaving ADP, adenosine diphosphate, and a free phosphate, called inorganic phosphate (Pi). Each of these reactions uses one water molecule and releases a hydrogen ion (H⁺), also called a proton.
 
 Splitting ATP releases energy because ADP and Pi hold less free energy than ATP and water did. Free energy is the energy available to do work. Muscle turns part of that difference into work, and the rest becomes heat, which is one reason exercise warms the body.
 
@@ -51,7 +51,7 @@ The article first covers how the three systems share the work and how mitochondr
 - [What Clients Feel](#m7n7xdbx59e.54622)
   - [The Burn](#m7n7xdbx59e.55219)
   - [What Causes the Pump](#m7n7xdbx59e.69403)
-  - [Why Muscle Loses Force During Intense Exercise](#m7n7xdbx59e.56935)
+  - [Why Maximum Force Drops During Intense Exercise](#m7n7xdbx59e.56935)
   - [What Causes Muscle Soreness](#m7n7xdbx59e.58157)
 - [Applying This in Coaching](#m7n7xdbx59e.60222)
   - [Match Recovery to the Goal](#m7n7xdbx59e.60361)
@@ -76,7 +76,7 @@ The article first covers how the three systems share the work and how mitochondr
 
 ### The Three Systems Run at Once
 
-All three systems supply ATP from the first second of exercise. Intensity and duration change each one’s share, not which one is switched on. The phosphagen and glycolytic systems together make up anaerobic supply, and the oxidative system makes up aerobic supply. Two measures describe each system’s share, and they give different answers.
+Intensity and duration change each system’s share of the ATP supply, not which system is switched on. The phosphagen and glycolytic systems together make up anaerobic supply, and the oxidative system makes up aerobic supply. Two measures describe each system’s share, and they give different answers.
 
 - **Rate** is how fast a system supplies ATP at one moment.
 - **Total** is how much energy a system has supplied over a whole effort.
@@ -224,7 +224,7 @@ Wherever it is burned, one lactate is taken apart until no carbon remains, yield
 
 *The step 4 figure depends on which mitochondrial shuttle carries the electrons from step 1, because one shuttle yields more ATP than the other. Adding the 1 ATP or GTP from step 3 gives about 14 to 15 ATP. Within a Krebs turn, the two carbons released are not the same two that entered, but the count balances.*
 
-Burning a whole glucose yields about 30 to 32 ATP. Glycolysis alone nets only 2, or 3 when the glucose comes from glycogen.
+Burning a whole glucose yields about 30 to 32 ATP. Glycolysis spends 2 ATP to make 4, a net gain of 2. When the glucose comes from glycogen, it spends only 1, for a net gain of 3.
 
 #### Rebuilt into Glucose
 
@@ -276,9 +276,9 @@ This extra CO₂ is one reason breathing rises faster than oxygen use at higher 
 
 > **Did You Know? Creatine and Acidity**
 >
-> Creatine monohydrate supplementation raises the amount of phosphocreatine stored in muscle ([Harris et al., 1992](https://pubmed.ncbi.nlm.nih.gov/1327657/)). Muscle takes up the creatine, and creatine kinase attaches a phosphate from ATP to some of it, making phosphocreatine. During a hard effort, a larger store can rebuild more ATP at the fastest rate before it runs low. That is probably the main reason creatine raises average power across repeated sprints of 10 seconds or less ([Glaister and Rhodes, 2022](https://pubmed.ncbi.nlm.nih.gov/36041731/)).
+> Creatine monohydrate supplementation raises the amount of phosphocreatine stored in muscle ([Harris et al., 1992](https://pubmed.ncbi.nlm.nih.gov/1327657/)). Muscle takes up the creatine, and creatine kinase attaches a phosphate from ATP to some of it, making phosphocreatine. During intense effort, muscle fibers that store more phosphocreatine can rebuild more ATP at the fastest rate before their phosphocreatine runs low. That is probably the main reason creatine raises average power across repeated sprints of 10 seconds or less ([Glaister and Rhodes, 2022](https://pubmed.ncbi.nlm.nih.gov/36041731/)).
 >
-> The H⁺ effect is a small extra. Phosphocreatine transfers its phosphate to ADP, which consumes an H⁺ and rebuilds ATP. Splitting that ATP releases an H⁺ again, so the two steps nearly cancel. What remains is the free phosphate (Pi), which binds some H⁺. A larger phosphocreatine store therefore buffers slightly more acid.
+> Storing more phosphocreatine helps muscle buffer acid slightly. Phosphocreatine transfers its phosphate to ADP, which consumes an H⁺ and rebuilds ATP. Splitting that ATP releases an H⁺ again, so the two steps nearly cancel. What remains is the free phosphate (Pi), which binds some H⁺. More stored phosphocreatine leaves more Pi to bind H⁺.
 
 ## What Clients Feel
 
@@ -290,7 +290,7 @@ Hard exercise produces several distinct experiences that clients and trainers te
 | Pump | Swelling and tightness from fluid and blood gathering in working muscle | Builds with effort, fades over the following hour or so |
 | Breathlessness | Rising breathing demand, driven by CO₂, signals from the brain that drive movement, and feedback from working muscle | Builds with effort, eases with rest |
 | Local muscular fatigue | A loss of capacity to produce force or power | Builds with effort, recovers with rest |
-| Momentary muscular failure | The point in a set where the client cannot complete a rep despite full effort | Ends the set |
+| Momentary muscular failure | The point in a set where the client cannot complete a rep despite full effort | During a hard set |
 | Delayed-onset muscle soreness (DOMS) | Pain and tenderness that develop after exercise, especially unaccustomed eccentric work | Peaks 24 to 72 hours later |
 
 How far each effect rises, and when it peaks, depends on how the work is structured, including the length of the set, pauses within it, rest between sets, and breathing.
@@ -299,7 +299,7 @@ How far each effect rises, and when it peaks, depends on how the work is structu
 
 *Image: Five rows on one timeline (during the set, minutes after, 1 hour after, 24 to 72 hours after). Muscle burn rises through the set and drops quickly after it. The pump rises through the set and fades over about an hour. Breathlessness rises through the set and eases over minutes. Local muscular fatigue rises to momentary muscular failure at the end of the set and recovers over minutes. DOMS stays flat, begins at 12 to 24 hours, and peaks within 24 to 72 hours*
 
-The burn builds with effort and fades soon after it stops. The pump fades over the following hour or so. Breathlessness eases with rest. Local muscular fatigue ends the set at momentary muscular failure and recovers with rest. DOMS develops later and peaks 24 to 72 hours after the session. Each has its own cause. The burn signals metabolite buildup, the pump signals metabolic stress rather than a successful workout, and DOMS is unrelated to lactate. Progression only, not to scale.
+The burn builds with effort and fades soon after it stops. The pump fades over the following hour or so. Breathlessness and local muscular fatigue ease with rest. DOMS develops later and peaks 24 to 72 hours after the session. Each has its own cause. The burn signals metabolite buildup, the pump signals metabolic stress rather than a successful workout, and DOMS is unrelated to lactate. Progression only, not to scale.
 
 ### The Burn
 
@@ -309,17 +309,15 @@ The burn builds with effort and fades soon after it stops. The pump fades over t
 >
 > “That burn is from nerves reacting to hard work. It isn’t lactic acid.”
 
-The nerve endings detect these substances with receptors that work together.
-
-- **ASIC3 detects acidity.** H⁺ opens it, and lactate may make it more sensitive ([Immke and McCleskey, 2001](https://www.nature.com/articles/nn0901-869)).
-- **P2X receptors detect ATP.** Working cells leak some ATP, and when ATP is present, ASIC3 opens at milder acidity ([Birdsong et al., 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000793)).
-- **TRPV1 also responds to acidity.** It is the receptor for painful heat and for capsaicin, the compound that makes chili peppers burn.
-
-The nerves respond to H⁺, ATP, and lactate in combination, and barely to any one alone. Researchers used a thin needle to put these substances into volunteers’ thumb muscles while the volunteers’ arms rested on pillows. Each substance alone caused almost no feeling. All three together felt like fatigue at a low dose, and ached and felt hot at a high dose ([Pollak et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24142455/)).
+Sensory nerves in muscle respond to H⁺, ATP, and lactate in combination. When researchers injected these substances into volunteers’ resting muscle, each one by itself caused almost no feeling, while all three together felt like fatigue at a low dose and ached and felt hot at a high dose ([Pollak et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24142455/)).
 
 Fatigue and pain may come from different nerve cells. In mice, some muscle nerve cells respond to low levels of H⁺, ATP, and lactate, and others respond only to high levels ([Light et al., 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC6195653)). The cells that respond only to high levels likely signal pain. Nerve cells that signal pain are called nociceptors.
 
-How nerves detect lactate is not settled. A 2020 study in mice found that lactate can excite some muscle sensory nerves without acting through ASIC3, by a route not yet identified ([2020 study](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf)).
+- How Nerves Detect Acid, ATP, and Lactate
+
+  ATP makes the nerve’s acid sensor more sensitive. That sensor is a receptor called ASIC3, and H⁺ opens it. Working muscle releases a little ATP, which is detected by other receptors called P2X, and ASIC3 then opens with less acid ([Birdsong et al., 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000793)). Lactate may also make ASIC3 more sensitive ([Immke and McCleskey, 2001](https://www.nature.com/articles/nn0901-869)). Another receptor, TRPV1, responds to acid, painful heat, and capsaicin, the compound that makes chili peppers burn.
+
+  How nerves detect lactate is not settled. In muscle taken from mice, lactate made some sensory nerves fire more often, and the results suggested that ASIC3 was not involved ([Peterson et al., 2020](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf)).
 
 **The burn signals metabolite buildup, not distance from failure.** Don’t use it to set training load.
 
@@ -336,20 +334,20 @@ The pump is the swelling and tightness of a muscle during and after a hard set. 
 
 **The pump is a temporary shift of fluid and blood.** It shows local metabolic demand, not mechanical tension or muscle damage. A review of hypertrophy research found no causal evidence that the pump itself promotes muscle growth ([review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080)). Use it as a sign of metabolic stress, not as a measure of a workout’s success.
 
-### Why Muscle Loses Force During Intense Exercise
+### Why Maximum Force Drops During Intense Exercise
 
-**Muscle loses force because phosphate, H⁺, and sodium build up inside the fiber, potassium builds up outside it, and somatosensory signals reduce muscle activation.**
+Momentary muscular failure happens when a muscle’s maximum force can no longer meet the demand of the load. **The drop in maximum force is driven by phosphate, H⁺, and sodium buildup inside the muscle fiber, potassium buildup outside it, and sensory feedback that reduces neural drive, the signal from the nervous system to the muscle.**
 
-- **Phosphate (Pi) lowers force by leaving fewer myosin heads pulling on actin.** Pi builds up when phosphocreatine is used faster than it is rebuilt. Ten men did two rounds of 60 maximal static knee extensions, and researchers stimulated the muscle electrically to measure its force. In both rounds, the same rise in Pi came with the same loss of force ([Hureau et al., 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9250628)). The buildup has two effects.
+- **Phosphate (Pi) lowers force by leaving fewer myosin heads pulling on actin.** Pi builds up when phosphocreatine is used faster than it is rebuilt. Ten men did two rounds of 60 maximal static knee extensions, and researchers stimulated the muscle electrically to measure its force. In both rounds, the same rise in Pi came with the same drop in force ([Hureau et al., 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9250628)). The buildup has two effects.
   - **Myosin heads may let go of actin early.** A head releases its Pi as it pulls. When the fiber is full of Pi, Pi can go back onto the head, and the head lets go. In tests on rabbit myosin, adding Pi made heads let go sooner, and force fell ([Marang et al., 2025](https://pubmed.ncbi.nlm.nih.gov/40359046/)).
-  - **The fiber releases less calcium, so fewer myosin heads attach.** In living fibers from human rib muscle, reduced calcium release was the main cause of force loss ([Olsson et al., 2020](https://doi.org/10.1113/JP279090)). When researchers injected Pi into single mouse muscle fibers, calcium and force both fell during contraction ([Westerblad and Allen, 1996](https://doi.org/10.1007/BF02332184)). The best-supported explanation is that Pi binds calcium inside the fiber’s calcium store ([Allen and Trajanovska, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787)).
+  - **The fiber releases less calcium, so fewer myosin heads attach.** In living fibers from human rib muscle, reduced calcium release was the main reason the fibers produced less force ([Olsson et al., 2020](https://doi.org/10.1113/JP279090)). When researchers injected Pi into single mouse muscle fibers, calcium and force both fell during contraction ([Westerblad and Allen, 1996](https://doi.org/10.1007/BF02332184)). The best-supported explanation is that Pi binds calcium inside the fiber’s calcium store ([Allen and Trajanovska, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787)).
 - **H⁺ weakens the pull of myosin on actin when it builds up to high levels.** A myosin head first holds actin weakly, then shifts to a strong hold and pulls. High H⁺ from ATP splitting and glycolysis keeps some heads from shifting to the strong hold, and the heads that do shift pull with less force. In fibers from human thigh muscle, high H⁺ and Pi together lowered force ([Sundberg et al., 2018](https://pubmed.ncbi.nlm.nih.gov/29806714/)). Raising H⁺ alone did not lower force in rested fibers from human rib muscle ([Olsson et al., 2020](https://doi.org/10.1113/JP279090)).
 - **Potassium and sodium shifts weaken the electrical impulse that starts contraction.** With each impulse, sodium enters the fiber and potassium leaves it. As potassium builds up outside, some of the sodium channels that carry the impulse stop opening. As sodium builds up inside, less of it flows through the channels that still open. The impulse weakens, so the fiber releases less calcium and produces less force. Potassium buildup alone is too small to be a major cause ([Renaud et al., 2023](https://link.springer.com/article/10.1007/s00421-023-05270-9)).
 - **Signals from the somatosensory nervous system reduce muscle activation.** First, sensory nerves in the muscle detect H⁺, ATP, and lactate and signal the brain. The motor cortex, the part of the brain that commands movement, then sends the muscle a weaker signal, so fewer fibers fire or they fire more slowly ([Sidhu et al., 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6166070)).
 
 Pi and H⁺ reduce power more together than either does alone ([Sundberg and Fitts, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370)). How much each contributes varies with the type and intensity of exercise, temperature, and fiber type.
 
-**In a lifting set, this loss of force ends in momentary muscular failure.** The muscle can no longer produce enough force to complete the rep, even with full effort. It has not run out of ATP. None of the studies above tested a lifting set taken to failure, so they do not show how much each factor contributes to it.
+**Muscle at momentary muscular failure has not run out of ATP.** Six trained men did five sets of 10 leg press reps to failure, with two minutes of rest between sets. After the first set, the ATP in their thigh muscle was almost unchanged, while phosphocreatine had fallen by about 63%. Even after the fifth set, about three quarters of the ATP remained ([Gorostiaga et al., 2012](https://doi.org/10.1371/journal.pone.0040621)).
 
 The belief that lactic acid causes fatigue traces to experiments on frog muscle. In 1907, [Fletcher and Hopkins](https://doi.org/10.1113/jphysiol.1907.sp001194) found that isolated muscle worked to fatigue without oxygen builds up what they called lactic acid, nearly all of which is lactate. Meyerhof and Hill found that when oxygen returned, the lactate declined and the muscle recovered. Physiologists and clinicians presumed that the buildup caused the fatigue ([Brooks, 2001](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278833)). That misconception persists more than a century after the first experiments. Lactate rises alongside fatigue, but it is not one of the four factors above.
 
@@ -402,7 +400,7 @@ Different goals need different recovery between hard efforts. Heavy and explosiv
 
 *The rest ranges are common guidance, not fixed rules.*
 
-Short rests between sets can train recovery between efforts, at a cost in strength. Each set starts with phosphocreatine only partly refilled, so glycolysis covers more of the set, and the mitochondria stay near their top rate for more of the session. In a 5-week study with the same total work, high-rep resistance training with 20-second rests improved repeated-sprint ability by 12.5%, against 5.4% with 80-second rests. Strength rose 19.6% with 20-second rests, against 45.9% with 80-second rests ([Hill-Haas et al., 2007](https://doi.org/10.1080/02640410600874849)).
+Short rests between sets can train recovery between efforts, at a cost in strength. Each set starts with phosphocreatine only partly refilled, so glycolysis covers more of the set, and the mitochondria stay near their top rate for more of the session. In 18 men doing bench press with the same planned volume, more reps per set and shorter rests slowed the bar more ([Sánchez-Moreno et al., 2023](https://doi.org/10.1123/ijspp.2022-0367)). In a 5-week study with the same total work, high-rep resistance training with 20-second rests improved repeated-sprint ability by 12.5%, against 5.4% with 80-second rests. Strength rose 19.6% with 20-second rests, against 45.9% with 80-second rests ([Hill-Haas et al., 2007](https://doi.org/10.1080/02640410600874849)).
 
 A muscle can partly recover without a longer rest, because phosphocreatine refills whenever that muscle’s work eases, even while others keep working. Three methods use this.
 
@@ -462,7 +460,7 @@ This table collects common claims for quick reference. Each answer names the sec
 | The lactate threshold is where exercise turns anaerobic. | Muscle makes lactate at every intensity, even with enough oxygen. At the threshold, lactate begins to accumulate in the blood, because it enters faster than the body clears it. Aerobic supply keeps rising past that point. See “Lactate.” |
 | Muscle produces lactic acid, which makes it acidic. | Lactate outnumbers lactic acid in muscle by roughly 1,000 to 1, and making lactate consumes H⁺. Acidity comes from ATP splitting and glycolysis. See “Why Muscle Becomes More Acidic During Intense Exercise.” |
 | Lactic acid causes the burn. | Muscle holds almost no lactic acid. H⁺, ATP, and lactate act together on sensory nerves. See “The Burn.” |
-| Lactic acid causes fatigue. | Phosphate and H⁺ reduce force together, and their shares vary by exercise. The H⁺ comes from ATP splitting and glycolysis, not lactic acid. See “Why Muscle Loses Force During Intense Exercise.” |
+| Lactic acid causes fatigue. | Phosphate and H⁺ reduce force together, and their shares vary by exercise. The H⁺ comes from ATP splitting and glycolysis, not lactic acid. See “Why Maximum Force Drops During Intense Exercise.” |
 | Lactic acid causes next-day soreness. | Muscle holds almost no lactic acid, and lactate doesn’t cause soreness either. Blood lactate returns toward resting levels within about an hour, while soreness peaks 24 to 72 hours later. See “What Causes Muscle Soreness.” |
 | Your maximum heart rate is 220 minus your age. | That estimate can miss by 20 bpm or more, so heart rate zones based on it can miss, too. See “In Groups, Set the Effort, Not the Output.” |
 
@@ -564,7 +562,7 @@ Most terms below are defined where they first appear in the text. This table col
 - [Light et al., Dorsal Root Ganglion Neurons Innervating Skeletal Muscle Respond to Physiological Combinations of Protons, ATP, and Lactate (2008)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6195653)
 - [Birdsong et al., Sensing Muscle Ischemia: Coincident Detection of Acid and ATP via Interplay of Two Ion Channels (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3000793)
 - [Immke and McCleskey, Lactate Enhances the Acid-Sensing Na⁺ Channel on Ischemia-Sensing Neurons (2001)](https://www.nature.com/articles/nn0901-869)
-- [Lactate and HCAR1 on Group III Muscle Afferents (2020)](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf)
+- [Peterson et al., Effects of Lactate on One Class of Group III (CT3) Muscle Afferents (2020)](https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf)
 - [Brooks, Lactate Doesn’t Necessarily Cause Fatigue: Why Are We Surprised? (2001)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2278833)
 - [Fletcher and Hopkins, Lactic Acid in Amphibian Muscle (1907)](https://doi.org/10.1113/jphysiol.1907.sp001194)
 - [Allen and Trajanovska, The Multiple Roles of Phosphate in Muscle Fatigue (2012)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787)
@@ -574,12 +572,14 @@ Most terms below are defined where they first appear in the text. This table col
 - [Sundberg et al., Effects of Elevated H⁺ and Pi on the Contractile Mechanics of Skeletal Muscle Fibres from Young and Old Men: Implications for Muscle Fatigue in Humans (2018)](https://pubmed.ncbi.nlm.nih.gov/29806714/)
 - [Hureau et al., On the Role of Skeletal Muscle Acidosis and Inorganic Phosphates as Determinants of Central and Peripheral Fatigue: A 31P-MRS Study (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9250628)
 - [Olsson et al., Impaired Sarcoplasmic Reticulum Ca²⁺ Release Is the Major Cause of Fatigue-Induced Force Loss in Intact Single Fibres from Human Intercostal Muscle (2020)](https://doi.org/10.1113/JP279090)
+- [Gorostiaga et al., Energy Metabolism During Repeated Sets of Leg Press Exercise Leading to Failure or Not (2012)](https://doi.org/10.1371/journal.pone.0040621)
 - [Renaud et al., Exercise and Fatigue: Integrating the Role of K⁺, Na⁺ and Cl⁻ in the Regulation of Sarcolemmal Excitability of Skeletal Muscle (2023)](https://link.springer.com/article/10.1007/s00421-023-05270-9)
 - [Sidhu et al., Fatigue-Related Group III/IV Muscle Afferent Feedback Facilitates Intracortical Inhibition During Locomotor Exercise (2018)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6166070)
 - [Bogdanis et al., Recovery of Power Output and Muscle Metabolites Following 30 s of Maximal Sprint Cycling in Man (1995)](https://pubmed.ncbi.nlm.nih.gov/7714837/)
 - [Resynthesis of Creatine Phosphate in Human Muscle After Exercise in Relation to Intramuscular pH and Availability of Oxygen (1979)](https://pubmed.ncbi.nlm.nih.gov/43580/)
 - [Forbes et al., Short-Term High-Intensity Interval Training Improves Phosphocreatine Recovery Kinetics Following Moderate-Intensity Exercise in Humans (2008)](https://doi.org/10.1139/h08-099)
 - [Hill-Haas et al., Effects of Rest Interval During High-Repetition Resistance Training on Strength, Aerobic Fitness, and Repeated-Sprint Ability (2007)](https://doi.org/10.1080/02640410600874849)
+- [Sánchez-Moreno et al., Acute Mechanical and Metabolic Responses to Different Resistance Training Protocols With Equated Volume Load (2023)](https://doi.org/10.1123/ijspp.2022-0367)
 - [Zhang et al., Superset Versus Traditional Resistance Training Prescriptions: A Systematic Review and Meta-analysis Exploring Acute and Chronic Effects on Mechanical, Metabolic, and Perceptual Variables (2025)](https://eprints.leedsbeckett.ac.uk/id/eprint/11908)
 - [Harris et al., Elevation of Creatine in Resting and Exercised Muscle of Normal Subjects by Creatine Supplementation (1992)](https://pubmed.ncbi.nlm.nih.gov/1327657/)
 - [Glaister and Rhodes, Short-Term Creatine Supplementation and Repeated Sprint Ability: A Systematic Review and Meta-Analysis (2022)](https://pubmed.ncbi.nlm.nih.gov/36041731/)

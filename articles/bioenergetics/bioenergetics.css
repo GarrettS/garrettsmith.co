@@ -52,14 +52,53 @@
   --line-height-caption: 1.6;
   --border-figure: 1px solid var(--color-border);
   --text-permalink: clamp(1.125rem, .9rem + .75vw, 1.6875rem);
-  --text-experience-period: clamp(.55rem, 2.9vw, var(--text-xs));
   --weight-label: 600;
   --weight-title: 700;
 
+  --text-experience-period: clamp(.35rem, 5cqi, var(--text-sm));
+  --text-experience-period-full: clamp(.75rem, 1.85cqi, var(--text-sm));
+  --text-experience-name: clamp(.6rem, 11cqi, var(--text-sm));
+  --text-experience-timing: clamp(.35rem, 4cqi, var(--text-xs));
+  --experience-period-inset: min(var(--space-xs), 2cqi);
+  --experience-inset: min(var(--space-md), 4cqi);
   --experience-periods: 269fr 183fr 243fr 299fr;
   --experience-border: 5px;
-  --experience-name-width: 14rem;
-  --experience-details-width: 15rem;
+  --experience-row-gap: .1875rem;
+  --experience-row-padding: .25rem;
+  --experience-icon-size: 2.25rem;
+  --experience-curve-height: 2.25rem;
+  --experience-name-width: 12.5rem;
+  --color-experience-guide: color-mix(
+      in srgb,
+      var(--color-text-secondary) 45%,
+      transparent
+  );
+  --color-burn-background: color-mix(
+      in srgb,
+      var(--color-burn) 12%,
+      var(--color-bg)
+  );
+  --color-pump-background: color-mix(
+      in srgb,
+      var(--color-pump) 12%,
+      var(--color-bg)
+  );
+  --color-breathlessness-background: color-mix(
+      in srgb,
+      var(--color-breathlessness) 12%,
+      var(--color-bg)
+  );
+  --color-fatigue-background: color-mix(
+      in srgb,
+      var(--color-fatigue) 12%,
+      var(--color-bg)
+  );
+  --color-soreness-background: color-mix(
+      in srgb,
+      var(--color-soreness) 12%,
+      var(--color-bg)
+  );
+  --border-experience-guide: 1px solid var(--color-experience-guide);
   --reaction-name-width: 15rem;
   --diagram-label-offset: 15rem;
   --figure-text-margin: 0 0 var(--space-sm);
@@ -431,7 +470,18 @@
   }
 }
 
+#burn > details {
+  margin-bottom: var(--space-xl);
+}
+
+#burn > details > summary {
+  margin-bottom: var(--space-sm);
+  cursor: pointer;
+  font-weight: var(--weight-label);
+}
+
 .exercise-experiences {
+  container-type: inline-size;
   font-family: var(--font-body);
   font-size: var(--text-sm);
   line-height: var(--line-height-compact);
@@ -443,84 +493,136 @@
   list-style: none;
 }
 
+.exercise-experiences > div {
+  position: relative;
+}
+
+/* A short name shows where the periods are too narrow for the full one. Screen readers
+   get the full name at every width. */
 #bioenergetics .experience-periods {
   display: grid;
   grid-template-columns: var(--experience-periods);
   margin: 0;
   padding: 0;
-  padding-right: var(--space-md);
-  padding-left: calc(var(--space-md) + var(--experience-border));
+  padding-right: var(--experience-inset);
+  padding-left: calc(var(--experience-inset) + var(--experience-border));
   list-style: none;
 
   li {
     min-width: 0;
     margin: 0;
-    padding: 0 .125rem var(--space-sm);
-    border-left: 1px solid var(--color-text-secondary);
+    padding: 0 0 var(--space-xs) var(--experience-period-inset);
     font-size: var(--text-experience-period);
     font-weight: var(--weight-label);
-    line-height: 1.25;
+  }
+
+  span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  li::after {
+    content: attr(data-short-name);
+    content: attr(data-short-name) / "";
+  }
+
+  /* One guide line at the start of each period after the first, from its name down
+     through every row. */
+  li + li::before {
+    position: absolute;
+    top: 0;
+    margin-left: calc(-1 * var(--experience-period-inset));
+    bottom: var(--experience-row-gap);
+    border-left: var(--border-experience-guide);
+    content: "";
   }
 }
 
 #bioenergetics .experiences > li {
-  display: grid;
-  gap: var(--space-sm) var(--space-xl);
-  margin-bottom: var(--space-sm);
-  padding: var(--space-md);
+  margin-bottom: var(--experience-row-gap);
+  padding: var(--experience-row-padding) var(--experience-inset);
   border-left: var(--experience-border) solid var(--experience-color);
-  background-color: color-mix(
-    in srgb,
-    var(--experience-color) 12%,
-    var(--color-bg)
-  );
+  background-color: var(--experience-background);
 }
 
 .experience-burn {
   --experience-color: var(--color-burn);
+  --experience-background: var(--color-burn-background);
 }
 
 .experience-pump {
   --experience-color: var(--color-pump);
+  --experience-background: var(--color-pump-background);
 }
 
 .experience-breathlessness {
   --experience-color: var(--color-breathlessness);
+  --experience-background: var(--color-breathlessness-background);
 }
 
 .experience-fatigue {
   --experience-color: var(--color-fatigue);
+  --experience-background: var(--color-fatigue-background);
 }
 
 .experience-doms {
   --experience-color: var(--color-soreness);
+  --experience-background: var(--color-soreness-background);
 }
 
 #bioenergetics .experiences {
-  h3 {
+  h4 {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: var(--space-md);
+    gap: var(--space-sm);
+    width: fit-content;
     margin: 0;
     font-family: var(--font-body);
-    font-size: var(--text-sm);
+    font-size: var(--text-experience-name);
     font-weight: var(--weight-label);
   }
 
-  h3 img {
-    width: 3.25rem;
+  h4 img {
+    width: var(--experience-icon-size);
     margin: 0;
     border: 0;
     border-radius: var(--radius-icon);
   }
 
   summary {
+    display: grid;
+    gap: .125rem var(--space-xl);
     cursor: pointer;
-    font-weight: 500;
+  }
+
+  /* The name's background would cover an outline drawn at the edge. */
+  summary:focus-visible {
+    outline-offset: .125rem;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  h4::before {
+    flex: none;
+    border-block: 5px solid transparent;
+    border-left: 7px solid currentColor;
+    clip-path: polygon(0 0, 100% 50%, 0 100%);
+    content: "";
+  }
+
+  [open] h4::before {
+    transform: rotate(90deg);
   }
 
   dl {
-    margin: var(--space-sm) 0;
+    margin: 0 0 var(--space-sm);
   }
 
   dt {
@@ -538,23 +640,19 @@
 }
 
 .experience-progression {
+  display: block;
   position: relative;
 
   svg {
     display: block;
     width: 100%;
-    height: 5rem;
+    height: var(--experience-curve-height);
     overflow: visible;
   }
 
   path {
     fill: none;
     vector-effect: non-scaling-stroke;
-  }
-
-  .period-boundary {
-    stroke: var(--color-text-secondary);
-    stroke-opacity: .35;
   }
 
   .experience-intensity {
@@ -576,16 +674,99 @@
   .experience-timing {
     position: absolute;
     top: 0;
-    left: 29%;
-    font-size: var(--text-xs);
+    left: 34%;
+    font-size: var(--text-experience-timing);
     line-height: 1.2;
+    text-shadow:
+        0 0 2px var(--experience-background),
+        0 0 2px var(--experience-background),
+        0 0 3px var(--experience-background);
   }
 }
 
 .experience-doms .experience-timing {
-  top: 52%;
+  top: 15%;
   right: 34%;
   left: auto;
+}
+
+/* The row's color hides the guide lines behind its name and details. */
+.experiences :is(h4, details > div) {
+  position: relative;
+  background-color: var(--experience-background);
+}
+
+/* The details reach the row's edges, and the guide lines end at their top border. */
+.experiences details > div {
+  margin: var(--experience-row-padding) calc(-1 * var(--experience-inset))
+      calc(-1 * var(--experience-row-padding));
+  padding: var(--space-sm) var(--experience-inset);
+  border-top: 1px solid var(--experience-color);
+}
+
+/* The labels on the curves fit on one line. */
+@container (min-width: 8rem) {
+  .experience-progression .experience-timing {
+    white-space: nowrap;
+  }
+}
+
+/* The names fit beside their icons. */
+@container (min-width: 15rem) {
+  #bioenergetics .experiences h4 {
+    flex-wrap: nowrap;
+  }
+}
+
+/* The names fit beside the curves. */
+@container (min-width: 34rem) {
+  .experiences summary {
+    grid-template-columns: var(--experience-name-width) minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .experience-fatigue .experience-timing {
+    top: -11%;
+    left: 30%;
+  }
+
+  /* The left inset adds the row's border, padding, and column gap to the width of the
+     name, so the period headings line up with the curves. */
+  #bioenergetics .experience-periods {
+    padding-left: calc(
+        var(--experience-name-width) + var(--space-indent) + var(--experience-border)
+    );
+  }
+
+  #bioenergetics .experiences dl {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    gap: var(--space-xs) var(--space-md);
+  }
+
+  #bioenergetics .experiences dd {
+    margin: 0;
+  }
+}
+
+/* Each period is wide enough for its full name. */
+@container (min-width: 52rem) {
+  #bioenergetics .experience-periods {
+    li {
+      font-size: var(--text-experience-period-full);
+    }
+
+    span {
+      position: static;
+      width: auto;
+      height: auto;
+      clip-path: none;
+    }
+
+    li::after {
+      content: none;
+    }
+  }
 }
 
 .phosphocreatine-resynthesis {
@@ -785,26 +966,5 @@
     .stacked-view {
       display: none;
     }
-  }
-}
-
-@media (min-width: 64rem) {
-  #bioenergetics .experiences > li {
-    grid-template-columns:
-      var(--experience-name-width)
-      minmax(0, 1fr)
-      var(--experience-details-width);
-    align-items: center;
-  }
-
-  /* Each inset adds the row's border, padding, and column gap to the width of the
-     column beside the curve, so the period headings line up with the curves. */
-  #bioenergetics .experience-periods {
-    padding-right: calc(
-      var(--experience-details-width) + var(--space-indent)
-    );
-    padding-left: calc(
-      var(--experience-name-width) + var(--space-indent) + var(--experience-border)
-    );
   }
 }

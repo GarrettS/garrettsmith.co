@@ -604,4 +604,4 @@ Most terms below are defined where they first appear in the text. This table col
 - [Van Every et al., Load-Induced Human Skeletal Muscle Hypertrophy: Mechanisms, Myths, and Misconceptions (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080)
 - [MacDougall et al., Factors Affecting Blood Pressure During Heavy Weight Lifting and Static Contractions (1992)](https://experts.mcmaster.ca/scholarly-works/236017)
 
-The cross-bridge cycle, shuttle systems, ATP yields per carrier, drivers of breathing, phosphocreatine use and refill, sources of acidity and buffering, nervous system feedback, recovery time scales, timing of lactate clearance, the repeated bout effect, and the values in the first table come from standard physiology references, not from these sources.
+Physiology statements without citations are standard textbook material.

@@ -61,6 +61,7 @@
   --experience-name-width: 14rem;
   --experience-details-width: 15rem;
   --reaction-name-width: 15rem;
+  --diagram-label-offset: 15rem;
   --figure-text-margin: 0 0 var(--space-sm);
 }
 
@@ -310,6 +311,25 @@
   }
 }
 
+/* The label grows and shrinks after the page has scrolled to it, so that a reader who
+   does not know where to look can find it. */
+@media (prefers-reduced-motion: no-preference) {
+  .mitochondrial-structure:target {
+    animation: linked-label-pulse .45s ease-in-out .6s 2;
+  }
+
+  /* This label is at the right edge of the drawing, so it grows to the left. */
+  #figure-2-creatine-kinase {
+    transform-origin: right;
+  }
+}
+
+@keyframes linked-label-pulse {
+  50% {
+    transform: scale(1.4);
+  }
+}
+
 .energy-pathways marker path {
   fill: var(--system-color);
 }
@@ -346,7 +366,7 @@
   }
 
   :is(.reaction-equation, .energy-carrier, .mitochondrial-process,
-      .mitochondrial-callout) {
+      .mitochondrial-structure) {
     font-weight: var(--weight-label);
   }
 
@@ -357,9 +377,26 @@
     stroke-width: 2;
   }
 
-  .mitochondrial-callout text {
+  .mitochondrial-structure text {
     font-size: var(--pathway-text-place);
     stroke: none;
+  }
+
+  /* The label that a link in the text points to. The margin keeps the top of the
+     drawing in view after the jump. */
+  .mitochondrial-structure:target {
+    scroll-margin-top: var(--diagram-label-offset);
+    transform-box: fill-box;
+    transform-origin: left;
+
+    rect {
+      fill: var(--system-color);
+      fill-opacity: 1;
+    }
+
+    text {
+      fill: var(--color-diagram-ground);
+    }
   }
 
   .compartment text {

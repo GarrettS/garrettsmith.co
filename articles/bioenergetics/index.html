@@ -952,19 +952,19 @@
                 <text x="575" y="358" text-anchor="middle">e⁻</text>
                   </g>
                   <g class="pathway-annotations">
-                  <g class="mitochondrial-callout compartment"><rect x="280" y="20"
+                  <g class="mitochondrial-structure compartment"><rect x="280" y="20"
                     width="85" height="32" rx="6"/><text x="287"
                     y="42">Cytosol</text></g>
-                <g class="mitochondrial-callout oxidative"><rect x="280" y="122"
+                <g class="mitochondrial-structure oxidative"><rect x="280" y="122"
                   width="172" height="32" rx="6"/><text x="287" y="144">Outer
                   membrane</text></g>
-                <g class="mitochondrial-callout compartment"><rect x="280" y="212"
+                <g class="mitochondrial-structure compartment"><rect x="280" y="212"
                   width="217" height="32" rx="6"/><text x="287" y="234">Intermembrane
                   space</text></g>
-                <g class="mitochondrial-callout inner-membrane"><rect x="4" y="424"
+                <g class="mitochondrial-structure inner-membrane"><rect x="4" y="424"
                   width="165" height="32" rx="6"/><text x="11" y="446">Inner
                   membrane</text></g>
-                <g class="mitochondrial-callout compartment"><rect x="280" y="652"
+                <g class="mitochondrial-structure compartment"><rect x="280" y="652"
                   width="73" height="32" rx="6"/><text x="287" y="674">Matrix</text></g>
                 <g class="oxphos-step" transform="translate(590 260)"><circle
                   r="12"/><text>2</text></g>
@@ -978,20 +978,24 @@
                 <text x="658" y="613">O₂ + 4 H⁺ + 4 e⁻ → 2 H₂O</text>
                 <g class="oxphos-step" transform="translate(868 320)"><circle
                   r="12"/><text>3</text></g>
-                <g class="mitochondrial-callout oxidative"><rect x="884" y="304"
-                  width="137" height="32" rx="6"/><text x="891" y="326">ATP
-                  synthase</text></g>
+                <g class="mitochondrial-structure oxidative"
+                    id="figure-2-atp-synthase">
+                  <rect x="884" y="304" width="137" height="32" rx="6"/>
+                  <text x="891" y="326">ATP synthase</text>
+                </g>
                 <text x="925" y="674" text-anchor="end">ADP + Pi → ATP</text>
                 <text x="1172" y="38">PCr to the cytosol</text>
                 <text x="1184" y="60">(Figure 3)</text>
                 <text x="992" y="234" text-anchor="end">Creatine</text>
-                <g class="mitochondrial-callout inner-membrane"><rect x="1170" y="254"
-                  width="157" height="32" rx="6"/><text x="1177" y="276">Creatine
-                  kinase</text></g>
-                <g class="mitochondrial-callout oxidative"><rect x="1238" y="132"
+                <g class="mitochondrial-structure inner-membrane"
+                    id="figure-2-creatine-kinase">
+                  <rect x="1170" y="254" width="157" height="32" rx="6"/>
+                  <text x="1177" y="276">Creatine kinase</text>
+                </g>
+                <g class="mitochondrial-structure oxidative"><rect x="1238" y="132"
                   width="90" height="32" rx="6"/><text x="1245"
                   y="154">Channel</text></g>
-                <g class="mitochondrial-callout inner-membrane"><rect x="1238" y="408"
+                <g class="mitochondrial-structure inner-membrane"><rect x="1238" y="408"
                   width="89" height="52" rx="6"/><text x="1245" y="430">ATP
                   out,</text><text x="1245" y="450">ADP in</text></g>
                   </g>
@@ -1157,10 +1161,12 @@
               moves.</p>
             <figcaption>
               <p>PCr is phosphocreatine, which is creatine holding a phosphate, and Pi
-                is a free phosphate. Reaction 4 is step 3 in Figure 2, and reaction 5 is
-                the creatine kinase at the right of Figure 2. The times for reactions 2
-                to 4 are how long each system can keep up that rate. The reactions
-                overlap in time. Colors match Figures 1 and 2.</p>
+                  is a free phosphate. Reaction 4 is <a
+                  href="#figure-2-atp-synthase">step 3 in Figure 2</a>, and reaction 5
+                  is <a href="#figure-2-creatine-kinase">the creatine kinase at the
+                  right of Figure 2</a>. The times for reactions 2 to 4 are how long
+                  each system can keep up that rate. The reactions overlap in time.
+                  Colors match Figures 1 and 2.</p>
             </figcaption>
           </figure>
 

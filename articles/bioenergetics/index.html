@@ -115,11 +115,12 @@
             rebuilt.</p>
 
           <p>Rebuilding from ADP and Pi starts at the first contraction and nearly keeps
-            pace with splitting, so ATP never runs out. In one study, ATP in thigh
-            muscle was still about 70% of its resting amount after a 30-second all-out
-            cycling sprint (<a href="https://pubmed.ncbi.nlm.nih.gov/7714837/"
-            class="citation">Bogdanis et al., 1995</a>). Even in muscle stimulated to
-            contractile failure, ATP stays above about 60% of its resting amount (<a
+            pace with splitting, so ATP never runs out. After a 30-second all-out
+            sprint, muscle as a whole still has most of its ATP, about 70% of its
+            resting amount in one study (<a
+            href="https://pubmed.ncbi.nlm.nih.gov/7714837/" class="citation">Bogdanis et
+            al., 1995</a>). Even in muscle stimulated to contractile failure, ATP stays
+            above about 60% of its resting amount (<a
             href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/"
             class="citation">2010 review</a>). <dfn data-title="A loss of capacity to
             produce force or power">Fatigue</dfn> sets in before that point and slows
@@ -1035,10 +1036,10 @@
             <ol>
               <li>
                 <div>
-                  <p><strong>ATP splitting</strong> Myosin and ion pumps split ATP for
-                    as long as the muscle works.</p>
+                  <p><strong>ATP splitting</strong> Muscle contractions are powered by
+                    ATP. Myosin and ion pumps split it and use the energy released.</p>
                   <svg viewBox="0 0 454 62" role="img"
-                      aria-label="ATP becomes ADP and Pi">
+                      aria-label="ATP becomes ADP and Pi, and energy is released">
                     <defs>
                       <g id="molecule-adenosine">
                         <rect x="0" y="1" width="40" height="34" rx="5"/>
@@ -1071,21 +1072,24 @@
                       </g>
                       <path id="reaction-arrow" d="M202 18h29m-7 -6l7 6l-7 6"/>
                     </defs>
-                    <use href="#molecule-atp" x="75"/>
-                    <text class="molecule-name" x="134" y="56">ATP</text>
-                    <use href="#reaction-arrow"/>
-                    <use href="#molecule-adp" x="240"/>
-                    <text class="molecule-name" x="286" y="56">ADP</text>
-                    <text x="349" y="24">+</text>
-                    <use href="#molecule-moving-phosphate" x="366"/>
-                    <text class="molecule-name" x="379" y="56">Pi</text>
+                    <use href="#molecule-atp" x="35"/>
+                    <text class="molecule-name" x="94" y="56">ATP</text>
+                    <use href="#reaction-arrow" x="-40"/>
+                    <use href="#molecule-adp" x="200"/>
+                    <text class="molecule-name" x="246" y="56">ADP</text>
+                    <text x="309" y="24">+</text>
+                    <use href="#molecule-moving-phosphate" x="326"/>
+                    <text class="molecule-name" x="339" y="56">Pi</text>
+                    <text x="369" y="24">+</text>
+                    <text x="411" y="24">Energy</text>
                   </svg>
                 </div>
               </li>
               <li class="phosphagen">
                 <div>
                   <p><strong>Phosphagen system</strong> Creatine kinase rebuilds ATP
-                    fastest, for about 10 seconds.</p>
+                    fastest, for about 10 seconds. Most of the PCr is used within 6
+                    seconds of maximal effort.</p>
                   <svg viewBox="0 0 454 62" role="img"
                       aria-label="ADP and PCr become ATP and creatine">
                     <use href="#molecule-adp" x="1"/>
@@ -1105,7 +1109,7 @@
               <li class="glycolytic">
                 <div>
                   <p><strong>Glycolytic system</strong> Glycolysis rebuilds ATP fast,
-                    for tens of seconds.</p>
+                    for tens of seconds, as it breaks down glucose and glycogen.</p>
                   <svg viewBox="0 0 454 62" role="img"
                       aria-label="ADP and Pi become ATP">
                     <use href="#molecule-adp" x="41"/>
@@ -1122,7 +1126,8 @@
               <li class="oxidative">
                 <div>
                   <p><strong>Oxidative system</strong> The mitochondria rebuild ATP
-                    slowest, for hours.</p>
+                    slowest, for hours at moderate intensity. They do this even at rest,
+                    but they cannot keep pace with a hard set.</p>
                   <svg viewBox="0 0 454 62" role="img"
                       aria-label="ADP and Pi become ATP">
                     <use href="#molecule-adp" x="41"/>
@@ -1138,7 +1143,8 @@
               </li>
               <li class="phosphocreatine-refill">
                 <div>
-                  <p><strong>PCr refill</strong> Creatine kinase refills PCr over
+                  <p><strong>PCr refill</strong> When the effort eases, the mitochondria
+                    make extra ATP. Creatine kinase uses it to refill PCr over
                     minutes.</p>
                   <svg viewBox="0 0 454 62" role="img"
                       aria-label="ATP and creatine become ADP and PCr">
@@ -1170,38 +1176,13 @@
             </figcaption>
           </figure>
 
-          <ol>
-            <li><strong>Muscle work splits ATP.</strong> Myosin and ion pumps split ATP
-              into ADP and free phosphate (<abbr title="inorganic phosphate">Pi</abbr>)
-              for as long as the muscle works.</li>
-            <li><strong>The phosphagen system rebuilds ATP fastest, for about 10
-              seconds.</strong> CK moves the phosphate from phosphocreatine to ADP,
-              which makes ATP. The rate falls soon because most of the phosphocreatine
-              is used within 6 seconds of maximal effort. The creatine left over stays
-              in the fiber until reaction 5 uses it.</li>
-            <li><strong>The glycolytic system rebuilds ATP fast, for tens of
-              seconds.</strong> Glycolysis joins Pi to ADP as it breaks down glucose and
-              glycogen, which makes ATP.</li>
-            <li><strong>The oxidative system rebuilds ATP slowest, for hours at moderate
-              intensity.</strong> ATP synthase in the mitochondria joins Pi to ADP,
-              which makes ATP. The mitochondria do this all the time, even at rest, and
-              faster during work. In a hard set, they cannot keep pace with reaction
-              1.</li>
-            <li><strong>Extra ATP refills phosphocreatine over minutes.</strong> When
-              the effort eases, the mitochondria make more ATP than the muscle splits.
-              CK moves a phosphate from the extra ATP to the creatine left over from
-              reaction 2. After a 30-second all-out sprint, phosphocreatine was at about
-              65% of its resting amount after 90 seconds and about 85% after 6 minutes
-              (<a href="https://pubmed.ncbi.nlm.nih.gov/7714837/"
-              class="citation">Bogdanis et al., 1995</a>).</li>
-          </ol>
-
-          <p>Pi builds up during a hard set because reaction 1 releases it and reaction
-            2 does not use it. If a muscle splits 10 ATP and rebuilds all 10 from
-            phosphocreatine, its ATP is unchanged, but it has 10 fewer phosphocreatine
-            and 10 more Pi. Reactions 3 and 4 use some of that Pi, but not all of it.
-            When the effort eases, reaction 4 uses Pi faster than reaction 1 releases
-            it, so Pi falls as phosphocreatine refills.</p>
+          <p><abbr title="inorganic phosphate">Pi</abbr> builds up during a hard set
+            because reaction 1 releases it and reaction 2 does not use it. If a muscle
+            splits 10 ATP and rebuilds all 10 from phosphocreatine, its ATP is
+            unchanged, but it has 10 fewer phosphocreatine and 10 more Pi. Reactions 3
+            and 4 use some of that Pi, but not all of it. When the effort eases,
+            reaction 4 uses Pi faster than reaction 1 releases it, so Pi falls as
+            phosphocreatine refills.</p>
 
         </section>
 
@@ -1210,10 +1191,11 @@
         <section id="lactate">
           <h2>Lactate <a href="#lactate" aria-label="Link to this section">🔗</a></h2>
 
-          <p>Lactate connects the glycolytic and oxidative systems. Muscle makes it from
-            the pyruvate that glycolysis produces, and muscle and other tissues burn it
-            in their mitochondria. During moderate exercise, lactate turnover, its
-            production plus its removal, often exceeds glucose turnover (<a
+          <p>Lactate connects the glycolytic and oxidative systems. Many kinds of cells
+            make it from the pyruvate that glycolysis produces, including muscle fibers,
+            red blood cells, and astrocytes, which are support cells in the brain. Cells
+            with mitochondria can burn it. During moderate exercise, lactate turnover,
+            its production plus its removal, often exceeds glucose turnover (<a
             href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635"
             class="citation">Miller et al., 2002</a>, citing Brooks, 1991).</p>
 
@@ -1928,31 +1910,57 @@
         <section id="force-loss">
           <h3>Why Muscle Loses Force During Intense Exercise</h3>
 
-          <p><strong>Muscle loses force because phosphate and H⁺ build up inside the
-            fiber, potassium builds up outside it, and somatosensory signals reduce
-            muscle activation.</strong></p>
+          <p><strong>Muscle loses force because phosphate, H⁺, and sodium build up
+            inside the fiber, potassium builds up outside it, and somatosensory signals
+            reduce muscle activation.</strong></p>
 
           <ul>
-            <li><strong>Phosphate (<abbr title="inorganic phosphate">Pi</abbr>) reduces
-              the number of myosin heads pulling on actin.</strong> Each head splits an
-              <abbr title="adenosine triphosphate">ATP</abbr>, then releases the Pi as
-              it pulls. When phosphocreatine is used faster than it is rebuilt, Pi
-              builds up, and some of it likely reattaches to the heads and makes them
-              let go early (<a href="https://pubmed.ncbi.nlm.nih.gov/40359046/"
-              class="citation">2025 study</a>). Pi also likely binds calcium inside the
-              fiber’s calcium store, so less calcium is released (<a
-              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787"
-              class="citation">Allen and Trajanovska, 2012</a>). Myosin needs calcium to
-              attach to actin, so fewer heads attach.</li>
-            <li><strong>H⁺ weakens the pull of myosin on actin.</strong> A myosin head
-              first holds actin weakly, then shifts to a strong hold and pulls. As H⁺
-              from ATP splitting and glycolysis builds up, fewer heads shift to the
-              strong hold, and the heads that do shift pull with less force.</li>
-            <li><strong>Potassium can weaken the electrical impulse that starts
-              contraction.</strong> Potassium leaves the fiber with each impulse and
-              builds up outside it. When enough builds up, some of the sodium channels
-              that carry the impulse stop opening. The impulse weakens, so the fiber
-              releases less calcium and produces less force (<a
+            <li><strong>Phosphate (<abbr title="inorganic phosphate">Pi</abbr>) lowers
+              force by leaving fewer myosin heads pulling on actin.</strong> Pi builds
+              up when phosphocreatine is used faster than it is rebuilt. Ten men did two
+              rounds of 60 maximal static knee extensions, and researchers stimulated
+              the muscle electrically to measure its force. In both rounds, the same
+              rise in Pi came with the same loss of force (<a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9250628"
+              class="citation">Hureau et al., 2022</a>). The buildup has two effects.
+              <ul>
+                <li><strong>Myosin heads may let go of actin early.</strong> A head
+                  releases its Pi as it pulls. When the fiber is full of Pi, Pi can go
+                  back onto the head, and the head lets go. In tests on rabbit myosin,
+                  adding Pi made heads let go sooner, and force fell (<a
+                  href="https://pubmed.ncbi.nlm.nih.gov/40359046/"
+                  class="citation">Marang et al., 2025</a>).</li>
+                <li><strong>The fiber releases less calcium, so fewer myosin heads
+                  attach.</strong> In living fibers from human rib muscle, reduced
+                  calcium release was the main cause of force loss (<a
+                  href="https://doi.org/10.1113/JP279090" class="citation">Olsson et
+                  al., 2020</a>). When researchers injected Pi into single mouse muscle
+                  fibers, calcium and force both fell during contraction (<a
+                  href="https://doi.org/10.1007/BF02332184" class="citation">Westerblad
+                  and Allen, 1996</a>). The best-supported explanation is that Pi binds
+                  calcium inside the fiber’s calcium store (<a
+                  href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787"
+                  class="citation">Allen and Trajanovska, 2012</a>).</li>
+              </ul>
+            </li>
+            <li><strong>H⁺ weakens the pull of myosin on actin when it builds up to high
+              levels.</strong> A myosin head first holds actin weakly, then shifts to a
+              strong hold and pulls. High H⁺ from <abbr
+              title="adenosine triphosphate">ATP</abbr> splitting and glycolysis keeps
+              some heads from shifting to the strong hold, and the heads that do shift
+              pull with less force. In fibers from human thigh muscle, high H⁺ and Pi
+              together lowered force (<a
+              href="https://pubmed.ncbi.nlm.nih.gov/29806714/" class="citation">Sundberg
+              et al., 2018</a>). Raising H⁺ alone did not lower force in rested fibers
+              from human rib muscle (<a href="https://doi.org/10.1113/JP279090"
+              class="citation">Olsson et al., 2020</a>).</li>
+            <li><strong>Potassium and sodium shifts weaken the electrical impulse that
+              starts contraction.</strong> With each impulse, sodium enters the fiber
+              and potassium leaves it. As potassium builds up outside, some of the
+              sodium channels that carry the impulse stop opening. As sodium builds up
+              inside, less of it flows through the channels that still open. The impulse
+              weakens, so the fiber releases less calcium and produces less force.
+              Potassium buildup alone is too small to be a major cause (<a
               href="https://link.springer.com/article/10.1007/s00421-023-05270-9"
               class="citation">Renaud et al., 2023</a>).</li>
             <li><strong>Signals from the <dfn data-title="The sensory nerves and brain
@@ -1971,6 +1979,13 @@
             class="citation">Sundberg and Fitts, 2019</a>). How much each contributes
             varies with the type and intensity of exercise, temperature, and fiber
             type.</p>
+
+          <p><strong>In a lifting set, this loss of force ends in <dfn data-title="The
+            point in a set where the client cannot complete a rep despite full
+            effort">momentary muscular failure</dfn>.</strong> The muscle can no longer
+            produce enough force to complete the rep, even with full effort. It has not
+            run out of ATP. None of the studies above tested a lifting set taken to
+            failure, so they do not show how much each factor contributes to it.</p>
 
           <p>The belief that lactic acid causes fatigue traces to experiments on frog
             muscle. In 1907, <a href="https://doi.org/10.1113/jphysiol.1907.sp001194"
@@ -2862,12 +2877,28 @@
           <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787"
             class="citation">Allen and Trajanovska, The Multiple Roles of Phosphate in
             Muscle Fatigue (2012)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/40359046/"
-            class="citation">Characterizing the Concentration and Load Dependence of
-            Phosphate Binding to Rabbit Fast Skeletal Actomyosin (2025)</a></p>
+          <p><a href="https://doi.org/10.1007/BF02332184" class="citation">Westerblad
+            and Allen, The Effects of Intracellular Injections of Phosphate on
+            Intracellular Calcium and Force in Single Fibres of Mouse Skeletal Muscle
+            (1996)</a></p>
+          <p><a href="https://pubmed.ncbi.nlm.nih.gov/40359046/" class="citation">Marang
+            et al., Characterizing the Concentration and Load Dependence of Phosphate
+            Binding to Rabbit Fast Skeletal Actomyosin (2025)</a></p>
           <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370"
             class="citation">Sundberg and Fitts, Bioenergetic Basis of Skeletal Muscle
             Fatigue (2019)</a></p>
+          <p><a href="https://pubmed.ncbi.nlm.nih.gov/29806714/"
+            class="citation">Sundberg et al., Effects of Elevated H⁺ and Pi on the
+            Contractile Mechanics of Skeletal Muscle Fibres from Young and Old Men:
+            Implications for Muscle Fatigue in Humans (2018)</a></p>
+          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9250628"
+            class="citation">Hureau et al., On the Role of Skeletal Muscle Acidosis and
+            Inorganic Phosphates as Determinants of Central and Peripheral Fatigue: A
+            31P-MRS Study (2022)</a></p>
+          <p><a href="https://doi.org/10.1113/JP279090" class="citation">Olsson et al.,
+            Impaired Sarcoplasmic Reticulum Ca²⁺ Release Is the Major Cause of
+            Fatigue-Induced Force Loss in Intact Single Fibres from Human Intercostal
+            Muscle (2020)</a></p>
           <p><a href="https://link.springer.com/article/10.1007/s00421-023-05270-9"
             class="citation">Renaud et al., Exercise and Fatigue: Integrating the Role
             of K⁺, Na⁺ and Cl⁻ in the Regulation of Sarcolemmal Excitability of Skeletal

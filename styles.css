@@ -997,7 +997,7 @@ abbr[data-title] {
     page-break-after: avoid;
   }
 
-  @page { margin: .75in; }
+  @page { margin: .6in; }
 }
 
 .interrupted-flow {

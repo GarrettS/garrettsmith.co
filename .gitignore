@@ -1,9 +1,11 @@
 # macOS
 .DS_Store
 
-# Raw video footage — files exceed GitHub's 100MB limit.
+# Video footage, raw and rendered. Nothing on the site links to it, and the
+# raw files exceed GitHub's 100MB limit. Article images live in each
+# article's own media/ folder, not here.
 # Back these up to an external drive or cloud storage, not the repo.
-/media/raw/
+/media/
 
 # Local Claude Code tooling/config
 .claude/
@@ -13,6 +15,9 @@
 
 # Web XP code-loop output
 review-findings.json
+.web-xp-drafts/
+.web-xp-review-responses.md
+/prd/
 
 # Files shared with Claude
 claude-dropbox/

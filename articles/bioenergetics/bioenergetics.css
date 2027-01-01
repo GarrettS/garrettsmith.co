@@ -35,6 +35,7 @@
   --pathway-stroke-width: 2.8;
   --pathway-text-place: 19px;
   --chart-text: 16px;
+  --chart-text-axis-title: 12px;
   --molecule-text-symbol: 16px;
   --molecule-text-name: 18px;
 
@@ -100,6 +101,7 @@
   );
   --border-experience-guide: 1px solid var(--color-experience-guide);
   --reaction-name-width: 15rem;
+  --molecule-chain-min-width: 15rem;
   --diagram-label-offset: 15rem;
   --figure-text-margin: 0 0 var(--space-sm);
 }
@@ -126,6 +128,10 @@
 }
 
 #bioenergetics {
+  p:has(+ :is(ul, ol)) {
+    margin-bottom: var(--space-sm);
+  }
+
   :is(ul, ol) {
     margin-bottom: var(--space-block);
     padding-left: var(--space-2xl);
@@ -168,6 +174,20 @@
     --callout-bar: var(--color-labs-border);
     --callout-bg: var(--color-labs-bg);
     --callout-icon: url("/articles/bioenergetics/media/icon-flask.svg");
+  }
+
+  .gene-regulation {
+    --callout-icon: url("/articles/bioenergetics/media/icon-dna.svg");
+  }
+
+  .creatine {
+    --callout-icon: url("/articles/bioenergetics/media/icon-pill-bottle.svg");
+  }
+
+  :is(.gene-regulation, .creatine)::before {
+    background: var(--callout-icon) no-repeat center / contain;
+    -webkit-mask: none;
+    mask: none;
   }
 
   .citation {
@@ -785,6 +805,10 @@
     font-size: var(--chart-text);
   }
 
+  text[transform] {
+    font-size: min(var(--chart-text), var(--chart-text-axis-title));
+  }
+
   path {
     fill: none;
     stroke: var(--color-text-secondary);
@@ -806,6 +830,10 @@
   .measured-means {
     fill: var(--color-fatigue);
   }
+}
+
+#bioenergetics figure.phosphocreatine-resynthesis > figcaption {
+  --figure-text-margin: 0;
 }
 
 #bioenergetics .phosphate-reactions {
@@ -877,6 +905,33 @@
     text-anchor: middle;
   }
 
+  td svg {
+    min-width: var(--molecule-chain-min-width);
+  }
+
+  .molecule-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs) var(--space-md);
+    align-items: center;
+    margin-top: var(--space-xs);
+    font-weight: normal;
+
+    svg {
+      width: 1.75em;
+      vertical-align: middle;
+    }
+
+    /* The boxed symbols are wider than the round ones and are drawn at the same scale. */
+    svg:has([href="#molecule-adenosine"], [href="#molecule-creatine"]) {
+      width: 2.625em;
+    }
+
+    > :last-child {
+      flex-basis: 100%;
+    }
+  }
+
   .molecule-name {
     font-size: var(--molecule-text-name);
   }
@@ -884,7 +939,7 @@
 
 /* A <use> copy matches only selectors that lie within the shape it copies, so these
    rules do not name the figure. */
-:is(#molecule-adenosine, #molecule-creatine, #molecule-phosphate) {
+:is(#molecule-adenosine, #molecule-creatine, #molecule-phosphate, #molecule-carbon) {
   fill: color-mix(in srgb, var(--molecule-color) var(--molecule-tint, 8%),
       var(--color-molecule-ground));
   stroke: var(--molecule-color);
@@ -895,7 +950,7 @@
   }
 }
 
-:is(#molecule-adenosine, #molecule-phosphate) {
+:is(#molecule-adenosine, #molecule-phosphate, #molecule-carbon) {
   --molecule-color: var(--color-text-secondary);
 }
 
@@ -937,8 +992,8 @@
   }
 }
 
-/* Wider than a phone, the drawings scale to fit the column. */
-@media (min-width: 48rem) {
+/* Wider than a phone, and in print, the drawings scale to fit the column. */
+@media print, (min-width: 48rem) {
   #bioenergetics .phosphate-reactions li > div {
     grid-template-columns: var(--reaction-name-width) minmax(0, 1fr);
   }
@@ -966,5 +1021,29 @@
     .stacked-view {
       display: none;
     }
+  }
+}
+
+/* In print, a table may split between rows, so a long table does not move whole to the
+   next page and leave the rest of the page empty. Each row stays whole. */
+@media print {
+  /* The gray that surrounds the article column on screen is not printed. */
+  body:has(#bioenergetics) {
+    background-color: transparent;
+  }
+
+  #bioenergetics :is(table, figure:has(table), .phosphate-reactions) {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  #bioenergetics .phosphate-reactions li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  /* A table footer repeats on every page its table covers. This prints it once. */
+  #bioenergetics tfoot {
+    display: table-row-group;
   }
 }

@@ -978,6 +978,15 @@ abbr[data-title] {
 
   .article-references { font-size: 9pt; }
 
+  .article-references h2 { margin-top: .6rem; }
+
+  .article-references p {
+    margin-bottom: .2rem;
+    line-height: 1.25;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
   .interrupted-flow > .flow-segment + .embedded-block {
     break-before: avoid-page;
     page-break-before: avoid;

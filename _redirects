@@ -1,2 +1,7 @@
 # Booking link indirection — change the destination here if you leave Calendly.
 /book   https://calendly.com/gssmith   302
+
+# The bioenergetics article is offline while it is revised. To put it back, delete
+# these two rules and restore its entry in articles/index.html.
+/articles/bioenergetics     /articles/   302!
+/articles/bioenergetics/*   /articles/   302!

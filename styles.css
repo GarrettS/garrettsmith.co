@@ -842,12 +842,13 @@ abbr[data-title] {
 
 
 .article-references {
-  margin-top: calc(var(--spacing-unit) * 6);
-  padding-top: calc(var(--spacing-unit) * 3);
+  margin-top: calc(var(--spacing-unit) * 3);
+  padding-top: calc(var(--spacing-unit) * 1.5);
   border-top: 2px solid var(--color-border);
 }
 
 .article-references h2 {
+  margin-top: 0;
   border-bottom: none;
   padding-bottom: 0;
   margin-bottom: calc(var(--spacing-unit) * 3);

@@ -108,21 +108,19 @@
             which each electrical impulse needs.</p>
 
           <p>Muscle stores only enough ATP for 1 to 2 seconds of maximal effort (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/"
-            class="citation">Baker et al., 2010</a>; <a
-            href="https://pubmed.ncbi.nlm.nih.gov/1581850/" class="citation">Spriet,
+            href="#ref-baker" class="ref">Baker et al., 2010</a>; <a
+            href="#ref-spriet" class="ref">Spriet,
             1992</a>). Any longer effort uses ATP that the muscle has just
             rebuilt.</p>
 
           <p>Rebuilding from ADP and Pi starts at the first contraction and nearly keeps
             pace with splitting, so ATP never runs out. After a 30-second all-out
             sprint, muscle as a whole still has most of its ATP, about 70% of its
-            resting amount in one study (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/7714837/" class="citation">Bogdanis et
+            resting amount in one study (<a href="#ref-bogdanis"
+            class="ref">Bogdanis et
             al., 1995</a>). Even in muscle stimulated to contractile failure, ATP stays
-            above about 60% of its resting amount (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/"
-            class="citation">Baker et al.,
+            above about 60% of its resting amount (<a href="#ref-baker"
+            class="ref">Baker et al.,
             2010</a>). <dfn data-title="A loss of capacity to
             produce force or power">Fatigue</dfn> sets in before that point and slows
             ATP splitting. Splitting and rebuilding run together as a continuous cycle,
@@ -135,8 +133,8 @@
               phosphate to ADP, rebuilding ATP almost instantly">Phosphocreatine</dfn>
               stored in muscle transfers its phosphate to ADP, rebuilding ATP almost
               instantly. Most of the store is used within 6 seconds of maximal effort
-              (<a href="https://doi.org/10.1152/jappl.1993.75.2.712"
-              class="citation">Gaitanos et al., 1993</a>). The <dfn data-title="The
+              (<a href="#ref-gaitanos"
+              class="ref">Gaitanos et al., 1993</a>). The <dfn data-title="The
               energy system that rebuilds ATP in the mitochondria using
               oxygen">oxidative system</dfn> refills it, largely after the effort eases
               or stops.</li>
@@ -359,7 +357,7 @@
                 <text x="1148" y="553" class="mitochondrial-process inner-membrane"
                     text-anchor="middle">ETC + ATP synthase</text>
                 <text x="1148" y="571" class="inner-membrane"
-                    text-anchor="middle">(inner membrane, Figure 2)</text>
+                    text-anchor="middle">(inner membrane, Figure 3)</text>
                 <text x="1090" y="630" class="oxidative" text-anchor="middle">O₂</text>
                 <text x="1210" y="630" text-anchor="middle">H₂O</text>
                   </g>
@@ -553,7 +551,7 @@
                 <text x="1148" y="553" class="mitochondrial-process inner-membrane"
                     text-anchor="middle">ETC + ATP synthase</text>
                 <text x="1148" y="571" class="inner-membrane"
-                    text-anchor="middle">(inner membrane, Figure 2)</text>
+                    text-anchor="middle">(inner membrane, Figure 3)</text>
                 <text x="1090" y="630" class="oxidative" text-anchor="middle">O₂</text>
                 <text x="1210" y="630" text-anchor="middle">H₂O</text>
                     </g>
@@ -598,8 +596,8 @@
                   <li><a href="#three-systems">The Three Systems Run at Once</a></li>
                   <li><a href="#glycolysis">How Glycolysis Makes ATP</a></li>
                   <li><a href="#mitochondria">How Mitochondria Rebuild ATP</a></li>
-                  <li><a href="#phosphocreatine">How Phosphocreatine Is Used and
-                    Refilled</a></li>
+                  <li><a href="#phosphocreatine">Phosphocreatine Exchange and
+                    Shuttle</a></li>
                 </ul>
               </li>
               <li><a href="#lactate">Lactate</a>
@@ -632,7 +630,7 @@
               </li>
               <li><a href="#misconceptions">Common Misconceptions</a></li>
               <li><a href="#glossary">Glossary</a></li>
-              <li><a href="#references">Sources</a></li>
+              <li><a href="#references">References</a></li>
             </ul>
           </nav>
 
@@ -720,12 +718,12 @@
               All three run concurrently.</figcaption>
           </figure>
 
-          <p>As maximal effort extends, power output drops and the aerobic share of
-            energy rises. A review of 102 studies covering efforts from 6 seconds to
-            about 14 minutes estimated the aerobic share at roughly 25% in 30-second
-            efforts, 42% in 60-second efforts, and 54% in 90-second efforts (<a
-            href="https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/04/Anaerobic-and-Aerobic-Energy-System-Contribution-During-Maximal-Exercise.pdf"
-            class="citation">Gastin and Suppiah, 2026</a>).</p>
+          <p>As maximal effort extends, power output drops and the proportion of
+            aerobically produced ATP rises. A review of 102 studies covering efforts
+            from 6 seconds to about 14 minutes estimated the aerobic share at roughly
+            25% in 30-second efforts, 42% in 60-second efforts, and 54% in 90-second
+            efforts (<a href="#ref-gastin"
+            class="ref">Gastin and Suppiah, 2026</a>).</p>
 
         </section>
 
@@ -744,10 +742,10 @@
           <p>Glycolysis produces ATP in the cell anaerobically. It takes place at rest
             and in exercise, regardless of intensity or oxygen supply.</p>
 
-          <figure class="phosphate-reactions">
+          <figure class="phosphate-reactions" id="figure-2">
             <div role="region" aria-label="Glycolysis steps table" tabindex="0">
               <table class="glycolytic">
-                <caption>The Steps of Glycolysis
+                <caption>Figure 2. The Steps of Glycolysis
                   <span class="molecule-key">
                     <span><svg viewBox="-1 4 28 28" role="img" aria-label="C"><use
                         href="#molecule-carbon"/></svg> – Carbon</span>
@@ -780,9 +778,10 @@
                             <use href="#molecule-carbon" x="52"/>
                           </g>
                         </defs>
-                        <use href="#molecule-three-carbons" x="27"/>
-                        <use href="#molecule-three-carbons" x="105"/>
+                        <use href="#molecule-three-carbons" x="67"/>
+                        <use href="#molecule-three-carbons" x="145"/>
                       </svg>
+                      Glucose
                     </td>
                     <td></td>
                   </tr>
@@ -793,10 +792,11 @@
                     <td>
                       <svg viewBox="0 0 290 36" role="img"
                           aria-label="Six carbons with a phosphate on one end">
-                        <use href="#molecule-three-carbons" x="27"/>
-                        <use href="#molecule-three-carbons" x="105"/>
-                        <use href="#molecule-moving-phosphate" x="183"/>
+                        <use href="#molecule-three-carbons" x="54"/>
+                        <use href="#molecule-three-carbons" x="132"/>
+                        <use href="#molecule-moving-phosphate" x="210"/>
                       </svg>
+                      Glucose 6-phosphate
                     </td>
                     <td>−1&nbsp;ATP</td>
                   </tr>
@@ -808,19 +808,21 @@
                     <td>
                       <svg viewBox="0 0 290 36" role="img"
                           aria-label="Six carbons with a phosphate on each end">
-                        <use href="#molecule-moving-phosphate" x="1"/>
-                        <use href="#molecule-three-carbons" x="27"/>
-                        <use href="#molecule-three-carbons" x="105"/>
-                        <use href="#molecule-moving-phosphate" x="183"/>
+                        <use href="#molecule-moving-phosphate" x="41"/>
+                        <use href="#molecule-three-carbons" x="67"/>
+                        <use href="#molecule-three-carbons" x="145"/>
+                        <use href="#molecule-moving-phosphate" x="223"/>
                       </svg>
+                      Fructose 1,6-bisphosphate
                     </td>
                     <td>−1&nbsp;ATP</td>
                   </tr>
                   <tr>
-                    <td><strong>Split in two</strong> An enzyme splits fructose
-                      1,6-bisphosphate into two three-carbon molecules. Each has one
-                      phosphate. Another enzyme rearranges one of them, so both go
-                      through the same remaining steps.</td>
+                    <td><strong>Split in two</strong> An enzyme (aldolase) splits
+                      fructose 1,6-bisphosphate into two three-carbon molecules. Each has
+                      one phosphate. Another enzyme rearranges one of them, so both are
+                      glyceraldehyde 3-phosphate and go through the same remaining
+                      steps.</td>
                     <td>
                       <svg viewBox="0 0 290 36" role="img"
                           aria-label="Two three-carbon molecules, one phosphate each">
@@ -829,6 +831,7 @@
                         <use href="#molecule-three-carbons" x="183"/>
                         <use href="#molecule-moving-phosphate" x="261"/>
                       </svg>
+                      Glyceraldehyde 3-phosphate ×2
                     </td>
                     <td></td>
                   </tr>
@@ -848,6 +851,7 @@
                         <use href="#molecule-three-carbons" x="183"/>
                         <use href="#molecule-moving-phosphate" x="261"/>
                       </svg>
+                      1,3-bisphosphoglycerate ×2
                     </td>
                     <td>+2&nbsp;NADH</td>
                   </tr>
@@ -862,6 +866,7 @@
                         <use href="#molecule-three-carbons" x="27"/>
                         <use href="#molecule-three-carbons" x="183"/>
                       </svg>
+                      Pyruvate ×2
                     </td>
                     <td>+4&nbsp;ATP</td>
                   </tr>
@@ -920,8 +925,8 @@
             reactions called beta-oxidation converts them. Lactate is first converted back
             to pyruvate. Amino acids supply a small
             share, almost none in short, intense exercise and about 3 to 6% of ATP in
-            prolonged exercise (<a href="https://doi.org/10.1123/ijsnem.11.1.87"
-            class="citation">Gibala, 2001</a>).</p>
+            prolonged exercise (<a href="#ref-gibala"
+            class="ref">Gibala, 2001</a>).</p>
 
           <p>Acetyl-CoA carries a two-carbon acetyl group into the Krebs cycle, which
             releases two carbons as <dfn data-title="Carbon dioxide, which carries the
@@ -984,12 +989,12 @@
             water supplies most of them. For one lactate, the net result is C₃H₅O₃⁻ + H⁺
             + 3 O₂ → 3 CO₂ + 3 H₂O.</p>
 
-          <figure class="energy-pathways" id="figure-2">
-            <h4 id="figure-2-title">Figure 2. Oxidative Phosphorylation on the Inner
+          <figure class="energy-pathways" id="figure-3">
+            <h4 id="figure-3-title">Figure 3. Oxidative Phosphorylation on the Inner
               Mitochondrial Membrane</h4>
             <p>Electron transport builds the proton gradient that drives ATP
               synthesis.</p>
-            <div role="region" aria-labelledby="figure-2-title" tabindex="0">
+            <div role="region" aria-labelledby="figure-3-title" tabindex="0">
               <div class="mitochondrial-membranes">
                 <a class="lightbox-link" href="media/fig2-oxphos-labeled.png"
                     title="Open the labeled figure">
@@ -1007,7 +1012,7 @@
                       form water at complex IV. At the right, an exchanger moves ATP out
                       and ADP in, creatine kinase makes phosphocreatine, and
                       phosphocreatine leaves through a channel in the outer membrane to
-                      the cytosol, where a label points to Figure 3. Numbered markers 1
+                      the cytosol, where a label points to Figure 4. Numbered markers 1
                       to 4 match the four steps in the text">
                 </a>
                 <svg viewBox="0 0 1344 708" aria-hidden="true">
@@ -1074,16 +1079,16 @@
                 <g class="oxphos-step" transform="translate(868 320)"><circle
                   r="12"/><text>3</text></g>
                 <g class="mitochondrial-structure oxidative"
-                    id="figure-2-atp-synthase">
+                    id="figure-3-atp-synthase">
                   <rect x="884" y="304" width="137" height="32" rx="6"/>
                   <text x="891" y="326">ATP synthase</text>
                 </g>
                 <text x="925" y="674" text-anchor="end">ADP + Pi → ATP</text>
                 <text x="1172" y="38">PCr to the cytosol</text>
-                <text x="1184" y="60">(Figure 3)</text>
+                <text x="1184" y="60">(Figure 4)</text>
                 <text x="992" y="234" text-anchor="end">Creatine</text>
                 <g class="mitochondrial-structure inner-membrane"
-                    id="figure-2-creatine-kinase">
+                    id="figure-3-creatine-kinase">
                   <rect x="1170" y="254" width="157" height="32" rx="6"/>
                   <text x="1177" y="276">Creatine kinase</text>
                 </g>
@@ -1101,30 +1106,40 @@
               <p>The whole mitochondrion is at the upper left, and the teal and gold
                 arrows lead to enlarged views of its two membranes. The numbers match
                 the four steps above. Q is coenzyme Q, c is cytochrome c, and e⁻ is an
-                electron. At the right, creatine kinase uses some of the new ATP to make
-                phosphocreatine (PCr). Schematic, not to scale.</p>
+                electron. At the right, creatine kinase in the intermembrane space uses
+                creatine and some of the new ATP to make phosphocreatine (PCr).
+                Schematic, not to scale.</p>
             </figcaption>
           </figure>
 
         </section>
 
         <section id="phosphocreatine">
-          <h3>How Phosphocreatine Is Used and Refilled</h3>
+          <h3>Phosphocreatine Exchange and Shuttle</h3>
 
-          <p>Figure 2 raises two questions. What does muscle do with the
+          <p>Figure 3 raises two questions. What does muscle do with the
             phosphocreatine, and where does the creatine come from? Working muscle uses
             the phosphocreatine to rebuild <abbr
             title="adenosine triphosphate">ATP</abbr>, and creatine is what’s left. The
             mitochondria then supply the ATP that turns the creatine back into
-            phosphocreatine. Figure 3 shows the whole cycle.</p>
+            phosphocreatine. Figure 4 shows the whole cycle.</p>
 
-          <p>Creatine kinase (<abbr title="creatine kinase">CK</abbr>) is the enzyme
-            that uses and refills phosphocreatine. It moves a phosphate from
-            phosphocreatine to <abbr title="adenosine diphosphate">ADP</abbr>, or from
-            ATP back to creatine.</p>
+          <p>Creatine kinase (<abbr title="creatine kinase">CK</abbr>) drives
+            phosphocreatine exchange. In the cytosol, it produces ATP during demand
+            (<abbr title="phosphocreatine">PCr</abbr> + <abbr
+            title="adenosine diphosphate">ADP</abbr> → ATP + <abbr
+            title="creatine">Cr</abbr>) and replenishes local PCr when ATP is in
+            supply.</p>
 
-          <figure class="phosphate-reactions" id="figure-3">
-            <h4>Figure 3. Where the Phosphate Goes</h4>
+          <p>The PCr shuttle is the two-way diffusion loop between the mitochondrial
+            intermembrane space and the cytosol. PCr moves out, and free creatine
+            returns to form PCr again. Mitochondrial CK builds PCr from ATP via <abbr
+            title="oxidative phosphorylation">OXPHOS</abbr> (ATP + Cr → PCr + ADP) to
+            supply the shuttle (<a href="#ref-wallimann"
+            class="ref">Wallimann et al., 2011</a>).</p>
+
+          <figure class="phosphate-reactions" id="figure-4">
+            <h4>Figure 4. Where the Phosphate Goes</h4>
             <p>Each reaction moves one phosphate. One reaction splits ATP, three rebuild
               it, and one refills phosphocreatine.</p>
             <ol>
@@ -1237,8 +1252,9 @@
               </li>
               <li class="phosphocreatine-refill">
                 <div>
-                  <p><strong>PCr refill</strong> When the effort eases, the mitochondria
-                    make extra ATP. Creatine kinase uses it to refill PCr over
+                  <p><strong>PCr refill</strong> Creatine kinase uses ATP from the
+                    mitochondria to convert creatine into PCr. As effort drops and ATP
+                    demand falls below supply, PCr stores replenish. This may take
                     minutes.</p>
                   <svg viewBox="0 0 454 62" role="img"
                       aria-label="ATP and creatine become ADP and PCr">
@@ -1269,11 +1285,11 @@
             <figcaption>
               <p>PCr is phosphocreatine, which is creatine holding a phosphate, and Pi
                   is a free phosphate. Reaction 4 is <a
-                  href="#figure-2-atp-synthase">step 3 in Figure 2</a>, and reaction 5
-                  is <a href="#figure-2-creatine-kinase">the creatine kinase at the
-                  right of Figure 2</a>. The times for reactions 2 to 4 are how long
+                  href="#figure-3-atp-synthase">step 3 in Figure 3</a>, and reaction 5
+                  is <a href="#figure-3-creatine-kinase">the creatine kinase at the
+                  right of Figure 3</a>. The times for reactions 2 to 4 are how long
                   each system can keep up that rate. The reactions overlap in time.
-                  Colors match Figures 1 and 2.</p>
+                  Colors match Figures 1 and 3.</p>
             </figcaption>
           </figure>
 
@@ -1297,15 +1313,15 @@
             red blood cells, and astrocytes, which are support cells in the brain. Cells
             with mitochondria can burn it. During moderate exercise, lactate turnover,
             its production plus its removal, often exceeds glucose turnover (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635"
-            class="citation">Miller et al., 2002</a>, citing Brooks, 1991).</p>
+            href="#ref-miller"
+            class="ref">Miller et al., 2002</a>, citing Brooks, 1991).</p>
 
           <p>How the body handles lactate depends on intensity and on the muscle’s
             mitochondrial capacity. Endurance athletes, who have more muscle
             mitochondria, burn more fat and have lower blood lactate during exercise
             than moderately active people. People with metabolic syndrome burn less fat
-            and have higher blood lactate (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/28623613/" class="citation">San-Millán
+            and have higher blood lactate (<a href="#ref-sanmillan"
+            class="ref">San-Millán
             and Brooks, 2018</a>).</p>
 
           <p>The lactate threshold is the intensity at which lactate begins to
@@ -1318,8 +1334,8 @@
             lactate faster, so the threshold comes at a higher workload. In a study of
             12 men, the trained men put more lactate into the blood at their thresholds
             than the untrained men did, cleared it faster, and held 259 watts against
-            161 (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9094885"
-            class="citation">Messonnier et al., 2013</a>).</p>
+            161 (<a href="#ref-messonnier"
+            class="ref">Messonnier et al., 2013</a>).</p>
 
         <section id="nad-supply">
           <h3>Glycolysis Needs a Steady Supply of NAD⁺</h3>
@@ -1380,22 +1396,20 @@
 
           <p>The <dfn>lactate shuttle</dfn> is the movement of lactate from where it is
             made to where it is used, whether between tissues, between cells, or within
-            one cell (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372"
-            class="citation">Brooks, 2009</a>). Within one cell, lactate made in the
+            one cell (<a href="#ref-brooks2009"
+            class="ref">Brooks, 2009</a>). Within one cell, lactate made in the
             cytosol turns back into pyruvate, which the same cell’s mitochondria burn
-            (Figure 4). Mitochondria can also take in lactate itself. In heart
+            (Figure 5). Mitochondria can also take in lactate itself. In heart
             mitochondria, a transporter in the inner membrane (<abbr
             title="monocarboxylate transporter 1">MCT1</abbr>) carries it in, and an LDH
-            inside turns it into pyruvate (<a
-            href="https://www.nature.com/articles/s41586-026-11182-3"
-            class="citation">Cluntun et al., 2026</a>). Studies that traced labeled
+            inside turns it into pyruvate (<a href="#ref-cluntun"
+            class="ref">Cluntun et al., 2026</a>). Studies that traced labeled
             lactate found that it entered mitochondria taken from cultured cells (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5069139"
-            class="citation">Chen et al., 2016</a>, and <a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10872489"
-            class="citation">Nagana Gowda et al., 2024</a>) and from mouse and human
-            hearts (<a href="https://www.nature.com/articles/s41586-026-11182-3"
-            class="citation">Cluntun et al., 2026</a>).</p>
+            href="#ref-chen" class="ref">Chen et al., 2016</a>, and <a
+            href="#ref-naganagowda"
+            class="ref">Nagana Gowda et al., 2024</a>) and from mouse and human
+            hearts (<a href="#ref-cluntun"
+            class="ref">Cluntun et al., 2026</a>).</p>
 
           <p>The lactate shuttle is not one of the mitochondrial shuttles described
             earlier. It moves whole lactate molecules. The mitochondrial shuttles move
@@ -1413,8 +1427,8 @@
             for example, take up lactate during exercise and release it after a
             carbohydrate meal.</p>
 
-          <figure id="figure-4">
-            <h4>Figure 4. Lactate Production, Transport, and Reuse</h4>
+          <figure id="figure-5">
+            <h4>Figure 5. Lactate Production, Transport, and Reuse</h4>
             <a class="lightbox-link"
                 href="media/fig3-lactate-production-transport-reuse.webp"
                 title="Open the full-size figure">
@@ -1454,8 +1468,8 @@
             fibers and the heart take it up mainly through <abbr
             title="monocarboxylate transporter 1">MCT1</abbr>. Both transporters can
             move lactate in either direction, with the direction set by the lactate and
-            H⁺ gradients across the membrane (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/10358105/" class="citation">Juel and
+            H⁺ gradients across the membrane (<a href="#ref-juel"
+            class="ref">Juel and
             Halestrap, 1999</a>). Because each lactate travels with an H⁺, export also
             helps clear H⁺ from working fibers.</p>
 
@@ -1558,8 +1572,7 @@
             nearby cells, and distant organs. These signals help regulate fuel
             use, heart rate, and breathing during exercise and may contribute to
             training adaptations such as the formation of new mitochondria (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9970662"
-            class="citation">Brooks et al., 2023</a>).</p>
+            href="#ref-brooks2023" class="ref">Brooks et al., 2023</a>).</p>
 
           <ul>
             <li><strong>Fat use.</strong> Lactate binds <dfn
@@ -1578,8 +1591,8 @@
               hunger hormone ghrelin.</li>
           </ul>
 
-          <figure id="figure-5">
-            <h5>Figure 5. Driver and Recipient Tissues</h5>
+          <figure id="figure-6">
+            <h5>Figure 6. Driver and Recipient Tissues</h5>
             <a class="lightbox-link" href="media/fig4-driver-recipient.png"
                 title="Open the full-size figure">
               <img src="media/fig4-driver-recipient.png" width="1344" height="756"
@@ -1595,8 +1608,8 @@
             </figcaption>
           </figure>
 
-          <figure id="figure-6">
-            <h5>Figure 6. Signaling Roles of Lactate, Organ by Organ</h5>
+          <figure id="figure-7">
+            <h5>Figure 7. Signaling Roles of Lactate, Organ by Organ</h5>
             <a class="lightbox-link" href="media/fig5-signaling.png"
                 title="Open the full-size figure">
               <img src="media/fig5-signaling.png" width="1344" height="756"
@@ -1633,14 +1646,13 @@
               immune cells, not found to increase in exercised human
               muscle">lactylation</dfn>. In immune cells responding to bacteria, it
               increased the expression of genes involved in tissue repair (<a
-              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6818755/"
-              class="citation">Zhang et al., 2019</a>). If the same happens in muscle,
+              href="#ref-zhang2019"
+              class="ref">Zhang et al., 2019</a>). If the same happens in muscle,
               the lactate made during a workout could help shape the adaptations that
               follow. That is unproven in humans. One study found no significant
               increase in overall muscle protein lactylation after a resistance exercise
               session, a resistance training program, or a cycling session (<a
-              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11594461/"
-              class="citation">Mattingly et al., 2024</a>).</p>
+              href="#ref-mattingly" class="ref">Mattingly et al., 2024</a>).</p>
           </aside>
 
         </section>
@@ -1669,8 +1681,8 @@
             glycogen to lactate adds almost no net H⁺ on its own, because LDH takes up
             the H⁺ released on the way to pyruvate. As muscle becomes more acidic,
             glycolysis releases more H⁺ and ATP splitting releases less (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5739460/"
-            class="citation">Robergs, 2017</a>). Splitting the ATP that glycolysis makes
+            href="#ref-robergs"
+            class="ref">Robergs, 2017</a>). Splitting the ATP that glycolysis makes
             does release H⁺, so the two together make muscle more acidic. Counted either
             way, making lactate adds no H⁺.</p>
 
@@ -1695,9 +1707,8 @@
           <aside class="did-you-know creatine">
             <h3>Did You Know? Creatine and Acidity</h3>
             <p>Creatine monohydrate supplementation raises the amount of
-              phosphocreatine stored in muscle (<a
-              href="https://pubmed.ncbi.nlm.nih.gov/1327657/"
-              class="citation">Harris et al., 1992</a>). Muscle takes up the
+              phosphocreatine stored in muscle (<a href="#ref-harris"
+              class="ref">Harris et al., 1992</a>). Muscle takes up the
               creatine, and <dfn data-title="Creatine kinase, the enzyme that moves
               phosphate between phosphocreatine and ADP; a rise in blood CK after
               exercise marks muscle damage">creatine kinase</dfn> attaches a
@@ -1705,9 +1716,8 @@
               intense effort, muscle fibers that store more phosphocreatine can
               rebuild more ATP at the fastest rate before their phosphocreatine runs
               low. That is probably the main reason creatine raises average power
-              across repeated sprints of 10 seconds or less (<a
-              href="https://pubmed.ncbi.nlm.nih.gov/36041731/"
-              class="citation">Glaister and Rhodes, 2022</a>).</p>
+              across repeated sprints of 10 seconds or less (<a href="#ref-glaister"
+              class="ref">Glaister and Rhodes, 2022</a>).</p>
             <p>Storing more phosphocreatine helps muscle buffer acid slightly.
               Phosphocreatine transfers its phosphate to ADP, which consumes an H⁺ and
               rebuilds ATP. Splitting that ATP releases an H⁺ again, so the two steps
@@ -1727,8 +1737,8 @@
             trainers tend to group together. They have different causes and happen at
             different times.</p>
 
-          <figure class="exercise-experiences" id="figure-7">
-            <h3>Figure 7. How the Experiences of Hard Exercise Rise and Fade</h3>
+          <figure class="exercise-experiences" id="figure-8">
+            <h3>Figure 8. How the Experiences of Hard Exercise Rise and Fade</h3>
             <div>
               <ol class="experience-periods">
                 <li data-short-name="Set"><span>During the set</span></li>
@@ -1917,14 +1927,13 @@
             When researchers injected these substances into volunteers’ resting muscle,
             each one by itself caused almost no feeling, while all three together felt
             like fatigue at a low dose and ached and felt hot at a high dose (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/24142455/" class="citation">Pollak et
+            href="#ref-pollak" class="ref">Pollak et
             al., 2014</a>).</p>
 
           <p>Fatigue and pain may come from different nerve cells. In mice, some muscle
             nerve cells respond to low levels of H⁺, ATP, and lactate, and others
-            respond only to high levels (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6195653"
-            class="citation">Light et al., 2008</a>). The cells that respond only to
+            respond only to high levels (<a href="#ref-light"
+            class="ref">Light et al., 2008</a>). The cells that respond only to
             high levels likely signal pain. Nerve cells that signal pain are called <dfn
             data-title="A sensory nerve cell that signals pain">nociceptors</dfn>.</p>
 
@@ -1938,10 +1947,10 @@
               Working muscle releases a little ATP, which is detected by other receptors
               called <dfn data-title="Receptors on sensory nerves that respond to ATP
               outside cells">P2X</dfn>, and ASIC3 then opens with less acid (<a
-              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3000793"
-              class="citation">Birdsong et al., 2010</a>). Lactate may also make ASIC3
-              more sensitive (<a href="https://www.nature.com/articles/nn0901-869"
-              class="citation">Immke and McCleskey, 2001</a>). Another receptor, <dfn
+              href="#ref-birdsong"
+              class="ref">Birdsong et al., 2010</a>). Lactate may also make ASIC3
+              more sensitive (<a href="#ref-immke"
+              class="ref">Immke and McCleskey, 2001</a>). Another receptor, <dfn
               data-title="Transient receptor potential vanilloid 1, a receptor on
               sensory nerves that responds to protons, heat, and
               capsaicin">TRPV1</dfn>, responds to acid, painful heat, and capsaicin, the
@@ -1949,9 +1958,8 @@
 
             <p>How nerves detect lactate is not settled. In muscle taken from mice,
               lactate made some sensory nerves fire more often, and the results
-              suggested that ASIC3 was not involved (<a
-              href="https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf"
-              class="citation">Peterson et al., 2020</a>).</p>
+              suggested that ASIC3 was not involved (<a href="#ref-peterson"
+              class="ref">Peterson et al., 2020</a>).</p>
           </details>
 
           <p><strong>The burn signals metabolite buildup, not distance from
@@ -1970,21 +1978,19 @@
               build up inside working fibers, the concentration of dissolved particles
               inside rises, and water follows them in from the blood. Muscles
               contracting at moderate to high intensity gain cell volume this way (<a
-              href="https://pubmed.ncbi.nlm.nih.gov/35037123/" class="citation">Lindinger,
+              href="#ref-lindinger" class="ref">Lindinger,
               2022</a>).</li>
             <li><strong>Plasma moves into the tissue.</strong> Fluid also leaves the
               capillaries and collects in the spaces between fibers. After three
               30-second all-out sprints, measured muscle volume rose about 12% within 8
-              minutes and was still elevated at 30 minutes (<a
-              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8077120/"
-              class="citation">Mandić et al., 2021</a>).</li>
+              minutes and was still elevated at 30 minutes (<a href="#ref-mandic"
+              class="ref">Mandić et al., 2021</a>).</li>
             <li><strong>Vessels in working muscle widen.</strong> Metabolites relax the
               small arteries in working muscle, so more blood flows in.</li>
             <li><strong>Restricted outflow adds to it.</strong> When a cuff restricted
               blood flow during light resistance exercise, the fluid inside fibers
               increased, which did not happen with unrestricted exercise (<a
-              href="https://research.regionh.dk/da/publications/exercise-induced-fluid-shifts-are-distinct-to-exercise-mode-and-i/"
-              class="citation">Haddock et al., 2021</a>).</li>
+              href="#ref-haddock" class="ref">Haddock et al., 2021</a>).</li>
           </ul>
 
           <p><strong>The <dfn data-title="A reflex in which metabolites in working
@@ -1995,9 +2001,7 @@
             muscle that respond to pressure and to chemicals such as H⁺, ATP, and
             lactate">group III and IV sensory nerves</dfn>, the same nerves
             behind the burn, and those nerves raise blood pressure and
-            sympathetic activity (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4698425"
-            class="citation">Kaur et al.,
+            sympathetic activity (<a href="#ref-kaur" class="ref">Kaur et al.,
             2015</a>). During dynamic exercise, the rise comes
             mainly from higher cardiac output, which partly restores blood flow to
             muscle that is short of it. Higher pressure pushes more blood into the
@@ -2009,8 +2013,7 @@
           <p><strong>The pump is a temporary shift of fluid and blood.</strong> It shows
             local metabolic demand, not mechanical tension or muscle damage. A review of
             hypertrophy research found no causal evidence that the pump itself promotes
-            muscle growth (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080"
-            class="citation">Van Every et al.,
+            muscle growth (<a href="#ref-vanevery" class="ref">Van Every et al.,
             2025</a>). Use it as a sign of metabolic stress, not as a
             measure of a workout’s success.</p>
 
@@ -2033,27 +2036,24 @@
               up when phosphocreatine is used faster than it is rebuilt. Ten men did two
               rounds of 60 maximal static knee extensions, and researchers stimulated
               the muscle electrically to measure its force. In both rounds, the same
-              rise in Pi came with the same drop in force (<a
-              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9250628"
-              class="citation">Hureau et al., 2022</a>). The buildup has two effects.
+              rise in Pi came with the same drop in force (<a href="#ref-hureau"
+              class="ref">Hureau et al., 2022</a>). The buildup has two effects.
               <ul>
                 <li><strong>Myosin heads may let go of actin early.</strong> A head
                   releases its Pi as it pulls. When the fiber is full of Pi, Pi can go
                   back onto the head, and the head lets go. In tests on rabbit myosin,
                   adding Pi made heads let go sooner, and force fell (<a
-                  href="https://pubmed.ncbi.nlm.nih.gov/40359046/"
-                  class="citation">Marang et al., 2025</a>).</li>
+                  href="#ref-marang" class="ref">Marang et al., 2025</a>).</li>
                 <li><strong>The fiber releases less calcium, so fewer myosin heads
                   attach.</strong> In living fibers from human rib muscle, reduced
                   calcium release was the main reason the fibers produced less force (<a
-                  href="https://doi.org/10.1113/JP279090" class="citation">Olsson et
+                  href="#ref-olsson" class="ref">Olsson et
                   al., 2020</a>). When researchers injected Pi into single mouse muscle
                   fibers, calcium and force both fell during contraction (<a
-                  href="https://doi.org/10.1007/BF02332184" class="citation">Westerblad
+                  href="#ref-westerblad" class="ref">Westerblad
                   and Allen, 1996</a>). The best-supported explanation is that Pi binds
-                  calcium inside the fiber’s calcium store (<a
-                  href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787"
-                  class="citation">Allen and Trajanovska, 2012</a>).</li>
+                  calcium inside the fiber’s calcium store (<a href="#ref-allen"
+                  class="ref">Allen and Trajanovska, 2012</a>).</li>
               </ul>
             </li>
             <li><strong>H⁺ weakens the pull of myosin on actin when it builds up to high
@@ -2062,11 +2062,11 @@
               title="adenosine triphosphate">ATP</abbr> splitting and glycolysis keeps
               some heads from shifting to the strong hold, and the heads that do shift
               pull with less force. In fibers from human thigh muscle, high H⁺ and Pi
-              together lowered force (<a
-              href="https://pubmed.ncbi.nlm.nih.gov/29806714/" class="citation">Sundberg
+              together lowered force (<a href="#ref-sundberg2018"
+              class="ref">Sundberg
               et al., 2018</a>). Raising H⁺ alone did not lower force in rested fibers
-              from human rib muscle (<a href="https://doi.org/10.1113/JP279090"
-              class="citation">Olsson et al., 2020</a>).</li>
+              from human rib muscle (<a href="#ref-olsson"
+              class="ref">Olsson et al., 2020</a>).</li>
             <li><strong>Potassium and sodium shifts weaken the electrical impulse that
               starts contraction.</strong> With each impulse, sodium enters the fiber
               and potassium leaves it. As potassium builds up outside, some of the
@@ -2074,22 +2074,20 @@
               inside, less of it flows through the channels that still open. The impulse
               weakens, so the fiber releases less calcium and produces less force.
               Potassium buildup alone is too small to be a major cause (<a
-              href="https://link.springer.com/article/10.1007/s00421-023-05270-9"
-              class="citation">Renaud et al., 2023</a>).</li>
+              href="#ref-renaud" class="ref">Renaud et al., 2023</a>).</li>
             <li><strong>Signals from the <dfn data-title="The sensory nerves and brain
               areas that detect touch, temperature, body position, and
               pain">somatosensory nervous system</dfn> reduce muscle
               activation.</strong> First, sensory nerves in the muscle detect H⁺, ATP,
               and lactate and signal the brain. The motor cortex, the part of the brain
               that commands movement, then sends the muscle a weaker signal, so fewer
-              fibers fire or they fire more slowly (<a
-              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6166070"
-              class="citation">Sidhu et al., 2018</a>).</li>
+              fibers fire or they fire more slowly (<a href="#ref-sidhu"
+              class="ref">Sidhu et al., 2018</a>).</li>
           </ul>
 
           <p>Pi and H⁺ reduce power more together than either does alone (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370"
-            class="citation">Sundberg and Fitts, 2019</a>). How much each contributes
+            href="#ref-sundberg2019"
+            class="ref">Sundberg and Fitts, 2019</a>). How much each contributes
             varies with the type and intensity of exercise, temperature, and fiber
             type.</p>
 
@@ -2098,18 +2096,16 @@
             with two minutes of rest between sets. After the first set, the ATP in their
             thigh muscle was almost unchanged, while phosphocreatine had fallen by about
             63%. Even after the fifth set, about three quarters of the ATP remained (<a
-            href="https://doi.org/10.1371/journal.pone.0040621"
-            class="citation">Gorostiaga et al., 2012</a>).</p>
+            href="#ref-gorostiaga" class="ref">Gorostiaga et al., 2012</a>).</p>
 
           <p>The belief that lactic acid causes fatigue traces to experiments on frog
-            muscle. In 1907, <a href="https://doi.org/10.1113/jphysiol.1907.sp001194"
-            class="citation">Fletcher and Hopkins</a> found that isolated muscle worked
+            muscle. In 1907, <a href="#ref-fletcher"
+            class="ref">Fletcher and Hopkins</a> found that isolated muscle worked
             to fatigue without oxygen builds up what they called lactic acid, nearly all
             of which is lactate. Meyerhof and Hill found that when oxygen returned, the
             lactate declined and the muscle recovered. Physiologists and clinicians
-            presumed that the buildup caused the fatigue (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2278833"
-            class="citation">Brooks, 2001</a>). That misconception persists more than a
+            presumed that the buildup caused the fatigue (<a href="#ref-brooks2001"
+            class="ref">Brooks, 2001</a>). That misconception persists more than a
             century after the first experiments. Lactate rises alongside fatigue, but it
             is not one of the factors above.</p>
 
@@ -2126,34 +2122,32 @@
 
           <p>In a 1983 study, level running raised blood lactate without significant
             soreness, while downhill running never raised lactate yet caused significant
-            soreness (<a
-            href="https://informahealthcare.com/doi/full/10.1080/00913847.1983.11708485"
-            class="citation">Schwane et al., 1983</a>).</p>
+            soreness (<a href="#ref-schwane"
+            class="ref">Schwane et al., 1983</a>).</p>
 
           <p><strong>Unaccustomed <dfn data-title="Contractions in which a muscle
             shortens, and contractions in which it lengthens while producing
             force">eccentric</dfn> work is the common trigger.</strong> Downhill
             running, slow lowering phases, and landings make muscles produce force while
             they lengthen. That work damages muscle more than concentric work does (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/11731568/" class="citation">Proske and
+            href="#ref-proske" class="ref">Proske and
             Morgan, 2001</a>), and more at long muscle lengths than at short ones (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/11194107/" class="citation">Nosaka and
+            href="#ref-nosaka2001" class="ref">Nosaka and
             Sakamoto, 2001</a>).</p>
 
           <p><strong>Soreness comes from sensitized nerves.</strong> Damage is the
-            leading explanation, but soreness tracks it poorly (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/12453160/" class="citation">Nosaka et
+            leading explanation, but soreness tracks it poorly (<a href="#ref-nosaka2002"
+            class="ref">Nosaka et
             al., 2002</a>). Lengthening contractions trigger chemical signals that make
             sensory nerves in muscle more sensitive. In rats, two such signals, the
             growth factors <dfn data-title="Nerve growth factor, a growth factor that
             sensitizes sensory nerves in muscle">NGF</dfn> and <dfn data-title="Glial
             cell line–derived neurotrophic factor, a growth factor that sensitizes
             sensory nerves in muscle">GDNF</dfn>, produced soreness even without visible
-            muscle damage (<a href="https://pubmed.ncbi.nlm.nih.gov/26467448/"
-            class="citation">Mizumura and Taguchi, 2016</a>). Changes in the connective
-            tissue around the muscle may also contribute (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9050985"
-            class="citation">Tenberg et al.,
+            muscle damage (<a href="#ref-mizumura"
+            class="ref">Mizumura and Taguchi, 2016</a>). Changes in the connective
+            tissue around the muscle may also contribute (<a href="#ref-tenberg"
+            class="ref">Tenberg et al.,
             2022</a>). The exact mechanism is not settled.</p>
 
           <p><strong>Soreness fades with repetition.</strong> After one bout of
@@ -2193,15 +2187,15 @@
 
           <p>After an all-out sprint, phosphocreatine takes minutes to refill. In one
             study, researchers measured phosphocreatine in thigh muscle before and after
-            a 30-second all-out cycling sprint (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/7714837/" class="citation">Bogdanis et
+            a 30-second all-out cycling sprint (<a href="#ref-bogdanis"
+            class="ref">Bogdanis et
             al., 1995</a>). The sprint used up about 80% of it. Curves fitted to each
             person’s data put the half-time of the refill at about a minute.
             Phosphocreatine was at about 65% of its resting amount after 90 seconds, and
             about 85% after 6 minutes.</p>
 
-          <figure class="phosphocreatine-resynthesis" id="figure-8">
-            <h4>Figure 8. Phosphocreatine Resynthesis After a 30s Sprint</h4>
+          <figure class="phosphocreatine-resynthesis" id="figure-9">
+            <h4>Figure 9. Phosphocreatine Resynthesis After a 30s Sprint</h4>
             <svg viewBox="0 0 480 218" role="img" aria-label="Phosphocreatine after a
               30-second all-out sprint, measured: 19.7% of resting at the end of the
               sprint, 65.0% at 90 seconds, and 85.5% at 6 minutes">
@@ -2251,15 +2245,15 @@
 
           <p>The refill rate depends on oxygen and on the effort that came before.
             Refill stops completely when blood flow to the muscle is blocked (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/43580/" class="citation">Sahlin et al.,
+            href="#ref-sahlin" class="ref">Sahlin et al.,
             1979</a>). It is faster after less exhausting efforts.</p>
 
           <p>The refill rate can be conditioned. Training adds mitochondria and
             capillaries, so the muscle refills faster. In one study, six sessions of
             30-second all-out cycling sprints over 2 weeks, with 4 minutes of rest
             between sprints, cut the time refill took after moderate leg-extension
-            exercise by about 14% (<a href="https://doi.org/10.1139/h08-099"
-            class="citation">Forbes et al., 2008</a>).</p>
+            exercise by about 14% (<a href="#ref-forbes"
+            class="ref">Forbes et al., 2008</a>).</p>
 
           <p>Different goals need different recovery between hard efforts. Heavy and
             explosive work goes best with near-complete recovery, because a short
@@ -2310,12 +2304,12 @@
             glycolysis covers more of the set, and the mitochondria stay near their top
             rate for more of the session. In 18 men doing bench press with the same
             planned volume, more reps per set and shorter rests slowed the bar more (<a
-            href="https://doi.org/10.1123/ijspp.2022-0367" class="citation">Sánchez-Moreno
+            href="#ref-sanchezmoreno" class="ref">Sánchez-Moreno
             et al., 2023</a>). In a 5-week study with the same total work, high-rep
             resistance training with 20-second rests improved repeated-sprint ability by
             12.5%, against 5.4% with 80-second rests. Strength rose 19.6% with 20-second
-            rests, against 45.9% with 80-second rests (<a
-            href="https://doi.org/10.1080/02640410600874849" class="citation">Hill-Haas
+            rests, against 45.9% with 80-second rests (<a href="#ref-hillhaas"
+            class="ref">Hill-Haas
             et al., 2007</a>).</p>
 
           <p>A muscle can partly recover without a longer rest, because phosphocreatine
@@ -2325,9 +2319,8 @@
           <ul>
             <li><strong>Superset muscles that do not overlap.</strong> Pair a press with
               a row, and phosphocreatine refills in one group of muscles while the other
-              works. Total reps stay about the same in less time (<a
-              href="https://eprints.leedsbeckett.ac.uk/id/eprint/11908"
-              class="citation">Zhang et al., 2025</a>), but breathing and heart rate
+              works. Total reps stay about the same in less time (<a href="#ref-zhang2025"
+              class="ref">Zhang et al., 2025</a>), but breathing and heart rate
               have less time to recover.</li>
             <li><strong>Alternate hard and easier exercises.</strong> Phosphocreatine
               partly refills during the easier one.</li>
@@ -2375,9 +2368,12 @@
             sustained Valsalva maneuver, straining against a closed airway. It raises
             pressure in the chest, which reduces the blood returning to the heart and
             the blood pumped to working muscle, and it adds to the sharp rise in blood
-            pressure during heavy lifts (<a
-            href="https://experts.mcmaster.ca/scholarly-works/236017"
-            class="citation">MacDougall et al., 1992</a>).</p>
+            pressure during heavy lifts (<a href="#ref-macdougall"
+            class="ref">MacDougall et al., 1992</a>). In squats at light to
+            moderate loads, a Valsalva maneuver on each rep raised systolic blood
+            pressure by 16 to 23% and lowered oxygen uptake by 11 to 15%, compared with
+            exhaling on the concentric phase (<a href="#ref-hummelmann"
+            class="ref">Hummelmann et al., 2026</a>).</p>
 
           <ul>
             <li><strong>Breathe every rep.</strong> Have the client exhale on the
@@ -2427,8 +2423,8 @@
             an intensity at which blood lactate and breathing begin to rise more
             steeply. Above the higher of the two main thresholds, an effort can be
             sustained for only a limited time. People reach these thresholds at
-            different percentages of maximum heart rate (<a
-            href="https://pubmed.ncbi.nlm.nih.gov/23620244/" class="citation">Mann et
+            different percentages of maximum heart rate (<a href="#ref-mann"
+            class="ref">Mann et
             al., 2013</a>), so the same heart rate zone puts one person below a
             threshold and another above it. A shared pace or rep count likewise
             overloads some participants and underloads others.</p>
@@ -2436,9 +2432,8 @@
           <p>Heart rate zones add a second error, because maximum heart rate is usually
             estimated, not measured. The common formula is 220 minus age. In 99
             treadmill tests, the measured maximum fell within about 23 beats per minute
-            (bpm) of the formula for roughly 95% of people (<a
-            href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7523886"
-            class="citation">Shookster et al., 2020</a>). For a 40-year-old, that range
+            (bpm) of the formula for roughly 95% of people (<a href="#ref-shookster"
+            class="ref">Shookster et al., 2020</a>). For a 40-year-old, that range
             is about 157 to 203 bpm.</p>
 
           <p>Prescribing a shared perceived effort, such as 7 out of 10, lets each
@@ -2900,199 +2895,327 @@
         </section>
 
         <section id="references" class="article-references">
-          <h2>Sources <a href="#references" aria-label="Link to this section">🔗</a></h2>
+          <h2>References <a href="#references"
+            aria-label="Link to this section">🔗</a></h2>
 
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/"
-            class="citation">Baker et al., Interaction among Skeletal Muscle Metabolic
-            Energy Systems during Intense Exercise (2010)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/1581850/"
-            class="citation">Spriet, Anaerobic Metabolism in Human Skeletal Muscle During
-            Short-Term, Intense Activity (1992)</a></p>
-          <p><a href="https://doi.org/10.1152/jappl.1993.75.2.712"
-            class="citation">Gaitanos et al., Human Muscle Metabolism During
-            Intermittent Maximal Exercise (1993)</a></p>
-          <p><a
-            href="https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/04/Anaerobic-and-Aerobic-Energy-System-Contribution-During-Maximal-Exercise.pdf"
-            class="citation">Gastin and Suppiah, Anaerobic and Aerobic Energy System
-            Contribution During Maximal Exercise (2026)</a></p>
-          <p><a href="https://doi.org/10.1123/ijsnem.11.1.87" class="citation">Gibala,
-            Regulation of Skeletal Muscle Amino Acid Metabolism During Exercise
-            (2001)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635"
-            class="citation">Miller et al., Lactate and Glucose Interactions During Rest
-            and Exercise in Men: Effect of Exogenous Lactate Infusion (2002)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/28623613/"
-            class="citation">San-Millán and Brooks, Assessment of Metabolic Flexibility
-            by Means of Measuring Blood Lactate, Fat, and Carbohydrate Oxidation
-            Responses to Exercise in Professional Endurance Athletes and Less-Fit
-            Individuals (2018)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9094885"
-            class="citation">Messonnier et al., Lactate Kinetics at the Lactate
-            Threshold in Trained and Untrained Men (2013)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372"
-            class="citation">Brooks, Cell–cell and intracellular lactate shuttles
-            (2009)</a></p>
-          <p><a href="https://www.nature.com/articles/s41586-026-11182-3"
-            class="citation">Cluntun et al., MCT1-dependent mitochondrial lactate import
-            sustains cardiac metabolism (2026)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5069139"
-            class="citation">Chen et al., Lactate metabolism is associated with mammalian
-            mitochondria (2016)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10872489"
-            class="citation">Nagana Gowda et al., Intracellular pyruvate-lactate-alanine
-            cycling detected using real-time nuclear magnetic resonance spectroscopy of
-            live cells and isolated mitochondria (2024)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9970662"
-            class="citation">Brooks et al., Lactate as a Myokine and Exerkine
-            (2023)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/10358105/" class="citation">Juel
-            and Halestrap, Lactate Transport in Skeletal Muscle: Role and Regulation of
-            the Monocarboxylate Transporter (1999)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5739460/"
-            class="citation">Robergs, Competitive Cation Binding Computations of Proton
-            Balance for Reactions of the Phosphagen and Glycolytic Energy Systems Within
-            Skeletal Muscle (2017)</a></p>
-          <p>Pollak et al., <a href="https://pubmed.ncbi.nlm.nih.gov/24142455/"
-            class="citation">Exogenously Applied Muscle Metabolites Synergistically
-            Evoke Sensations of Muscle Fatigue and Pain in Human Subjects (2014)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6195653"
-            class="citation">Light et al., Dorsal Root Ganglion Neurons Innervating
-            Skeletal Muscle Respond to Physiological Combinations of Protons, ATP, and
-            Lactate (2008)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3000793"
-            class="citation">Birdsong et al., Sensing Muscle Ischemia: Coincident
-            Detection of Acid and ATP via Interplay of Two Ion Channels (2010)</a></p>
-          <p><a href="https://www.nature.com/articles/nn0901-869" class="citation">Immke
-            and McCleskey, Lactate Enhances the Acid-Sensing Na⁺ Channel on
-            Ischemia-Sensing Neurons (2001)</a></p>
-          <p><a
-            href="https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf"
-            class="citation">Peterson et al., Effects of Lactate on One Class of
-            Group III (CT3) Muscle Afferents (2020)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2278833"
-            class="citation">Brooks, Lactate Doesn’t Necessarily Cause Fatigue: Why Are
-            We Surprised? (2001)</a></p>
-          <p><a href="https://doi.org/10.1113/jphysiol.1907.sp001194"
-            class="citation">Fletcher and Hopkins, Lactic Acid in Amphibian Muscle
-            (1907)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787"
-            class="citation">Allen and Trajanovska, The Multiple Roles of Phosphate in
-            Muscle Fatigue (2012)</a></p>
-          <p><a href="https://doi.org/10.1007/BF02332184" class="citation">Westerblad
-            and Allen, The Effects of Intracellular Injections of Phosphate on
-            Intracellular Calcium and Force in Single Fibres of Mouse Skeletal Muscle
-            (1996)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/40359046/" class="citation">Marang
-            et al., Characterizing the Concentration and Load Dependence of Phosphate
-            Binding to Rabbit Fast Skeletal Actomyosin (2025)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370"
-            class="citation">Sundberg and Fitts, Bioenergetic Basis of Skeletal Muscle
-            Fatigue (2019)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/29806714/"
-            class="citation">Sundberg et al., Effects of Elevated H⁺ and Pi on the
-            Contractile Mechanics of Skeletal Muscle Fibres from Young and Old Men:
-            Implications for Muscle Fatigue in Humans (2018)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9250628"
-            class="citation">Hureau et al., On the Role of Skeletal Muscle Acidosis and
-            Inorganic Phosphates as Determinants of Central and Peripheral Fatigue: A
-            31P-MRS Study (2022)</a></p>
-          <p><a href="https://doi.org/10.1113/JP279090" class="citation">Olsson et al.,
-            Impaired Sarcoplasmic Reticulum Ca²⁺ Release Is the Major Cause of
-            Fatigue-Induced Force Loss in Intact Single Fibres from Human Intercostal
-            Muscle (2020)</a></p>
-          <p><a href="https://doi.org/10.1371/journal.pone.0040621"
-            class="citation">Gorostiaga et al., Energy Metabolism During Repeated Sets
-            of Leg Press Exercise Leading to Failure or Not (2012)</a></p>
-          <p><a href="https://link.springer.com/article/10.1007/s00421-023-05270-9"
-            class="citation">Renaud et al., Exercise and Fatigue: Integrating the Role
-            of K⁺, Na⁺ and Cl⁻ in the Regulation of Sarcolemmal Excitability of Skeletal
-            Muscle (2023)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6166070"
-            class="citation">Sidhu et al., Fatigue-Related Group III/IV Muscle Afferent
-            Feedback Facilitates Intracortical Inhibition During Locomotor Exercise
-            (2018)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/7714837/"
-            class="citation">Bogdanis et al., Recovery of Power Output and Muscle
-            Metabolites Following 30 s of Maximal Sprint Cycling in Man (1995)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/43580/"
-            class="citation">Sahlin et al., Resynthesis of Creatine Phosphate in Human
-            Muscle After Exercise in Relation to Intramuscular pH and Availability of
-            Oxygen (1979)</a></p>
-          <p><a href="https://doi.org/10.1139/h08-099" class="citation">Forbes et al.,
-            Short-Term High-Intensity Interval Training Improves Phosphocreatine
-            Recovery Kinetics Following Moderate-Intensity Exercise in Humans
-            (2008)</a></p>
-          <p><a href="https://doi.org/10.1080/02640410600874849"
-            class="citation">Hill-Haas et al., Effects of Rest Interval During
-            High-Repetition Resistance Training on Strength, Aerobic Fitness, and
-            Repeated-Sprint Ability (2007)</a></p>
-          <p><a href="https://doi.org/10.1123/ijspp.2022-0367"
-            class="citation">Sánchez-Moreno et al., Acute Mechanical and Metabolic
-            Responses to Different Resistance Training Protocols With Equated Volume
-            Load (2023)</a></p>
-          <p><a href="https://eprints.leedsbeckett.ac.uk/id/eprint/11908"
-            class="citation">Zhang et al., Superset Versus Traditional Resistance
-            Training Prescriptions: A Systematic Review and Meta-analysis Exploring
-            Acute and Chronic Effects on Mechanical, Metabolic, and Perceptual Variables
-            (2025)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/1327657/" class="citation">Harris
-            et al., Elevation of Creatine in Resting and Exercised Muscle of Normal
-            Subjects by Creatine Supplementation (1992)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/36041731/"
-            class="citation">Glaister and Rhodes, Short-Term Creatine Supplementation
-            and Repeated Sprint Ability: A Systematic Review and Meta-Analysis
-            (2022)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6818755/"
-            class="citation">Zhang et al., Metabolic Regulation of Gene Expression by
-            Histone Lactylation (2019)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11594461/"
-            class="citation">Mattingly et al., Acute and Chronic Resistance Training,
-            Acute Endurance Exercise, nor Physiologically Plausible Lactate In Vitro
-            Affect Skeletal Muscle Lactylation (2024)</a></p>
-          <p><a
-            href="https://informahealthcare.com/doi/full/10.1080/00913847.1983.11708485"
-            class="citation">Schwane et al., Is Lactic Acid Related to Delayed-Onset
-            Muscle Soreness? (1983)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/11731568/" class="citation">Proske
-            and Morgan, Muscle Damage from Eccentric Exercise: Mechanism, Mechanical
-            Signs, Adaptation and Clinical Applications (2001)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/11194107/" class="citation">Nosaka
-            and Sakamoto, Effect of Elbow Joint Angle on the Magnitude of Muscle Damage
-            to the Elbow Flexors (2001)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/12453160/" class="citation">Nosaka
-            et al., Delayed-Onset Muscle Soreness Does Not Reflect the Magnitude of
-            Eccentric Exercise-Induced Muscle Damage (2002)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/26467448/"
-            class="citation">Mizumura and Taguchi, Delayed Onset Muscle Soreness:
-            Involvement of Neurotrophic Factors (2016)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9050985"
-            class="citation">Tenberg et al., Extramuscular Connective Tissue Thickness and
-            Delayed Onset Muscle Soreness (2022)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/23620244/" class="citation">Mann
-            et al., Methods of Prescribing Relative Exercise Intensity (2013)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7523886"
-            class="citation">Shookster et al., Accuracy of Commonly Used Age-Predicted
-            Maximal Heart Rate Equations (2020)</a></p>
-          <p><a href="https://pubmed.ncbi.nlm.nih.gov/35037123/"
-            class="citation">Lindinger, A Century of Exercise Physiology: Key Concepts in
-            Muscle Cell Volume Regulation (2022)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8077120/"
-            class="citation">Mandić et al., Interval-Induced Metabolic Perturbation
-            Determines Tissue Fluid Shifts Into Skeletal Muscle (2021)</a></p>
-          <p><a
-            href="https://research.regionh.dk/da/publications/exercise-induced-fluid-shifts-are-distinct-to-exercise-mode-and-i/"
-            class="citation">Haddock et al., Exercise-Induced Fluid Shifts Are Distinct
-            to Exercise Mode and
-            Intensity (2021)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4698425"
-            class="citation">Kaur et al., Muscle Metaboreflex Activation During Dynamic
-            Exercise Vasoconstricts Ischemic Active Skeletal Muscle (2015)</a></p>
-          <p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080"
-            class="citation">Van Every et al., Load-Induced Human Skeletal Muscle
-            Hypertrophy: Mechanisms, Myths, and Misconceptions (2025)</a></p>
-          <p><a href="https://experts.mcmaster.ca/scholarly-works/236017"
-            class="citation">MacDougall et al., Factors Affecting Blood Pressure During
-            Heavy Weight Lifting and Static Contractions (1992)</a></p>
+          <ul>
+            <li id="ref-baker">[Baker et al., 2010] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3005844/"
+              class="ref">Interaction among Skeletal Muscle Metabolic Energy Systems
+              during Intense Exercise</a>, Baker JS, McCormick MC, Robergs RA. <em>Journal
+              of Nutrition and Metabolism</em> 2010;2010:905612. <span>(Full
+              text)</span></li>
+            <li id="ref-spriet">[Spriet, 1992] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/1581850/" class="ref">Anaerobic
+              Metabolism in Human Skeletal Muscle During Short-Term, Intense Activity</a>,
+              Spriet LL. <em>Canadian Journal of Physiology and Pharmacology</em>
+              1992;70(1):157-65. <span>(Abstract)</span></li>
+            <li id="ref-gaitanos">[Gaitanos et al., 1993] <a
+              href="https://doi.org/10.1152/jappl.1993.75.2.712" class="ref">Human Muscle
+              Metabolism During Intermittent Maximal Exercise</a>, Gaitanos GC, Williams
+              C, Boobis LH, Brooks S. <em>Journal of Applied Physiology</em>
+              1993;75(2):712-9. <span>(Abstract)</span></li>
+            <li id="ref-gastin">[Gastin and Suppiah, 2026] <a
+              href="https://www.fisiologiadelejercicio.com/wp-content/uploads/2026/04/Anaerobic-and-Aerobic-Energy-System-Contribution-During-Maximal-Exercise.pdf"
+              class="ref">Anaerobic and Aerobic Energy System Contribution During Maximal
+              Exercise</a>, Gastin PB, Suppiah HT. <em>Sports Medicine</em>
+              2026;56(7):1723-1747. <span>(Full text)</span></li>
+            <li id="ref-gibala">[Gibala, 2001] <a
+              href="https://doi.org/10.1123/ijsnem.11.1.87" class="ref">Regulation of
+              Skeletal Muscle Amino Acid Metabolism During Exercise</a>, Gibala MJ.
+              <em>International Journal of Sport Nutrition and Exercise Metabolism</em>
+              2001;11(1):87-108. <span>(Abstract)</span></li>
+            <li id="ref-wallimann">[Wallimann et al., 2011] <a
+              href="https://doi.org/10.1007/s00726-011-0877-3" class="ref">The Creatine
+              Kinase System and Pleiotropic Effects of Creatine</a>, Wallimann T,
+              Tokarska-Schlattner M, Schlattner U. <em>Amino Acids</em>
+              2011;40(5):1271-96. <span>(Full text)</span></li>
+            <li id="ref-miller">[Miller et al., 2002] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2290635" class="ref">Lactate
+              and Glucose Interactions During Rest and Exercise in Men: Effect of
+              Exogenous Lactate Infusion</a>, Miller BF, Fattor JA, Jacobs KA, et al.
+              <em>The Journal of Physiology</em> 2002;544(3):963-75. <span>(Full
+              text)</span></li>
+            <li id="ref-sanmillan">[San-Millán and Brooks, 2018] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/28623613/" class="ref">Assessment of
+              Metabolic Flexibility by Means of Measuring Blood Lactate, Fat, and
+              Carbohydrate Oxidation Responses to Exercise in Professional Endurance
+              Athletes and Less-Fit Individuals</a>, San-Millán I, Brooks GA. <em>Sports
+              Medicine</em> 2018;48(2):467-479. <span>(Abstract)</span></li>
+            <li id="ref-messonnier">[Messonnier et al., 2013] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9094885" class="ref">Lactate
+              Kinetics at the Lactate Threshold in Trained and Untrained Men</a>,
+              Messonnier LA, Emhoff CA, Fattor JA, et al. <em>Journal of Applied
+              Physiology</em> 2013;114(11):1593-602. <span>(Full text)</span></li>
+            <li id="ref-brooks2009">[Brooks, 2009] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2805372"
+              class="ref">Cell–cell and intracellular lactate shuttles</a>, Brooks GA.
+              <em>The Journal of Physiology</em> 2009;587(Pt 23):5591-600. <span>(Full
+              text)</span></li>
+            <li id="ref-cluntun">[Cluntun et al., 2026] <a
+              href="https://www.nature.com/articles/s41586-026-11182-3"
+              class="ref">MCT1-dependent mitochondrial lactate import sustains cardiac
+              metabolism</a>, Cluntun AA, Visker JR, Velasco-Silva JN, et al.
+              <em>Nature</em> 2026;659(8140):523-531. <span>(Full text)</span></li>
+            <li id="ref-chen">[Chen et al., 2016] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5069139" class="ref">Lactate
+              metabolism is associated with mammalian mitochondria</a>, Chen YJ, Mahieu
+              NG, Huang X, et al. <em>Nature Chemical Biology</em> 2016;12(11):937-943.
+              <span>(Full text)</span></li>
+            <li id="ref-naganagowda">[Nagana Gowda et al., 2024] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10872489"
+              class="ref">Intracellular pyruvate-lactate-alanine cycling detected using
+              real-time nuclear magnetic resonance spectroscopy of live cells and isolated
+              mitochondria</a>, Nagana Gowda GA, Lusk JA, Pascua V. <em>Magnetic Resonance
+              in Chemistry</em> 2024;62(2):84-93. <span>(Full text)</span></li>
+            <li id="ref-brooks2023">[Brooks et al., 2023] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9970662" class="ref">Lactate
+              as a Myokine and Exerkine</a>, Brooks GA, Osmond AD, Arevalo JA, et al.
+              <em>Journal of Applied Physiology</em> 2023;134(3):529-548. <span>(Full
+              text)</span></li>
+            <li id="ref-juel">[Juel and Halestrap, 1999] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/10358105/" class="ref">Lactate
+              Transport in Skeletal Muscle: Role and Regulation of the Monocarboxylate
+              Transporter</a>, Juel C, Halestrap AP. <em>The Journal of Physiology</em>
+              1999;517(Pt 3):633-42. <span>(Abstract)</span></li>
+            <li id="ref-robergs">[Robergs, 2017] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5739460/"
+              class="ref">Competitive Cation Binding Computations of Proton Balance for
+              Reactions of the Phosphagen and Glycolytic Energy Systems Within Skeletal
+              Muscle</a>, Robergs RA. <em>PLOS ONE</em> 2017;12(12):e0189822. <span>(Full
+              text)</span></li>
+            <li id="ref-pollak">[Pollak et al., 2014] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/24142455/" class="ref">Exogenously
+              Applied Muscle Metabolites Synergistically Evoke Sensations of Muscle
+              Fatigue and Pain in Human Subjects</a>, Pollak KA, Swenson JD, Vanhaitsma
+              TA, et al. <em>Experimental Physiology</em> 2014;99(2):368-80.
+              <span>(Abstract)</span></li>
+            <li id="ref-light">[Light et al., 2008] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6195653" class="ref">Dorsal
+              Root Ganglion Neurons Innervating Skeletal Muscle Respond to Physiological
+              Combinations of Protons, ATP, and Lactate</a>, Light AR, Hughen RW, Zhang J,
+              et al. <em>Journal of Neurophysiology</em> 2008;100(3):1184-201. <span>(Full
+              text)</span></li>
+            <li id="ref-birdsong">[Birdsong et al., 2010] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3000793" class="ref">Sensing
+              Muscle Ischemia: Coincident Detection of Acid and ATP via Interplay of Two
+              Ion Channels</a>, Birdsong WT, Fierro L, Williams FG, et al. <em>Neuron</em>
+              2010;68(4):739-49. <span>(Full text)</span></li>
+            <li id="ref-immke">[Immke and McCleskey, 2001] <a
+              href="https://www.nature.com/articles/nn0901-869" class="ref">Lactate
+              Enhances the Acid-Sensing Na⁺ Channel on Ischemia-Sensing Neurons</a>, Immke
+              DC, McCleskey EW. <em>Nature Neuroscience</em> 2001;4(9):869-70.
+              <span>(Abstract)</span></li>
+            <li id="ref-peterson">[Peterson et al., 2020] <a
+              href="https://www.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2020.00215/pdf"
+              class="ref">Effects of Lactate on One Class of Group III (CT3) Muscle
+              Afferents</a>, Peterson RA, König C, Zimmermann K, et al. <em>Frontiers in
+              Cellular Neuroscience</em> 2020;14:215. <span>(Full text)</span></li>
+            <li id="ref-brooks2001">[Brooks, 2001] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2278833" class="ref">Lactate
+              Doesn’t Necessarily Cause Fatigue: Why Are We Surprised?</a>, Brooks GA.
+              <em>The Journal of Physiology</em> 2001;536(Pt 1):1. <span>(Full
+              text)</span></li>
+            <li id="ref-fletcher">[Fletcher and Hopkins, 1907] <a
+              href="https://doi.org/10.1113/jphysiol.1907.sp001194" class="ref">Lactic
+              Acid in Amphibian Muscle</a>, Fletcher WM, Hopkins FG. <em>The Journal of
+              Physiology</em> 1907;35(4):247-309. <span>(Abstract)</span></li>
+            <li id="ref-allen">[Allen and Trajanovska, 2012] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3518787" class="ref">The
+              Multiple Roles of Phosphate in Muscle Fatigue</a>, Allen DG, Trajanovska S.
+              <em>Frontiers in Physiology</em> 2012;3:463. <span>(Full text)</span></li>
+            <li id="ref-westerblad">[Westerblad and Allen, 1996] <a
+              href="https://doi.org/10.1007/BF02332184" class="ref">The Effects of
+              Intracellular Injections of Phosphate on Intracellular Calcium and Force in
+              Single Fibres of Mouse Skeletal Muscle</a>, Westerblad H, Allen DG.
+              <em>Pflügers Archiv</em> 1996;431(6):964-70. <span>(Abstract)</span></li>
+            <li id="ref-marang">[Marang et al., 2025] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/40359046/" class="ref">Characterizing
+              the Concentration and Load Dependence of Phosphate Binding to Rabbit Fast
+              Skeletal Actomyosin</a>, Marang CP, Petersen DJ, Scott BD, Walcott S, Debold
+              EP. <em>Proceedings of the National Academy of Sciences</em>
+              2025;122(20):e2504758122. <span>(Abstract)</span></li>
+            <li id="ref-sundberg2019">[Sundberg and Fitts, 2019] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6656370"
+              class="ref">Bioenergetic Basis of Skeletal Muscle Fatigue</a>, Sundberg CW,
+              Fitts RH. <em>Current Opinion in Physiology</em> 2019;10:118-127.
+              <span>(Full text)</span></li>
+            <li id="ref-sundberg2018">[Sundberg et al., 2018] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/29806714/" class="ref">Effects of
+              Elevated H⁺ and Pi on the Contractile Mechanics of Skeletal Muscle Fibres
+              from Young and Old Men: Implications for Muscle Fatigue in Humans</a>,
+              Sundberg CW, Hunter SK, Trappe SW, Smith CS, Fitts RH. <em>The Journal of
+              Physiology</em> 2018;596(17):3993-4015. <span>(Abstract)</span></li>
+            <li id="ref-hureau">[Hureau et al., 2022] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9250628" class="ref">On the
+              Role of Skeletal Muscle Acidosis and Inorganic Phosphates as Determinants of
+              Central and Peripheral Fatigue: A 31P-MRS Study</a>, Hureau TJ, Broxterman
+              RM, Weavil JC, et al. <em>The Journal of Physiology</em>
+              2022;600(13):3069-3081. <span>(Full text)</span></li>
+            <li id="ref-olsson">[Olsson et al., 2020] <a
+              href="https://doi.org/10.1113/JP279090" class="ref">Impaired Sarcoplasmic
+              Reticulum Ca²⁺ Release Is the Major Cause of Fatigue-Induced Force Loss in
+              Intact Single Fibres from Human Intercostal Muscle</a>, Olsson K, Cheng AJ,
+              Al-Ameri M, et al. <em>The Journal of Physiology</em> 2020;598(4):773-787.
+              <span>(Abstract)</span></li>
+            <li id="ref-gorostiaga">[Gorostiaga et al., 2012] <a
+              href="https://doi.org/10.1371/journal.pone.0040621" class="ref">Energy
+              Metabolism During Repeated Sets of Leg Press Exercise Leading to Failure or
+              Not</a>, Gorostiaga EM, Navarro-Amézqueta I, Calbet JA, et al. <em>PLOS
+              ONE</em> 2012;7(7):e40621. <span>(Full text)</span></li>
+            <li id="ref-renaud">[Renaud et al., 2023] <a
+              href="https://link.springer.com/article/10.1007/s00421-023-05270-9"
+              class="ref">Exercise and Fatigue: Integrating the Role of K⁺, Na⁺ and Cl⁻ in
+              the Regulation of Sarcolemmal Excitability of Skeletal Muscle</a>, Renaud
+              JM, Ørtenblad N, McKenna MJ, Overgaard K. <em>European Journal of Applied
+              Physiology</em> 2023;123(11):2345-2378. <span>(Full text)</span></li>
+            <li id="ref-sidhu">[Sidhu et al., 2018] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6166070"
+              class="ref">Fatigue-Related Group III/IV Muscle Afferent Feedback
+              Facilitates Intracortical Inhibition During Locomotor Exercise</a>, Sidhu
+              SK, Weavil JC, Thurston TS, et al. <em>The Journal of Physiology</em>
+              2018;596(19):4789-4801. <span>(Full text)</span></li>
+            <li id="ref-bogdanis">[Bogdanis et al., 1995] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/7714837/" class="ref">Recovery of
+              Power Output and Muscle Metabolites Following 30 s of Maximal Sprint Cycling
+              in Man</a>, Bogdanis GC, Nevill ME, Boobis LH, Lakomy HK, Nevill AM. <em>The
+              Journal of Physiology</em> 1995;482(Pt 2):467-80.
+              <span>(Abstract)</span></li>
+            <li id="ref-sahlin">[Sahlin et al., 1979] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/43580/" class="ref">Resynthesis of
+              Creatine Phosphate in Human Muscle After Exercise in Relation to
+              Intramuscular pH and Availability of Oxygen</a>, Sahlin K, Harris RC,
+              Hultman E. <em>Scandinavian Journal of Clinical and Laboratory
+              Investigation</em> 1979;39(6):551-8. <span>(Abstract)</span></li>
+            <li id="ref-forbes">[Forbes et al., 2008] <a
+              href="https://doi.org/10.1139/h08-099" class="ref">Short-Term High-Intensity
+              Interval Training Improves Phosphocreatine Recovery Kinetics Following
+              Moderate-Intensity Exercise in Humans</a>, Forbes SC, Slade JM, Meyer RA.
+              <em>Applied Physiology, Nutrition, and Metabolism</em> 2008;33(6):1124-31.
+              <span>(Abstract)</span></li>
+            <li id="ref-hillhaas">[Hill-Haas et al., 2007] <a
+              href="https://doi.org/10.1080/02640410600874849" class="ref">Effects of Rest
+              Interval During High-Repetition Resistance Training on Strength, Aerobic
+              Fitness, and Repeated-Sprint Ability</a>, Hill-Haas S, Bishop D, Dawson B,
+              Goodman C, Edge J. <em>Journal of Sports Sciences</em> 2007;25(6):619-28.
+              <span>(Abstract)</span></li>
+            <li id="ref-sanchezmoreno">[Sánchez-Moreno et al., 2023] <a
+              href="https://doi.org/10.1123/ijspp.2022-0367" class="ref">Acute Mechanical
+              and Metabolic Responses to Different Resistance Training Protocols With
+              Equated Volume Load</a>, Sánchez-Moreno M, Rodiles-Guerrero L,
+              Rendeiro-Pinho G, Prieto-Veloso A, Pareja-Blanco F. <em>International
+              Journal of Sports Physiology and Performance</em> 2023;18(4):402-413.
+              <span>(Abstract)</span></li>
+            <li id="ref-zhang2025">[Zhang et al., 2025] <a
+              href="https://eprints.leedsbeckett.ac.uk/id/eprint/11908"
+              class="ref">Superset Versus Traditional Resistance Training Prescriptions: A
+              Systematic Review and Meta-analysis Exploring Acute and Chronic Effects on
+              Mechanical, Metabolic, and Perceptual Variables</a>, Zhang X, Weakley J, Li
+              H, Li Z, García-Ramos A. <em>Sports Medicine</em> 2025;55(4):953-975.
+              <span>(Full text)</span></li>
+            <li id="ref-harris">[Harris et al., 1992] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/1327657/" class="ref">Elevation of
+              Creatine in Resting and Exercised Muscle of Normal Subjects by Creatine
+              Supplementation</a>, Harris RC, Söderlund K, Hultman E. <em>Clinical
+              Science</em> 1992;83(3):367-74. <span>(Abstract)</span></li>
+            <li id="ref-glaister">[Glaister and Rhodes, 2022] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/36041731/" class="ref">Short-Term
+              Creatine Supplementation and Repeated Sprint Ability: A Systematic Review
+              and Meta-Analysis</a>, Glaister M, Rhodes L. <em>International Journal of
+              Sport Nutrition and Exercise Metabolism</em> 2022;32(6):491-500.
+              <span>(Abstract)</span></li>
+            <li id="ref-zhang2019">[Zhang et al., 2019] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6818755/"
+              class="ref">Metabolic Regulation of Gene Expression by Histone
+              Lactylation</a>, Zhang D, Tang Z, Huang H, et al. <em>Nature</em>
+              2019;574(7779):575-580. <span>(Full text)</span></li>
+            <li id="ref-mattingly">[Mattingly et al., 2024] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11594461/" class="ref">Acute
+              and Chronic Resistance Training, Acute Endurance Exercise, nor
+              Physiologically Plausible Lactate In Vitro Affect Skeletal Muscle
+              Lactylation</a>, Mattingly ML, Anglin DA, Ruple BA, et al. <em>International
+              Journal of Molecular Sciences</em> 2024;25(22):12216. <span>(Full
+              text)</span></li>
+            <li id="ref-schwane">[Schwane et al., 1983] <a
+              href="https://informahealthcare.com/doi/full/10.1080/00913847.1983.11708485"
+              class="ref">Is Lactic Acid Related to Delayed-Onset Muscle Soreness?</a>,
+              Schwane JA, Watrous BG, Johnson SR, Armstrong RB. <em>The Physician and
+              Sportsmedicine</em> 1983;11(3):124-31. <span>(Abstract)</span></li>
+            <li id="ref-proske">[Proske and Morgan, 2001] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/11731568/" class="ref">Muscle Damage
+              from Eccentric Exercise: Mechanism, Mechanical Signs, Adaptation and
+              Clinical Applications</a>, Proske U, Morgan DL. <em>The Journal of
+              Physiology</em> 2001;537(Pt 2):333-45. <span>(Abstract)</span></li>
+            <li id="ref-nosaka2001">[Nosaka and Sakamoto, 2001] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/11194107/" class="ref">Effect of Elbow
+              Joint Angle on the Magnitude of Muscle Damage to the Elbow Flexors</a>,
+              Nosaka K, Sakamoto K. <em>Medicine &amp; Science in Sports &amp;
+              Exercise</em> 2001;33(1):22-9. <span>(Abstract)</span></li>
+            <li id="ref-nosaka2002">[Nosaka et al., 2002] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/12453160/" class="ref">Delayed-Onset
+              Muscle Soreness Does Not Reflect the Magnitude of Eccentric Exercise-Induced
+              Muscle Damage</a>, Nosaka K, Newton M, Sacco P. <em>Scandinavian Journal of
+              Medicine &amp; Science in Sports</em> 2002;12(6):337-46.
+              <span>(Abstract)</span></li>
+            <li id="ref-mizumura">[Mizumura and Taguchi, 2016] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/26467448/" class="ref">Delayed Onset
+              Muscle Soreness: Involvement of Neurotrophic Factors</a>, Mizumura K,
+              Taguchi T. <em>The Journal of Physiological Sciences</em> 2016;66(1):43-52.
+              <span>(Abstract)</span></li>
+            <li id="ref-tenberg">[Tenberg et al., 2022] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9050985"
+              class="ref">Extramuscular Connective Tissue Thickness and Delayed Onset
+              Muscle Soreness</a>, Tenberg S, Nosaka K, Wilke J. <em>Sports Medicine -
+              Open</em> 2022;8(1):57. <span>(Full text)</span></li>
+            <li id="ref-mann">[Mann et al., 2013] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/23620244/" class="ref">Methods of
+              Prescribing Relative Exercise Intensity</a>, Mann T, Lamberts RP, Lambert
+              MI. <em>Sports Medicine</em> 2013;43(7):613-25. <span>(Abstract)</span></li>
+            <li id="ref-shookster">[Shookster et al., 2020] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7523886" class="ref">Accuracy
+              of Commonly Used Age-Predicted Maximal Heart Rate Equations</a>, Shookster
+              D, Lindsey B, Cortes N, Martin JR. <em>International Journal of Exercise
+              Science</em> 2020;13(7):1242-1250. <span>(Full text)</span></li>
+            <li id="ref-lindinger">[Lindinger, 2022] <a
+              href="https://pubmed.ncbi.nlm.nih.gov/35037123/" class="ref">A Century of
+              Exercise Physiology: Key Concepts in Muscle Cell Volume Regulation</a>,
+              Lindinger MI. <em>European Journal of Applied Physiology</em>
+              2022;122(3):541-559. <span>(Abstract)</span></li>
+            <li id="ref-mandic">[Mandić et al., 2021] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8077120/"
+              class="ref">Interval-Induced Metabolic Perturbation Determines Tissue Fluid
+              Shifts Into Skeletal Muscle</a>, Mandić M, Forsgren MF, Romu T, et al.
+              <em>Physiological Reports</em> 2021;9(7):e14841. <span>(Full
+              text)</span></li>
+            <li id="ref-haddock">[Haddock et al., 2021] <a
+              href="https://research.regionh.dk/da/publications/exercise-induced-fluid-shifts-are-distinct-to-exercise-mode-and-i/"
+              class="ref">Exercise-Induced Fluid Shifts Are Distinct to Exercise Mode and
+              Intensity</a>, Haddock B, Hansen SK, Lindberg U, et al. <em>Journal of
+              Applied Physiology</em> 2021;130(6):1822-1835.</li>
+            <li id="ref-kaur">[Kaur et al., 2015] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4698425" class="ref">Muscle
+              Metaboreflex Activation During Dynamic Exercise Vasoconstricts Ischemic
+              Active Skeletal Muscle</a>, Kaur J, Machado TM, Alvarez A, et al.
+              <em>American Journal of Physiology-Heart and Circulatory Physiology</em>
+              2015;309(12):H2145-51. <span>(Full text)</span></li>
+            <li id="ref-vanevery">[Van Every et al., 2025] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12927080"
+              class="ref">Load-Induced Human Skeletal Muscle Hypertrophy: Mechanisms,
+              Myths, and Misconceptions</a>, Van Every DW, Lees MJ, Wilson B, Nippard J,
+              Phillips SM. <em>Journal of Sport and Health Science</em> 2025;15:101104.
+              <span>(Full text)</span></li>
+            <li id="ref-macdougall">[MacDougall et al., 1992] <a
+              href="https://experts.mcmaster.ca/scholarly-works/236017"
+              class="ref">Factors Affecting Blood Pressure During Heavy Weight Lifting and
+              Static Contractions</a>, MacDougall JD, McKelvie RS, Moroz DE, et al.
+              <em>Journal of Applied Physiology</em> 1992;73(4):1590-7.</li>
+            <li id="ref-hummelmann">[Hummelmann et al., 2026] <a
+              href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13097349"
+              class="ref">Breathing Technique-Dependent Acute Cardiopulmonary Responses
+              During Squats in Healthy Females</a>, Hummelmann S, Kramer M, Laufs U, et
+              al. <em>Physiological Reports</em> 2026;14(6):e70831. <span>(Full
+              text)</span></li>
+          </ul>
 
           <p>Physiology statements without citations are standard textbook material.</p>
 

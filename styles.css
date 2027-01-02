@@ -854,7 +854,11 @@ abbr[data-title] {
   margin-bottom: calc(var(--spacing-unit) * 3);
 }
 
-.article-references p {
+.article-references ul {
+  list-style: none;
+}
+
+.article-references :is(p, li) {
   font-family: var(--font-body);
   font-size: var(--text-xs);
   line-height: 1.55;
@@ -862,6 +866,12 @@ abbr[data-title] {
   text-indent: -1.5em;
   padding-left: 1.5em;
   margin-bottom: .85em;
+}
+
+/* Entries use the face and spacing of article paragraphs. */
+.article-references li {
+  margin-bottom: 1.4rem;
+  font-family: var(--font-heading);
 }
 
 .guardrails h3 {
@@ -981,7 +991,7 @@ abbr[data-title] {
 
   .article-references h2 { margin-top: .6rem; }
 
-  .article-references p {
+  .article-references :is(p, li) {
     margin-bottom: .2rem;
     line-height: 1.25;
     break-inside: avoid;

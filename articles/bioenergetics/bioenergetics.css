@@ -19,7 +19,7 @@
   --color-fatigue: #2b5580;
   --color-soreness: #b8741a;
 
-  /* Figure 3 sits on the page background, where --color-phosphagen is just under
+  /* Figure 4 sits on the page background, where --color-phosphagen is just under
      4.5:1 contrast. */
   --color-phosphagen-reaction: #ad4f0d;
   --color-glycolytic-reaction: var(--color-glycolytic);
@@ -132,12 +132,13 @@
     margin-bottom: var(--space-sm);
   }
 
-  :is(ul, ol) {
+  /* The references list is spaced by the shared stylesheet, so it is left out. */
+  :is(ul, ol):not(:where(.article-references ul)) {
     margin-bottom: var(--space-block);
     padding-left: var(--space-2xl);
   }
 
-  li {
+  li:not(:where(.article-references li)) {
     margin-bottom: var(--space-sm);
   }
 
@@ -188,15 +189,6 @@
     background: var(--callout-icon) no-repeat center / contain;
     -webkit-mask: none;
     mask: none;
-  }
-
-  .citation {
-    color: var(--color-accent);
-    font-weight: 500;
-  }
-
-  .citation:hover {
-    text-decoration: underline;
   }
 
   section {
@@ -378,7 +370,7 @@
   }
 
   /* This label is at the right edge of the drawing, so it grows to the left. */
-  #figure-2-creatine-kinase {
+  #figure-3-creatine-kinase {
     transform-origin: right;
   }
 }
@@ -909,6 +901,11 @@
     min-width: var(--molecule-chain-min-width);
   }
 
+  /* The name under a drawing is centered in its cell, as the drawing is. */
+  td:has(> svg) {
+    text-align: center;
+  }
+
   .molecule-key {
     display: flex;
     flex-wrap: wrap;
@@ -1027,6 +1024,14 @@
 /* In print, a table may split between rows, so a long table does not move whole to the
    next page and leave the rest of the page empty. Each row stays whole. */
 @media print {
+  /* Figures 6 and 7 print at a reduced height, so each fits in the space left on a
+     page. */
+  #bioenergetics :is(#figure-6, #figure-7) img {
+    display: block;
+    width: auto;
+    height: 3in;
+  }
+
   /* The gray that surrounds the article column on screen is not printed. */
   body:has(#bioenergetics) {
     background-color: transparent;
